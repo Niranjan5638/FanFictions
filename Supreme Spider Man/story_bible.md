@@ -13,7 +13,7 @@ Living continuity. Updated at the end of every chapter. Nothing here is invented
 | **Public identity** | Peter Benjamin Parker, 27, of Forest Hills, Queens |
 | **Body** | Peter Parker's, at 27 years 8 months. Five foot ten. Scar over the left eyebrow; scar across the left thumb knuckle. |
 | **Soul** | A reader from Mumbai — twenty-nine, software, died in the rain on a Tuesday. Original name private; not used in-world. |
-| **State** | Three and a half hours old. Sixty-eight rewards opened, all of them; thirty-four Mystic. Emotionally unsteady, functionally in control, and aware that he has just become something that cannot be hidden for long |
+| **State** | Three and a half hours old. Sixty-eight rewards opened, all of them; thirty-four Mystic. Does not age; effectively unkillable — four things in this universe could end him and one of them is asleep. Emotionally unsteady, functionally in control, and aware that he cannot be hidden for long |
 | **Voice** | First person. Wry, fast, arithmetic-minded. Makes lists. Swears in Hindi when startled. |
 | **Goals (stated)** | Keep the name. Stop apologising for existing. Build something that cannot be taken away. |
 | **Unstated** | Find out who he is when nobody is asking him to be Peter Parker |
@@ -61,7 +61,7 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 **Acquired — Mystic: thirty-four**
 
 - **Powers:** Speed Force (banned on Earth until stopping distance is modelled), Gold Experience Requiem, Champion of the Phoenix Force (sentient, speaks, has chosen him), Spiral Power, the Power Cosmic, the Triforce, the Kaleidoscope and Jewel Sword, the Thu'um, Unlimited Blade Works, the Rinnegan, the Starbrand.
-- **Concepts:** The Almighty (every possible future, and the choice of which occurs), the Akashic Records (read, and one edit), Path to Victory (**refused on the record**), the One Ring (worn four seconds, liked), Truth — Equivalent Exchange.
+- **Concepts:** The Almighty (every possible future, and the choice of which occurs — this is his knowledge engine; nothing else is needed for finding things out), the Akashic Records (its read function is a convenience; the prize is **one unspent edit** that rewrites everyone's memory), Path to Victory (**refused on the record**), the One Ring (worn four seconds, liked), Truth — Equivalent Exchange.
 - **Artifacts:** the Darkhold (closed, unread), the Book of Vishanti, the Deathly Hallows, a Mother Box, the TARDIS, the Star Forge, the Book of Destiny (put down unopened), the Hōgyoku (unheld).
 - **Territory:** a world of his own; an empty Dyson sphere; an empty Death Star.
 - **Character Templates:** **Rimuru Tempest** (Tensura) — slime physiology, magicules, Predator and Great Sage completed, so Raphael and Beelzebuth are whole rather than fragmentary. **Veldanava, at his peak** — the first true dragon and the god of a world that no longer remembers him; assimilated at once, and he is now technically a creator deity of a world that is not this one.

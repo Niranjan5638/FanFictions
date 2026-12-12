@@ -865,6 +865,14 @@ And the lightsaber — a hilt, a click, and a bar of blue light that hummed at a
 
 **«Both are already in. They will bed in over weeks, and until they do you will be strong in ways that do not match each other, which is a very good way to break a door you meant to open.»**
 
+He was quiet for a moment, which is never a good sign.
+
+**«There is one more consequence, and I would like it on the record before we go on. You will not age. Not in a century, not in a billion years. And there is almost nothing left in this universe with the means to kill you — four things, perhaps, and one of them is asleep.»**
+
+I didn't say anything.
+
+**«I mention it because everything else in this box is a tool, and this is not a tool. It is a *duration*. You are going to be alive when everyone you have ever loved is a name in a book, and you are going to have to decide, long before then, what you are for. I have written the date down. I will ask you again in a thousand years.»**
+
 "Why offer me both?"
 
 **«Because the System does not deal in restraint. Restraint is my department, and I am very good at it.»**
@@ -1015,13 +1023,15 @@ Then I looked at the next thirty years and there were four hundred million and m
 
 > **MYSTIC.** The world's own record. Everything that has happened, everything that is happening, and — with a price — the ability to edit an entry and have reality correct itself to match.
 
+**«Before you look,»** Raphael said, **«understand what you have actually been given, because it is not knowledge. You already have the Almighty; you can already see every future that can happen. What this gives you is not sight. It is *authorship*. The reading is a convenience. The editing is the prize, and you get one edit, and it rewrites the memories of everyone you have ever met.»**
+
 The first thing I looked up was the exact number of people who died in this city last year. The second was the name of the man who killed Ben Parker. The third was what Otto Octavius was thinking in the last four seconds of his life.
 
 I read all three. Then I sat on the floor with my head in my hands and Raphael said, quietly, **«I did warn you that the reading is free and the remembering is not.»**
 
 "And the editing?"
 
-**«You may change one entry. The world will rearrange itself around the change, and everyone in it — including everyone you love — will remember the new version. I would like you to think about what that sentence actually means before you are tempted by it.»**
+**«You may change one entry. The world will rearrange itself around the change, and everyone in it — including everyone you love — will remember the new version. You do not need it to find things out; the Almighty does that. You need it only if you decide, one day, that the world should have been different, and that you are willing to be the only person who knows it was.»**
 
 **Path to Victory** was third, and it came with a warning attached, in the System's flattest typeface:
 
