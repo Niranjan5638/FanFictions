@@ -1,3 +1,7 @@
+# Reward Options — RESOLVED
+
+**This menu has been used. The chosen codes are recorded in `gacha_log.md`. Kept for reference only.**
+
 # Reward Options — Mystic tier and two open slots
 
 Everything already decided has been applied to the story. This file is the menu for what is still open. Reply with the codes you want, e.g. **`C1, C7, C12 / A3, A9 / T4 / U6 / P4, P10`**.

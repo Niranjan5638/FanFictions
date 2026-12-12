@@ -113,7 +113,7 @@ Six chapters plus a character-sheet chapter, ~38,000 words.
 
 **Cast.** The protagonist; Anna Maria Marconi; J. Jonah Jameson; Mary Jane Watson; May Parker; Ellis Voss (a board member selling patents to Roxxon); Roxxon itself as the mundane antagonist; and **SUPERIOR**, Otto's contingency protocol — a distributed, spiteful failsafe that assumes Peter's return and begins dismantling what Otto built rather than let it serve him. In Chapter 5 it is stolen and re-aimed by a corporate contractor, turning a grudge into a city-scale weapon.
 
-**Planted for later.** The two physiology templates and the month he has to choose. Hōgyoku's temptation. Path to Victory, refused once. The Death Note on the floor. The One Ring, four seconds worn. The Stand Arrow. Rimuru's terms. Anna Maria's choice. The identity he hasn't invented yet.
+**Planted for later.** Two assimilated character templates bedding in over weeks. Hōgyoku's temptation. Path to Victory, refused once. The One Ring, four seconds worn and liked. The unspent edit in the Akashic Records. Veldanava's godhood and whether declining to use it is enough. Esdeath, held back for a later summon. Anna Maria's choice. The identity he hasn't invented yet.
 
 ## Arc 2 (working title: "What the Sky Noticed")
 
@@ -126,4 +126,4 @@ Opens on the consequence of Chapter 6: the protagonist is noticed, and something
 3. Full arc generation, character sheets first.
 4. Repeat per arc; `story_bible.md` and `gacha_log.md` updated every chapter.
 
-**Note on the prologue's length.** Delivered at ~17,400 words against a preferred 8,000–12,000. The overrun is in the reward sequence, which needed room to open sixty-seven pulls as scenes rather than a list. It can be trimmed on request.
+**Note on the prologue's length.** Delivered at ~18,500 words against a preferred 8,000–12,000. The overrun is in the reward sequence, which needed room to open sixty-seven pulls as scenes rather than a list. It can be trimmed on request.

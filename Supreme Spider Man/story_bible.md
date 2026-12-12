@@ -55,18 +55,18 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 
 **Acquired — Diamond: two templates**
 
-- **Character Template: Superman — the Strange Visitor** (DC). Assimilated at once; the powers bed in over weeks and do not match each other while they do.
-- Saiyan physiology (Dragon Ball). **Provisional** — awaiting replacement. Offered, not taken.
+- **Character Template: Superman Prime One Million** (DC). Assimilated at once; bedding in over weeks.
+- **Character Template: Darkseid, King Omega** (DC). New God physiology, and the Omega Effect — beams that unmake rather than burn. Also assimilated. Raphael's warning: templates of men carry the man.
 
 **Acquired — Mystic: thirty-four**
 
-- **Powers:** Speed Force (banned on Earth until stopping distance is modelled), Gold Experience Requiem, **Champion of the Phoenix Force** (sentient, speaks, has chosen him), Spiral Power, the Hōgyoku (unheld), **the Power Cosmic**, the Triforce, the Kaleidoscope and Jewel Sword, the Thu'um, Unlimited Blade Works.
-- **Concepts:** Path to Victory (**refused on the record**), Return by Death (**checkpoint set: the Room, 07:15, 3 May 2014**), the Death Note (left on the floor), the One Ring (worn four seconds), access to the Weave. **Provisional — being re-chosen; options in `rewards_options.md`.**
-- **Artifacts:** the Miracle Machine (one use), the TARDIS, the Dagger of Time, the Subtle Knife, the Wood Between the Worlds, the Library of Babel, the Stand Arrow, a Culture Mind (on the island).
-- **Territory:** Columbia, empty; a dead Celestial (entry forbidden pending Raphael's read); the Citadel, empty.
-- **Character Template:** Rimuru Tempest (Tensura) — assimilated in full and instantly. Slime physiology: his outline is negotiable. Magicules. Predator and Great Sage completed: **Raphael and Beelzebuth were fragments of a larger design and are now whole.**
-- **People:** Tsunade (contracted healer); eleven smiths of Erebor; eight hundred Unsullied, leaderless. **Provisional — being re-chosen.**
-- **Unclassified:** Reading Steiner, the Geass of Absolute Obedience (unused), a devil's contract, the Door of Truth (not opened).
+- **Powers:** Speed Force (banned on Earth until stopping distance is modelled), Gold Experience Requiem, Champion of the Phoenix Force (sentient, speaks, has chosen him), Spiral Power, the Power Cosmic, the Triforce, the Kaleidoscope and Jewel Sword, the Thu'um, Unlimited Blade Works, the Rinnegan, the Starbrand.
+- **Concepts:** The Almighty (every possible future, and the choice of which occurs), the Akashic Records (read, and one edit), Path to Victory (**refused on the record**), the One Ring (worn four seconds, liked), Truth — Equivalent Exchange.
+- **Artifacts:** the Darkhold (closed, unread), the Book of Vishanti, the Deathly Hallows, a Mother Box, the TARDIS, the Star Forge, the Book of Destiny (put down unopened), the Hōgyoku (unheld).
+- **Territory:** a world of his own; an empty Dyson sphere; an empty Death Star.
+- **Character Templates:** **Rimuru Tempest** (Tensura) — slime physiology, magicules, Predator and Great Sage completed, so Raphael and Beelzebuth are whole rather than fragmentary. **Veldanava, at his peak** — the first true dragon and the god of a world that no longer remembers him; assimilated at once, and he is now technically a creator deity of a world that is not this one.
+- **Summoned, absolutely loyal:** the thirteen Captains of the Gotei 13; the nine members of the Akatsuki. Both are killers. Raphael's note stands: *loyalty given is not loyalty earned.*
+- **Unclassified:** the Geass of Absolute Obedience, unlimited and unused; a Stand — The World Over Heaven; a team of six (Arceus, Dialga, Palkia, Giratina, Mew/Mewtwo, Hoopa Unbound), all at peak and absolutely loyal; all Haki, mastered.
 
 **Not yet taken:** the Kryptonian template. Offered, not applied.
 
@@ -76,8 +76,7 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 
 - Apartment in Forest Hills, paid to 2034; twelve months of groceries scheduled.
 - Island, South Pacific, 200 ha, clean title.
-- **The Wood Between the Worlds** — a place between worlds only he can reach; other doors exist.
-- **A Culture Mind** — installed on the island; designs, does not advise.
+- **The Star Forge** — a factory the size of a city, somewhere out among the stars, that eats a star and builds warships.
 - **The Room of Requirement** — his anchor point, and the only place he can test anything at full strength.
 - **Parker Industries** — 940 employees at peak, 206 patents, in receivership. Board of four; three honest, one (Ellis Voss) selling the patent portfolio to a Roxxon subsidiary. Otto founded it; the Superior era's collapse is taking it down.
 - Cash on hand: effectively none. A permit, a suit, and a key.
@@ -95,7 +94,7 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 | 3 May 2014, ~05:40 | Sunrise on the roof. Raphael. Beelzebuth. Annihilation Maker. |
 | 3 May 2014, ~06:20 | First pull opened — a flat in Forest Hills. |
 | 3 May 2014, ~06:40 | He finds the merge panel; Raphael argues him into it; cascade to 34 Mystic. |
-| 3 May 2014, ~07:00–07:40 | All 67 remaining pulls opened, Bronze to Mystic, in the Room. **Return by Death set at 07:15.** |
+| 3 May 2014, ~07:00–07:40 | All 67 remaining pulls opened, Bronze to Mystic, in the Room. |
 | 3 May 2014, 07:40 | Anna Maria Marconi rings the bell at Forest Hills |
 
 **Today is Saturday.** May Parker's call is **Sunday, 6:00 p.m.**
@@ -130,14 +129,16 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 9. **The Kryptonian template** — an offer he has not answered.
 10. **May Parker, Sunday, six o'clock.**
 11. **Path to Victory** — refused once, on the record, at 07:15. It is still his.
-12. **The Death Note** — on the floor of the Room. He has thought of two names and told nobody.
+12. **The Almighty** — he looked thirty years ahead once and sat down. He has not looked since.
 13. **The One Ring** — on the floor of the Room, four seconds worn, and it has not been mentioned since.
 14. **The Door of Truth** — not opened.
 15. **The Geass** — unused. He wrote a list, crossed it out, and wrote nothing.
-16. **The Wood Between the Worlds** — other doors exist, and Raphael has not found them all.
-17. **Rimuru** — an ally with terms, and a test of what happens when he gives an order.
+16. **The Akashic Records** — the edit is unspent, and it will rewrite everyone's memory of the change.
+17. **Esdeath** — held back deliberately, to be summoned as a later reward. The plan: something happens that turns her from evil to chaotic neutral, and she is a possible love interest.
+18. **Veldanava's godhood** — he can decline to use it. He has not yet tested whether declining is enough.
+19. **The Gotei 13 and the Akatsuki** — thirteen and nine killers who are loyal to a man they have known for four seconds.
 18. **The Triforce** — a right of judgment he has not used and does not understand.
-19. **The Stand Arrow** — a loaded gun pointed at everyone he has ever met.
+19. **The World Over Heaven** — it edits, and every use makes the world a little less certain.
 20. **The two templates** — a month to decide, and the month has started.
 
 ## H. Canon divergences already established

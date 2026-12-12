@@ -120,82 +120,80 @@ Sixty-seven entries, opened in ascending order. With the flat opened at 06:20, t
 | 29 | **The Sharingan — Eternal Mangekyō unlocked** | Naruto | Memory, prediction, and two techniques that will not cost him his eyes. Unused. |
 | 30 | **The Philosopher's Stone** | Fullmetal Alchemist | Transmutation without circles. Assembled, not made; something inside it is screaming. He put it down. |
 | 31 | **A Zanpakutō** | Bleach | A sword with a name and a spirit. Shikai and bankai neither of them has earned yet. |
-| 32 | **The Keyblade** | Kingdom Hearts | **Provisional — awaiting replacement choice.** Opens any lock, including the ones that hold worlds together. |
+| 32 | **A lightsaber** | Star Wars | A plasma blade with no weight and no edge, and the form of combat built around what it can cut. |
 
 ### Diamond — 2
 
 | # | Reward | Source | Notes |
 |---|---|---|---|
-| 33 | **Character Template: Superman — the Strange Visitor** | DC | The complete physiology and powerset of the last son of a dying world, assimilated at once and bedding in over weeks. Flight, invulnerability, strength without a stated limit, heat vision, freeze breath, city-wide senses. |
-| 34 | **Physiology template: Saiyan** | Dragon Ball | **Provisional — awaiting replacement choice.** Includes potential, not training. |
+| 33 | **Character Template: Superman Prime One Million** | DC | The complete physiology and powerset of the last son of a dying world, assimilated at once and bedding in over weeks. Flight, invulnerability, strength without a stated limit, heat vision, freeze breath, city-wide senses. |
+| 34 | **Character Template: Darkseid, King Omega** | DC | New God physiology; a body that does not age; the Omega Effect — beams that do not burn what they touch but unmake it. |
 
 ### Mystic — 34
 
-> **Provisional.** Powers are settled. The **Concepts (5), Artifacts (8), Territory (3), Unclassified (4) and People (3)** slots are being re-chosen by the author — options are listed in `rewards_options.md`. Rows below marked *provisional* will be replaced.
-
-**Powers (10)**
+**Powers (11)**
 
 | # | Reward | Source | Notes |
 |---|---|---|---|
 | 35 | **The Speed Force** | DC | A conduit, not a speed boost. Banned from use on Earth until Raphael models the stopping distance. |
 | 36 | **Gold Experience Requiem** | JoJo | Any action against him returns to zero; the attacker remembers trying. |
-| 37 | **Champion of the Phoenix Force** | Marvel | Not a fragment — the whole thing, wearing a small enough piece of itself to fit in a chest cavity. Fire, rebirth, telepathy, and the attention of something that eats stars. It chose him. |
+| 37 | **Champion of the Phoenix Force** | Marvel | Not a fragment. Fire, rebirth, telepathy, and the attention of something that eats stars. It chose him. |
 | 38 | **Spiral Power** | Gurren Lagann | Will into energy; growth without ceiling, driven by refusing to lose. |
-| 39 | **The Hōgyoku** | Bleach | Grants the holder's true desire over time, at a pace it chooses. Unheld, unused, feared. |
-| 40 | **The Power Cosmic** | Marvel | Energy, matter, flight, and the understanding of a wall as a suggestion. *"It is not a gift. It is a salary."* |
-| 41 | **The Triforce** | The Legend of Zelda | A right of judgment, in three triangles, on the back of his left hand. |
-| 42 | **The Kaleidoscope and the Jewel Sword** | Fate | The Second Magic: operation of parallel worlds. Standing between timelines and choosing. |
-| 43 | **The Thu'um** | The Elder Scrolls | Three words at a time, each a command the world obeys. Loud enough to break a city's windows. |
-| 44 | **Unlimited Blade Works** | Fate | A Reality Marble: a hill, a sunset, and thousands of swords. |
+| 39 | **The Power Cosmic** | Marvel | Energy, matter, flight. *"It is not a gift. It is a salary."* |
+| 40 | **The Triforce** | The Legend of Zelda | A right of judgment, in three triangles, on the back of his left hand. |
+| 41 | **The Kaleidoscope and the Jewel Sword** | Fate | The Second Magic: operation of parallel worlds. |
+| 42 | **The Thu'um** | The Elder Scrolls | Three words at a time, each a command the world obeys. |
+| 43 | **Unlimited Blade Works** | Fate | A Reality Marble: a hill, a sunset, and thousands of swords. |
+| 44 | **The Rinnegan** | Naruto | Six paths, seven bodies, presence in more than one place at once. |
+| 45 | **The Starbrand** | Marvel | Planetary defence. Not for a man in a rhino suit. |
 
 **Concepts (5)**
 
 | # | Reward | Source | Notes |
 |---|---|---|---|
-| 45 | **Path to Victory** | Worm | The exact route to any stated goal. Literal, amoral, indifferent to cost. **Refused on the record at 07:15.** |
-| 46 | **Return by Death** | Re:Zero | On death, return to a fixed point. **Set: the Room, 07:15, 3 May 2014.** Moving it costs something un-itemised. |
-| 47 | **The Death Note** | Death Note | Write a name, see a face, and the person dies as specified. He left it on the floor. |
-| 48 | **The One Ring** | The Lord of the Rings | Unseen by any eye or instrument. It has other properties, and it will explain them. Worn for four seconds. |
-| 49 | **Access to the Weave** | Dungeons & Dragons | The fabric spells are made of. Every magic of that world becomes learnable, and learning works here. |
+| 46 | **The Almighty** | Bleach | See every possible future and choose which one occurs. He looked thirty years ahead once and sat down. |
+| 47 | **The Akashic Records** | A Certain Magical Index | Everything that has happened, and the ability to edit one entry so reality corrects itself to match. |
+| 48 | **Path to Victory** | Worm | The exact route to any stated goal. Literal, amoral. **Refused on the record at 07:15.** |
+| 49 | **The One Ring** | The Lord of the Rings | Unseen by any eye or instrument. Worn four seconds; he liked it. |
+| 50 | **Truth — Equivalent Exchange** | Fullmetal Alchemist | Offer anything, name what you want, and the universe trades fairly. It decides what is fair. |
 
 **Artifacts (8)**
 
 | # | Reward | Source | Notes |
 |---|---|---|---|
-| 50 | **The Miracle Machine** | DC | Think a thing and it is so. **Once.** |
-| 51 | **The TARDIS** | Doctor Who | Bigger inside; time as well as space; persuaded, never commanded. |
-| 52 | **The Dagger of Time** | Prince of Persia | Ten seconds of rewind, and sand that refills slowly. |
-| 53 | **The Subtle Knife** | His Dark Materials | Cuts windows between worlds, and cuts anything else pointed at it. |
-| 54 | **The Wood Between the Worlds** | Narnia | Still pools under green light, each a world. Only he can reach it. Other doors exist. |
-| 55 | **The Library of Babel** | Borges | Every book that can exist. Raphael has plans. |
-| 56 | **The Stand Arrow** | JoJo | Gives a person a Stand, or kills them. |
-| 57 | **A Culture Mind** | Iain M. Banks | An installation, sited on the island. Designs things properly. Barred from his head. |
+| 51 | **The Darkhold** | Marvel | Every dark spell ever written, in a book that writes back. Closed. Reading forbidden in any room Raphael is in. |
+| 52 | **The Book of Vishanti** | Marvel | An answer for anything, and the true price stated before you pay it. |
+| 53 | **The Deathly Hallows** | Harry Potter | A wand that cannot be beaten, a stone that calls the dead and does not bring them back, a cloak that hides the wearer from death. |
+| 54 | **A Mother Box** | DC | Boom tubes, healing, and a small, kind, impossibly old intelligence that tells the truth whether or not he wants it. |
+| 55 | **The TARDIS** | Doctor Who | Bigger inside; time as well as space; persuaded, never commanded. |
+| 56 | **The Star Forge** | Star Wars | A factory the size of a city that eats a star and builds warships. The only constraint is crew. |
+| 57 | **The Book of Destiny** | DC | The record of everything, and the ability to write in it. Put down unopened. |
+| 58 | **The Hōgyoku** | Bleach | Grants the holder's true desire over time, at a pace it chooses. Unheld, feared. |
 
 **Territory (3)**
 
+| # | Reward | Notes |
+|---|---|---|
+| 59 | **A world of his own** | Four hundred kilometres across, fixed sun, still air, ground that grows anything. Nothing lives there without his permission. |
+| 60 | **A Dyson sphere, empty** | A shell around a star, habitable inside, surface area of a hundred and fifty million Earths, no one in it. |
+| 61 | **A Death Star, empty** | Moon-sized, fully operational, no crew, no orders, and a superlaser that will not fire until told to. |
+
+**People and organisations (3)**
+
 | # | Reward | Source | Notes |
 |---|---|---|---|
-| 58 | **Columbia, empty** | BioShock Infinite | A city in the sky, intact, brass and banners and fairgrounds, no people. |
-| 59 | **A dead Celestial** | Marvel | Moon-sized, still warm, heart beating once every forty minutes. Entry forbidden pending Raphael's read. |
-| 60 | **The Citadel, empty** | Mass Effect | A ring, ten thousand berths, pressurised, lit, in orbit around nothing. |
-
-**People and organisations (4)**
-
-| # | Reward | Source | Notes |
-|---|---|---|---|
-| 61 | **Character Template: Rimuru Tempest** | That Time I Got Reincarnated as a Slime | Assimilated in full, instantly, without negotiation. Slime physiology — his outline is now negotiable. Magicules. Predator and Great Sage, completed: Raphael and Beelzebuth were fragments of a larger design and have now settled into it. |
-| 62 | **Tsunade** | Naruto | Heals what this Earth cannot. Contracted, expensive, indifferent to rank. |
-| 63 | **The smiths of Erebor** | The Lord of the Rings | Eleven dwarves, contracted for a century, rude about Earth metal. |
-| 64 | **The Unsullied — eight hundred** | A Song of Ice and Fire | Leaderless, loyal, waiting to be told what they are for. |
+| 62 | **Character Template: Veldanava, at his peak** | That Time I Got Reincarnated as a Slime | The first true dragon and the god of a world that no longer remembers him. Assimilated in full, at once. He is now, technically, a creator deity of a world that is not this one. |
+| 63 | **The Captains of the Gotei 13** | Bleach | Thirteen captains, summoned, absolutely loyal. The oldest one asked for, and was given, permission to tell him when he is wrong. |
+| 64 | **The Akatsuki** | Naruto | Nine S-rank missing-nin, summoned, absolutely loyal. Raphael's note: *loyalty given is not loyalty earned.* |
 
 **Unclassified (4)**
 
 | # | Reward | Source | Notes |
 |---|---|---|---|
-| 65 | **Reading Steiner** | Steins;Gate | He feels the world line move, and remembers what it was. |
-| 66 | **The Geass of Absolute Obedience** | Code Geass | One command per person, once. Cannot be refused, cannot be taken back. Unused; he wrote a list and crossed it out. |
-| 67 | **A devil's contract** | Chainsaw Man | Trade anything he owns for anything another being owns; the terms are enforced by something that does not care. |
-| 68 | **The Door of Truth** | Fullmetal Alchemist | Everything anyone has known, at a price chosen by the gate. Not opened. |
+| 65 | **The Geass of Absolute Obedience — unlimited** | Code Geass | No cap on people, no cap on uses, no refusal possible. *"That's not a power. That's a plague."* |
+| 66 | **A Stand — The World Over Heaven** | JoJo | The strongest Stand it is possible to have. It does not punch; it edits. Touch, knowledge of the target, and a small, cumulative doubt about whether the world is real. |
+| 67 | **A team of six** | Pokémon | Arceus (true form), Dialga, Palkia, Giratina, Mew (Mewtwo in battle), Hoopa Unbound. Absolute peak, mega evolution, sequential Z-Moves, Gigantamax on command. Absolutely loyal. **Banned from cities by Raphael's standing rule.** |
+| 68 | **All Haki, mastered** | One Piece | Observation, Armament, Conqueror's, and every advanced form — future sight, internal destruction, will that leans on a room. |
 
 ---
 
