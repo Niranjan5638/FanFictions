@@ -27,14 +27,13 @@ Each of these is sourced; everything else about the years before the Gotei's fou
 
 **Unohana Shura** (修羅). Adopted younger sister of Unohana Yachiru. Not blood — found, named and raised by the Unohana household in the outer districts, born SSY −340. That is what makes the hybrid legal: none of her four natures comes from this world's lineages, so none of them has to be explained by them.
 
-### The reincarnation and the four wishes
+### The reincarnation and the three wishes
 
-She died in a world that had manga in it, was offered a reincarnation, and negotiated. Four wishes, granted before her first breath, spent and irrevocable.
+She died in a world that had manga in it, was offered a reincarnation, and negotiated. Three wishes, granted before her first breath, spent and irrevocable. Omniversal travel is not among them — it arrives as the Year 18 pull instead.
 
 - **W1 — Absolute mastery.** Any skill, art, discipline or weapon she takes up, she holds at the peak that discipline can reach. No learning curve, no plateau, no decay.
 - **W2 — Absolute knowledge.** Complete theoretical and practical understanding, deeper than any living practitioner, of: Reiryoku, Reiatsu, Reiraku, Reikaku, Zanjutsu, Hakuda, Hohō, Shunpo, Shunkō, Kidō, Hadō, Bakudō, Kaidō; Soul Distribution, Auswählen, Sankt Altar, Blut Vene, Blut Arterie, Blut Vene Anhaben, Sankt Zwinger, Hirenkyaku, Heilig Bogen, Heilig Pfeil, Ransōtengai, Sklaverei, Quincy: Vollständig; and the full Vasto Lorde-class Arrancar kit. This is what makes her Royal Guard grade at nine.
 - **W3 — A four-natured soul.** Shinigami, Hollow, Quincy and Fullbringer held as one, in conflict with nothing, owed to nobody.
-- **W4 — The Omniverse Gate.** Free travel between worlds.
 
 ### Tiers
 
@@ -117,31 +116,72 @@ Stronger than Book of the End and Shun Shun Rikka combined: one needs a blade to
 
 ## 3. Gacha
 
-One pull every year of her life, counted from birth. Every pull god-tier. Graded God I (omniversal) to God III (high).
+One pull every year of her life, counted from birth. Every pull god-tier, graded God I (omniversal) to God III (high). **Locked.** No Bleach-native reward appears anywhere in the table.
 
-**Rows 0, 1, 2 and 4 are locked. Rows 3 and 5–17 are proposals awaiting sign-off.**
+A character pull summons that person here fully integrated: they arrive knowing her, well-disposed to her, memory and powers intact, and they are real people who can grow and disagree, not puppets.
 
-| Yr | Pull | Tier | Grants | What it changes in her |
-|---|---|---|---|---|
-| 0 | Ultimate Skill: Wisdom Lord — Raphael | God II | Autonomous thought-partner; analysis; can cast through her | Two voices in her head from the first breath |
-| 1 | Ultimate Skill: Gluttonous Lord — Beelzebuth | God II | Devour and store matter, energy, ability | Hunger becomes literal; she eats a goat at eighteen months |
-| 2 | Annihilation Maker (Balance Breaker unlocked) | God II | Unlimited monsters from imagination | Real playmates, then real soldiers, and they adore her |
-| 3 | *proposed:* All Fiction | God I | Turn any fact into fiction; undo events, wounds, death | Consequence stops applying to her |
-| 4 | Biomnitrix (Ultimate forms, Master Control) | God III | Any species' form, ultimate-evolved, instant, no timeout | Her body stops being fixed |
-| 5 | *proposed:* Mystic Eyes of Death Perception | God II | See and cut the lines of death in anything, including concepts | She can kill an idea |
-| 6 | *proposed:* Path to Victory | God II | Perfect path to any achievable goal | She can win anything and it bores her |
-| 7 | *proposed:* Vector Manipulation | God II | Control of all vectors touching her; reflection field | Nothing touches her unless she allows it |
-| 8 | *proposed:* Heaven's Feel | God I | Materialise the soul; exist without a body | Destroying her body stops being a way to kill her |
-| 9 | *proposed:* Instant Death | God II | Anything that targets her with lethal intent dies | She can never be ambushed |
-| 10 | *proposed:* The End | God II | Copy any ability she sees and perfect it | Nothing she fights stays unique to her enemy |
-| 11 | *proposed:* Gold Experience Requiem | God I | Return any action and its consequence to zero | The most absolute "no" in her kit |
-| 12 | *proposed:* The Rinnegan, all Paths | God II | Gravity, soul extraction, revival, absorption, six bodies | She can raise the dead |
-| 13 | *proposed:* Kaleidoscope | God I | Operation of parallel worlds | She can hold a sword she never owned |
-| 14 | *proposed:* Shadow Monarch's Arise | God III | Raise the dead as shadow soldiers | Merges with Hyakki Yagyō into one army |
-| 15 | *proposed:* Limitless + Six Eyes | God II | Infinite space between her and harm; perfect perception | No attack arrives |
-| 16 | *proposed:* The Phoenix Force | God I | Cosmic fire, resurrection, planetary telepathy | A fragment of creation lives in her chest |
-| 17 | *proposed:* The Speed Force | God I | Speed without limit; time travel; infinite mass | Distance and time stop being obstacles |
-| 18–25 | **Banked — deliberately unpulled** | — | Held in reserve | She stops pulling at eighteen; power has stopped being the constraint |
+| Yr | Pull | Category | What it grants |
+|---|---|---|---|
+| 0 | Ultimate Skill: Wisdom Lord — Raphael | Ability, God II | Autonomous thought-partner; analysis; casts through her |
+| 1 | Ultimate Skill: Gluttonous Lord — Beelzebuth | Ability, God II | Devour and store matter, energy, ability |
+| 2 | Annihilation Maker, Balance Breaker unlocked | Ability, God II | Unlimited monsters from imagination |
+| 3 | Biomnitrix, Ultimate forms + Master Control | Tech, God III | Any species' form, instant, no timeout |
+| 4 | Kavacha and Kundala | Divine, God II | Golden armour that reduces any harm to nothing |
+| 5 | Yoriichi Tsugikuni | Character, God II | The greatest swordsman who ever lived, and a teacher |
+| 6 | Gojo Satoru | Character, God II | Limitless and Six Eyes as a person |
+| 7 | The Rinnegan | Bloodline, God II | Gravity, soul extraction, revival, absorption |
+| 8 | Gilgamesh | Character, God I | The Gate of Babylon — every prototype ever made |
+| 9 | Vector Manipulation | Ability, God II | Nothing touches her unless she allows it |
+| 10 | Viltrumite bloodline | Alien, God II | Flight, strength, millennia of life |
+| 11 | Sung Jin-Woo | Character, God II | The Shadow Monarch, and an army that never sleeps |
+| 12 | Artoria Pendragon | Character, God II | Excalibur, and a king's conviction |
+| 13 | Saitama's limiter removal | Ability, God I | No ceiling, ever |
+| 14 | Frieren | Character, God II | A thousand years of magic and no hurry at all |
+| 15 | The Phoenix Force | Divine, God I | Cosmic fire and resurrection |
+| 16 | Rimuru Tempest (webnovel end) | Character, God I | Predator, Great Sage, and a nation behind him |
+| 17 | The Speed Force | Divine, God I | Unlimited speed, time travel, infinite mass |
+| 18 | Omniversal Travel | Ability, God I | Free passage between worlds, at will, with whatever she carries |
+| 19 | All Fiction | Ability, God I | Undo any fact, including a death |
+| 20 | Muzan's serum — the first demon's origin | Demonic, God II | Regeneration, body reshaping, immunity to what should kill her |
+| 21 | Mystic Eyes of Death Perception | Bloodline, God II | Cut the lines of death in anything, ideas included |
+| 22 | Ōtsutsuki bloodline | Bloodline, God I | Chakra-fruit body, flight, the all-seeing eye |
+| 23 | Green Lantern ring | Tech, God II | Hard-light constructs from willpower alone |
+| 24 | Alucard's soul-count | Demonic, God I | A million souls as lives and familiars |
+| 25 | Path to Victory | Ability, God II | A guaranteed route to any goal |
+| 26 | Kryptonian bloodline | Bloodline, God II | Solar-powered body, flight, invulnerability |
+| 27 | Mjölnir | Divine, God II | A hammer only the worthy lift, and she is |
+| 28 | The Mother Box | Tech, God I | Boom tubes, the Life Equation, a machine that thinks |
+| 29 | Esdeath | Character, God II | A general, and the only one who understands the appetite |
+| 30 | Instant Death | Ability, God II | Lethal intent toward her dies first |
+| 31 | Saiyan bloodline | Bloodline, God I | Zenkai growth, transformations, no ceiling |
+| 32 | The Deathly Hallows | Magic, God II | Unbeatable wand, invisibility, the resurrection stone |
+| 33 | The End | Ability, God II | Copy and perfect any ability she sees |
+| 34 | The TARDIS | Tech, God I | Bigger inside than out, and it travels all of time |
+| 35 | Ryomen Sukuna | Character, God II | Malevolent Shrine, and a thousand years of technique |
+| 36 | Makima | Character, God II | Control as a native language |
+| 37 | Gold Experience Requiem | Ability, God I | Any action returned to zero |
+| 38 | The Book of Thoth | Magic, God II | Every spell ever written, read at once |
+| 39 | Vasavi Shakti | Divine, God I | A spear that kills any single thing, once |
+| 40 | Return by Death | Ability, God II | Die and rewind; failure becomes a draft |
+| 41 | Kaleidoscope | Magic, God I | Parallel worlds; borrow what never existed here |
+| 42 | Yata no Kagami | Divine, God II | Reflects any attack back as light |
+| 43 | Ophis's Infinity | Divine, God I | Infinite power with no upper bound |
+| 44 | All For One | Demonic, God II | Steal any ability on touch and keep it |
+| 45 | A Culture Mind | Tech, God I | A hyperintelligent starship that runs her war for her |
+| 46 | Heaven's Feel | Magic, God I | Materialise the soul; live without a body |
+| 47 | Made in Heaven | Ability, God I | Accelerate time; a whole battle in a heartbeat |
+| 48 | Escanor's Sunshine | Divine, God II | Power that scales with the sun to absolute |
+| 49 | The Darkhold | Demonic, God II | Every dark spell, and the will to use them |
+| 50 | Madara Uchiha | Character, God II | The Rinnegan, and a century of war |
+| 51 | Imagine Breaker | Ability, God II | Cancels any power it touches, including hers |
+| 52 | The One Ring | Demonic, God I | Dominion over every will that touches it |
+| 53 | Ultimate Skill: Justice Lord — Michael | Divine, God II | What she calls right is enforced |
+| 54 | Ultimate Skill: Covenant Lord — Uriel | Divine, God II | Any vow she witnesses binds reality |
+| 55 | The Gura Gura no Mi | Demonic, God II | The quake fruit; she can break the world |
+| 56 | Spiral Power | Ability, God I | Evolution without limit, driven by will |
+| 57 | The Six Infinity Stones | Tech, God I | Reality, time, mind, space, soul, power |
+
+Wishes are spent at birth and cannot be added to. From Year 19 the table continues one pull a year, in the order the list was given, with no gaps and nothing banked.
 
 ---
 
@@ -167,7 +207,7 @@ Arc 1 contains no romance. She is a child for most of it and it will not be writ
 
 | # | Title | Size | Era / world | Premise | Cliffhanger |
 |---|---|---|---|---|---|
-| 1 | **The Hungry Ghost** | Small (15–25) | SSY −340 → −323, Soul Society | Reincarnation, four wishes, a pull every birthday, birth to seventeen — a god learning what her own hands can do while a quiet sister teaches her to be loved | She chooses to leave, takes the name Furōfushi Saitō, and lets Yachiru believe she died |
+| 1 | **The Hungry Ghost** | Small (15–25) | SSY −340 → −323, Soul Society | Reincarnation, three wishes, a pull every birthday, birth to seventeen — a god learning what her own hands can do while a quiet sister teaches her to be loved | She chooses to leave, takes the name Furōfushi Saitō, and lets Yachiru believe she died |
 | 2 | A World Without Reishi | Medium (35–45) | Omniverse, original world | Stripped of every advantage that matters, she has to be a person | Word reaches her that her sister has begun to be called Kenpachi |
 | 3 | The Himmelsstürmer | Medium (35–45) | SSY −300s, Hueco Mundo and Soul Society | She raises twelve knights, Beta through Mu, each carrying one face of her Schrift, and takes Hueco Mundo's crown | The five noble houses name her a threat, and Hollow and Shinigami ally for the first time — against her |
 | 4 | **Kenpachi** | Large (60+) | SSY 0, the founding and the first Shinigami–Quincy war | She joins the Gotei as Furōfushi Saitō, sixth captain — silent, formal, unremarkable, wearing her sister's manners as a mask — and fights the Lichtreich beside the one person she cannot let look too closely | Yhwach is defeated and not killed, and she lets it happen because the story needs him alive |
@@ -198,9 +238,8 @@ Every arc ends on a door that opens, not a wall that closes.
 Entries later chapters must honour. Counters here are live, not decorative.
 
 1. **Devoured count** — the exact ceiling on Hyakki Yagyō. Starts at 0.
-2. **Wishes** — four, spent at birth. Cannot be added to.
-3. **Banked pulls** — 8 by SSY −323.
-4. **Banked wishes** — none; the four are spent.
+2. **Wishes** — three, spent at birth. Cannot be added to.
+3. **Pulls taken** — eighteen by SSY −322 (Year 18, Omniversal Travel, is the first pull after she leaves Soul Society). Nothing is banked.
 5. **The false name** — Furōfushi Saitō, adopted SSY −323; and the death Yachiru believes.
 6. **Names and dates** — Shura born SSY −340; Yachiru's self-naming; the Genji School; Kirinji pre-Royal Guard; Ichibe'e's authority over true names.
 7. **Promises and debts** — added per chapter, with the chapter that created them.
@@ -209,5 +248,4 @@ Entries later chapters must honour. Counters here are live, not decorative.
 
 ## 8. Open items before Arc 1
 
-1. **Gacha rows 3 and 5–17** — proposals awaiting sign-off.
-2. **Arc 1 boundary** — confirmed as birth to seventeen, with the Gotei arc at #4.
+None. All six sections are complete. Awaiting approval to begin Arc 1.
