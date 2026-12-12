@@ -51,19 +51,21 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 
 **Acquired — Platinum: regional and national scale**
 
-- The Force, Jedi-Knight standard (Star Wars); ki, Dragon Ball baseline; the Omnitrix with master control (Ben 10); a Green Lantern ring and battery (DC); the Sharingan with Mangekyō (Naruto); the Philosopher's Stone (Fullmetal Alchemist — assembled, not made, and something in it is screaming); a Zanpakutō (Bleach); the Keyblade (Kingdom Hearts).
+- The Force, Jedi-Knight standard (Star Wars); ki, Dragon Ball baseline; the **Biomnitrix** — two fused forms, Ultimate mode, master control (Ben 10); a **blank power ring** that takes on any of the nine corps' spectra when the correct oath is recited (DC); the **Sharingan with Eternal Mangekyō** (Naruto); the Philosopher's Stone (Fullmetal Alchemist — assembled, not made, and something in it is screaming); a Zanpakutō (Bleach); the Keyblade (Kingdom Hearts, **provisional**).
 
-**Acquired — Diamond: two physiology templates, neither applied**
+**Acquired — Diamond: two templates**
 
-- Kryptonian (DC) and Saiyan (Dragon Ball). Offered, not taken. He has been told to take a month.
+- **Character Template: Superman — the Strange Visitor** (DC). Assimilated at once; the powers bed in over weeks and do not match each other while they do.
+- Saiyan physiology (Dragon Ball). **Provisional** — awaiting replacement. Offered, not taken.
 
 **Acquired — Mystic: thirty-four**
 
-- **Powers:** Speed Force (banned on Earth until stopping distance is modelled), Gold Experience Requiem, a Phoenix fragment (sentient, speaks), Spiral Power, the Hōgyoku (unheld), the seven Chaos Emeralds, the Triforce, the Kaleidoscope and Jewel Sword, the Thu'um, Unlimited Blade Works.
-- **Concepts:** Path to Victory (**refused on the record**), Return by Death (**checkpoint set: the Room, 07:15, 3 May 2014**), the Death Note (left on the floor), the One Ring (worn four seconds), access to the Weave.
+- **Powers:** Speed Force (banned on Earth until stopping distance is modelled), Gold Experience Requiem, **Champion of the Phoenix Force** (sentient, speaks, has chosen him), Spiral Power, the Hōgyoku (unheld), **the Power Cosmic**, the Triforce, the Kaleidoscope and Jewel Sword, the Thu'um, Unlimited Blade Works.
+- **Concepts:** Path to Victory (**refused on the record**), Return by Death (**checkpoint set: the Room, 07:15, 3 May 2014**), the Death Note (left on the floor), the One Ring (worn four seconds), access to the Weave. **Provisional — being re-chosen; options in `rewards_options.md`.**
 - **Artifacts:** the Miracle Machine (one use), the TARDIS, the Dagger of Time, the Subtle Knife, the Wood Between the Worlds, the Library of Babel, the Stand Arrow, a Culture Mind (on the island).
 - **Territory:** Columbia, empty; a dead Celestial (entry forbidden pending Raphael's read); the Citadel, empty.
-- **People:** Rimuru Tempest (peer, not summon); Tsunade (contracted healer); eleven smiths of Erebor; eight hundred Unsullied, leaderless.
+- **Character Template:** Rimuru Tempest (Tensura) — assimilated in full and instantly. Slime physiology: his outline is negotiable. Magicules. Predator and Great Sage completed: **Raphael and Beelzebuth were fragments of a larger design and are now whole.**
+- **People:** Tsunade (contracted healer); eleven smiths of Erebor; eight hundred Unsullied, leaderless. **Provisional — being re-chosen.**
 - **Unclassified:** Reading Steiner, the Geass of Absolute Obedience (unused), a devil's contract, the Door of Truth (not opened).
 
 **Not yet taken:** the Kryptonian template. Offered, not applied.

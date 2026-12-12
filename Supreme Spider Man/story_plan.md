@@ -126,4 +126,4 @@ Opens on the consequence of Chapter 6: the protagonist is noticed, and something
 3. Full arc generation, character sheets first.
 4. Repeat per arc; `story_bible.md` and `gacha_log.md` updated every chapter.
 
-**Note on the prologue's length.** Delivered at ~16,800 words against a preferred 8,000–12,000. The overrun is in the reward sequence, which needed room to open sixty-seven pulls as scenes rather than a list. It can be trimmed on request.
+**Note on the prologue's length.** Delivered at ~17,400 words against a preferred 8,000–12,000. The overrun is in the reward sequence, which needed room to open sixty-seven pulls as scenes rather than a list. It can be trimmed on request.

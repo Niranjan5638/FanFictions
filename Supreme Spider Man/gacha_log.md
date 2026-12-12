@@ -115,21 +115,23 @@ Sixty-seven entries, opened in ascending order. With the flat opened at 06:20, t
 |---|---|---|---|
 | 25 | **The Force — Jedi Knight standard** | Star Wars | Telekinesis, precognition, persuasion of minds, and the discipline not to use any of it badly. |
 | 26 | **Ki — baseline of a ki world** | Dragon Ball | Flight, blasts, and a body that can take a hit from both. |
-| 27 | **The Omnitrix** | Ben 10 | Ten alien forms, master control, no timer. Has opinions. |
-| 28 | **A Green Lantern ring and battery** | DC | Constructs of will; a battery that will not run out for a very long time. |
-| 29 | **The Sharingan — three tomoe, Mangekyō unlocked** | Naruto | Memory, prediction, and two techniques that cost the eyes. Unused. |
+| 27 | **The Biomnitrix** | Ben 10 | Two alien forms at once, fused. Ultimate mode — any form evolved to its combat peak. Master control: no timer, no lock, no dial. Has opinions. |
+| 28 | **A blank power ring** | DC | No battery, no charge, no colour of its own. Recite the oath of any corps on the emotional spectrum and it becomes that corps' ring — Green, Red, Orange, Sinestro, Blue, Indigo, Star Sapphire, Black, White. Nine oaths, written down by Raphael. |
+| 29 | **The Sharingan — Eternal Mangekyō unlocked** | Naruto | Memory, prediction, and two techniques that will not cost him his eyes. Unused. |
 | 30 | **The Philosopher's Stone** | Fullmetal Alchemist | Transmutation without circles. Assembled, not made; something inside it is screaming. He put it down. |
 | 31 | **A Zanpakutō** | Bleach | A sword with a name and a spirit. Shikai and bankai neither of them has earned yet. |
-| 32 | **The Keyblade** | Kingdom Hearts | Opens any lock, including the ones that hold worlds together. |
+| 32 | **The Keyblade** | Kingdom Hearts | **Provisional — awaiting replacement choice.** Opens any lock, including the ones that hold worlds together. |
 
 ### Diamond — 2
 
 | # | Reward | Source | Notes |
 |---|---|---|---|
-| 33 | **Physiology template: Kryptonian** | DC | A blueprint, not a body. Applied at his discretion, at his pace, or refused. |
-| 34 | **Physiology template: Saiyan** | Dragon Ball | The same offer with a different cost. Includes potential, not training. |
+| 33 | **Character Template: Superman — the Strange Visitor** | DC | The complete physiology and powerset of the last son of a dying world, assimilated at once and bedding in over weeks. Flight, invulnerability, strength without a stated limit, heat vision, freeze breath, city-wide senses. |
+| 34 | **Physiology template: Saiyan** | Dragon Ball | **Provisional — awaiting replacement choice.** Includes potential, not training. |
 
 ### Mystic — 34
+
+> **Provisional.** Powers are settled. The **Concepts (5), Artifacts (8), Territory (3), Unclassified (4) and People (3)** slots are being re-chosen by the author — options are listed in `rewards_options.md`. Rows below marked *provisional* will be replaced.
 
 **Powers (10)**
 
@@ -137,10 +139,10 @@ Sixty-seven entries, opened in ascending order. With the flat opened at 06:20, t
 |---|---|---|---|
 | 35 | **The Speed Force** | DC | A conduit, not a speed boost. Banned from use on Earth until Raphael models the stopping distance. |
 | 36 | **Gold Experience Requiem** | JoJo | Any action against him returns to zero; the attacker remembers trying. |
-| 37 | **The Phoenix Force — a fragment** | Marvel | Fire, rebirth, telepathy. Sentient, speaks, fond of him. |
+| 37 | **Champion of the Phoenix Force** | Marvel | Not a fragment — the whole thing, wearing a small enough piece of itself to fit in a chest cavity. Fire, rebirth, telepathy, and the attention of something that eats stars. It chose him. |
 | 38 | **Spiral Power** | Gurren Lagann | Will into energy; growth without ceiling, driven by refusing to lose. |
 | 39 | **The Hōgyoku** | Bleach | Grants the holder's true desire over time, at a pace it chooses. Unheld, unused, feared. |
-| 40 | **The Chaos Emeralds — seven** | Sonic | A battery for something that does not exist in this universe. |
+| 40 | **The Power Cosmic** | Marvel | Energy, matter, flight, and the understanding of a wall as a suggestion. *"It is not a gift. It is a salary."* |
 | 41 | **The Triforce** | The Legend of Zelda | A right of judgment, in three triangles, on the back of his left hand. |
 | 42 | **The Kaleidoscope and the Jewel Sword** | Fate | The Second Magic: operation of parallel worlds. Standing between timelines and choosing. |
 | 43 | **The Thu'um** | The Elder Scrolls | Three words at a time, each a command the world obeys. Loud enough to break a city's windows. |
@@ -181,7 +183,7 @@ Sixty-seven entries, opened in ascending order. With the flat opened at 06:20, t
 
 | # | Reward | Source | Notes |
 |---|---|---|---|
-| 61 | **Rimuru Tempest** | That Time I Got Reincarnated as a Slime | A peer and an ally, not a summon. Will not take orders. |
+| 61 | **Character Template: Rimuru Tempest** | That Time I Got Reincarnated as a Slime | Assimilated in full, instantly, without negotiation. Slime physiology — his outline is now negotiable. Magicules. Predator and Great Sage, completed: Raphael and Beelzebuth were fragments of a larger design and have now settled into it. |
 | 62 | **Tsunade** | Naruto | Heals what this Earth cannot. Contracted, expensive, indifferent to rank. |
 | 63 | **The smiths of Erebor** | The Lord of the Rings | Eleven dwarves, contracted for a century, rude about Earth metal. |
 | 64 | **The Unsullied — eight hundred** | A Song of Ice and Fire | Leaderless, loyal, waiting to be told what they are for. |

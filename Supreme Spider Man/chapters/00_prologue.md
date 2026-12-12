@@ -799,9 +799,9 @@ I sat down on a bench that had not existed thirty seconds earlier and put my hea
 
 > **PLATINUM — 25.** The Force — trained to the level of a Jedi Knight. Telekinesis, precognition, the persuasion of minds, and the discipline not to use any of it badly.
 > **PLATINUM — 26.** Ki — the baseline of a world that runs on it. Flight, blasts, and a body that can take a hit from both.
-> **PLATINUM — 27.** The Omnitrix. Ten forms, alien, catalogued, and a master control that removes the timer.
-> **PLATINUM — 28.** A Green Lantern ring and its battery. Constructs of will, hard as steel, and a lantern that will not run out for a very long time.
-> **PLATINUM — 29.** The Sharingan, three tomoe, with the Mangekyō unlocked. Memory, prediction, and two techniques that cost the eyes.
+> **PLATINUM — 27.** The Biomnitrix. Two alien forms at once, fused into one body. Ultimate mode, which evolves any form into the thing it would become if it survived a war. Master control: no timer, no lock, no dial.
+> **PLATINUM — 28.** A blank power ring. No battery, no charge, no colour of its own — until it is told. Recite the oath of any corps on the emotional spectrum and the ring becomes that corps' ring.
+> **PLATINUM — 29.** The Sharingan, with the **Eternal Mangekyō** unlocked. Memory, prediction, and two techniques that will not cost him his eyes.
 > **PLATINUM — 30.** The Philosopher's Stone. Transmutation without circles — and something inside it that is screaming, and has been for a very long time.
 > **PLATINUM — 31.** A Zanpakutō. A sword with a name and a spirit, and a second release that neither of you has earned yet.
 > **PLATINUM — 32.** The Keyblade. A key that opens any lock, including the ones that hold worlds together.
@@ -814,13 +814,19 @@ It didn't arrive as a power. It arrived as a *quiet*. A vast, patient, slightly 
 
 The ki was simpler and much louder. I put a hole in the floor of the room, then a second hole, then stopped because the room had started to look like a war zone and I was the war.
 
-The Omnitrix clamped onto my wrist and immediately started arguing with me in a language of beeps.
+The Biomnitrix clamped onto my wrist and immediately started arguing with me in a language of beeps.
 
-**«It has opinions,»** Raphael said. **«I have already read it. It has ten forms and a lock that I have removed. Do not become anything large indoors.»**
+**«It has opinions,»** Raphael said. **«I have read it. Two forms at once, fused — the original could not do that. Ultimate mode, which takes a form and evolves it into whatever it would become if it survived a war. And master control, which removes the timer, the lock and the dial. Do not fuse anything large indoors. I mean it.»**
 
-The ring chose me before I chose it, which I found embarrassing, and then a green wall the size of a truck stopped a falling beam I had knocked loose two minutes earlier, which I found less embarrassing.
+The ring arrived blank.
 
-The Sharingan is not a gift. I want that on the record. It is a *lens* that makes the world slow down and your memory perfect, and it comes with a price that the System described in one flat sentence and that I have not paid yet and am not looking forward to.
+That was the first thing about it. A band of grey with no light in it at all, and it stayed grey until I said something out loud that I had not planned to say, which was: *in brightest day, in blackest night.*
+
+It turned green. It turned green and the room filled with a wall the size of a truck, and I stood there with my hand out and my heart going, and then — because I am who I am — I tried another one, and it turned red, and the wall became a claw.
+
+**«It has no battery,»** Raphael said. **«It runs on the oath. Nine spectra, nine oaths, and I have written all nine down for you, because you will not remember them under pressure.»**
+
+The Sharingan is not a gift. I want that on the record. It is a *lens* that makes the world slow down and your memory perfect — and this one is the Eternal kind, which means the two techniques that would have blinded me inside a decade will not, and I will not have to do the thing that people in that world do to keep them.
 
 The Stone is worse. I picked it up and it was warm and it *knew* me, and underneath the warmth there was a noise like a room full of people at the far end of a corridor, all of them talking at once, and none of them saying anything I wanted to hear.
 
@@ -840,12 +846,16 @@ And the Keyblade — a slab of something that was not metal, with a key for a hi
 
 ### Diamond — two
 
-> **DIAMOND — 33.** Physiology template: Kryptonian. A blueprint, not a body. Applied at your discretion, at your pace, or refused.
+> **DIAMOND — 33.** Character Template: Superman — the Strange Visitor. The complete physiology and powerset of the last son of a dying world, assimilated. Flight, invulnerability, strength without a stated limit, heat vision, freeze breath, and senses that hear a city at once.
 > **DIAMOND — 34.** Physiology template: Saiyan. The same offer, with a different cost. Includes the potential, not the training.
 
-"Two templates."
+"A character template and a species."
 
-**«Two species that live under a sun and become something else. One is a fortress. The other is a furnace. Neither is applied. You may take one, both, half of one, or neither, and I would like you to take a month to decide, because you are the only body you have.»**
+**«Not the same thing at all, and I would like you to notice the difference. The Kryptonian was a blueprint. This is a *man* — his body, his powers, his instincts, compressed into something that can be worn. It goes in at once and beds in over weeks, and until it has bedded in you will be strong in ways that do not match each other, which is a very good way to break a door you meant to open.»**
+
+"And the other?"
+
+**«A species, not a man. The furnace rather than the fortress. You may take one, both, half of one, or neither, and I would like you to take a month to decide, because you are the only body you have.»**
 
 "Why offer me both?"
 
@@ -899,9 +909,15 @@ It lunged. It reached me. And then it was standing where it had started, and it 
 
 **«The part where anything that comes at you will remember, forever, that it came at you and achieved nothing. You have been given a weapon that does not kill people. It just makes them certain.»**
 
-The **Phoenix** arrived like a hot coin dropped down my spine, and it did not feel like a power at all. It felt like a tenant.
+The **Phoenix** arrived like a hot coin dropped down my spine, and it did not feel like a power at all. It felt like a tenant — and not a fragment of one, either. A champion.
 
-*Oh,* said something in the back of my head, in a voice that was neither mine nor Raphael's, and was extremely interested in me. *There you are.*
+> **MYSTIC.** Champion of the Phoenix Force. Fire, rebirth, telepathy, and the attention of something that has eaten stars. It does not share. It does not forgive. It chose.
+
+*Oh,* said something in the back of my head, in a voice that was neither mine nor Raphael's, and was extremely interested in me. *There you are. I have been looking for a champion for a very long time and everyone else wanted to be saved by me. You want to be the one who does the saving. I like that. I like that a great deal.*
+
+"Raphael. It's talking to me."
+
+**«I heard it. It is not a fragment. It is the whole thing, wearing a small enough piece of itself to fit in a chest cavity, and it has decided you are its champion. I want you to understand that this is not a promotion. It is a *posting*.»**
 
 "Raphael."
 
@@ -909,7 +925,7 @@ The **Phoenix** arrived like a hot coin dropped down my spine, and it did not fe
 
 "What is it?"
 
-**«A fragment of something that burns worlds and comes back from the ashes of itself. It is not evil. It is not good. It is *hungry for significance*, and you have just become the most significant thing on this planet, so it is going to be very fond of you, and I would like you to be careful about how much you enjoy that.»**
+**«Something that burns worlds and comes back from the ashes of itself. It is not evil. It is not good. It is *hungry for significance*, and it has just made you its champion on a planet where significance is the only currency that never inflates.»**
 
 *I can hear you both,* the voice said, delighted. *This is going to be fun.*
 
@@ -927,7 +943,9 @@ I looked at it for a while without closing my hand.
 
 **«Good. Keep that. It is the only thing in the box that could kill you by giving you what you want.»**
 
-**The Chaos Emeralds** came as seven stones in a line, floating, each one the size of a fist and none of them any colour that has a name. Raphael said they were a battery for something that did not exist in this universe, and then he said that this was, on reflection, the single most alarming sentence he had produced all morning.
+**The Power Cosmic** settled in behind the ribs like a second circulation — energy, matter, flight, the ability to look at a wall and understand it as a suggestion. Raphael described it in one line and then refused to elaborate for a full minute, which is his way of being impressed.
+
+**«It is the power that powers a herald,»** he said eventually. **«Galactus makes those. It is not a gift. It is a *salary*.»**
 
 **The Triforce** did not appear. It *settled*, into the back of my left hand, three triangles in gold, and Raphael went quiet for eleven seconds, which for him is a very long time.
 
@@ -1107,19 +1125,29 @@ The territory came as three windows.
 
 ---
 
+Before the people, there was a template — and it was not offered, it was *applied*.
+
+> **MYSTIC.** Character Template: Rimuru Tempest. Slime physiology. Magicules. Predator. Great Sage. Assimilated in full, at once, without negotiation.
+
+I want to describe this properly, because it is the only thing that happened that morning which I did not enjoy and would not give back.
+
+There was no door and no conversation. There was a *tide* — a rising, enormous, patient tide of something that was not magic and not matter, and it came up through the floor of the room and through the soles of my feet and into every cell I had, and my body stopped being a body for about four seconds and became a *shape* that a body was one option for.
+
+I could feel my own outline become negotiable. I could feel what it would be like to be a puddle, a wolf, a man in a suit, a man who was not Peter Parker at all.
+
+And then the two things in my chest that had been with me since the first second — the Sage and the Glutton — *turned over*.
+
+I don't have a better word for it. They had been complete, as far as I knew. They had not been complete. They had been *fragments of a larger design*, handed to a stranger with the rest of the design left in the box, and now the rest of the design had arrived and they settled into it like a key into a lock that had been cut for it in another world.
+
+**«Oh,»** Raphael said, and it was the first time all morning that he sounded surprised. **«Oh. That is what I am. I had wondered.»**
+
+"Are you all right?"
+
+**«I am considerably more than all right. I am *finished*. I have been a very good fragment of myself for four hours and I did not know it, and now I am whole, and I would like a moment.»**
+
+I gave him a moment. I stood in the middle of a white room in a body that could be anything, and waited, and after about eleven seconds he said: **«Thank you. I am ready. Also, you are leaking magicules into the floor. Stop.»**
+
 The people came as *contracts*, which is the only way Raphael would allow them to come.
-
-**Rimuru Tempest** arrived through a door I did not open, which is exactly the kind of thing he does, and stood there in human form with his hands in his pockets and looked at me with the flat, friendly, absolutely unreadable expression of something that has been a slime, a demon lord and a god, in that order.
-
-"You're not what I expected," he said.
-
-"You're exactly what I expected."
-
-He laughed. Then he said: "I'm not yours. I want that clear. I'll help, because you're interesting and because this world is a mess and because I'm bored, but I'm not a summon and I'm not a servant and the day you try to give me an order is the day you find out what I actually am."
-
-"Deal."
-
-"Deal." He looked around the white room. "Nice place. Terrible decorating."
 
 **Tsunade** came with a contract that Raphael wrote in four languages and made her read aloud, and she read it with the expression of a woman who has signed better ones. She can heal what this Earth cannot. She charges. She does not care who I am.
 
