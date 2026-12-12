@@ -1,0 +1,204 @@
+# Bleach: Infinite Horizons — Series Bible
+
+**Status: DRAFT v3 — awaiting approval.** Two items open: the Schrift α, and the gacha rows not yet locked (3 and 5–17). No fiction is written before approval.
+
+Calendar used throughout: **SSY 0 = the founding of the Gotei 13.** Canon present = SSY +1,000. Shura is born **SSY −340** — 340 years before the Gotei, and 140 years before Yhwach.
+
+---
+
+## 0. Canon anchors
+
+Each of these is sourced; everything else about the years before the Gotei's founding is invention, and every join is marked.
+
+- The Gotei 13 was founded roughly 1,000 years before the canon timeline by Genryūsai Shigekuni Yamamoto, who personally recruited Yachiru Unohana — then known as the most diabolical criminal in Soul Society — as a founding captain and the first Kenpachi. The first generation's thirteen captains are named in supplementary material and the Thousand-Year Blood War anime. *(Bleach manga ch. 504, ch. 155; Bleach: Can't Fear Your Own World; "Gotei 13", Bleach Wiki.)*
+- Unohana named herself Yachiru; she later took the name Retsu. Canon never records a birth name. *(Bleach manga ch. 523–526; "Retsu Unohana", Bleach Wiki.)*
+- The Genji School — later Shin'ō Academy — was founded around 2,000–2,100 years before canon, with Yamamoto as its head instructor. He is therefore already an old schoolmaster during Shura's childhood. *(Bleach manga ch. 504, ch. 155; "Shin'ō Academy", Bleach Wiki.)*
+- Soul Society, the Seireitei, the cycle of souls and the five great noble houses predate her by roughly a million years, created by sealing the Soul King. The crystal holding him can be broken only by one who is Shinigami, Hollow, Quincy and Fullbringer at once. *(Bleach: Can't Fear Your Own World; "Soul King", Bleach Wiki.)*
+- Yhwach is believed born approximately 1,200 years before canon — SSY −200. He does not exist during Arc 1. *(Bleach: Can't Fear Your Own World; "Timeline of Events", Bleach Wiki.)*
+- Tenjirō Kirinji invented Kaidō and later taught it to Unohana; Ōetsu Nimaiya invented the Asauchi; Ichibe'e Hyōsube named Shikai and Bankai and has existed since the three worlds were made. All three are alive in her era. *(Bleach manga ch. 516, ch. 521, ch. 564; "Royal Guard", Bleach Wiki.)*
+- Vasto Lorde is the highest Menos evolution, human-sized, and its combat power is said to exceed that of Gotei captains. Arrancar abilities include Hierro, High-Speed Regeneration, Sonído, Bala, Cero, Cero Oscuras, Gran Rey Cero, Pesquisa, Garganta, Descorrer, Resurrección and — in one recorded case — Segunda Etapa. *(Bleach manga ch. 197, ch. 345; "Hollow" and "Arrancar", Bleach Wiki.)*
+- Yhwach's powers comprise Soul Distribution, Auswählen, Sankt Altar, Blut Vene and Blut Arterie, Blut Vene Anhaben, Sankt Zwinger, Hirenkyaku, Ransōtengai, Sklaverei, Quincy: Vollständig, and the nominal Schrift "A", The Almighty — omni-precognition and the rewriting of futures. *(Bleach manga ch. 514, ch. 565, ch. 607, ch. 615; "Yhwach" and "The Almighty", Bleach Wiki.)*
+- Fullbring manipulates the soul inside matter, with Bringer Light as its movement art. Book of the End inserts its wielder into a target's past; Shun Shun Rikka rejects phenomena in three modes. *(Bleach manga ch. 428, ch. 468; "Fullbringer", "Shūkurō Tsukishima", Bleach Wiki.)*
+- The original sixth captain of the Gotei 13 was Furōfushi Saitō — a woman whose history canon does not record. *(Bleach manga ch. 504; "Gotei 13", Bleach Wiki.)*
+
+---
+
+## 1. Protagonist
+
+**Unohana Shura** (修羅). Adopted younger sister of Unohana Yachiru. Not blood — found, named and raised by the Unohana household in the outer districts, born SSY −340. That is what makes the hybrid legal: none of her four natures comes from this world's lineages, so none of them has to be explained by them.
+
+### The reincarnation and the four wishes
+
+She died in a world that had manga in it, was offered a reincarnation, and negotiated. Four wishes, granted before her first breath, spent and irrevocable.
+
+- **W1 — Absolute mastery.** Any skill, art, discipline or weapon she takes up, she holds at the peak that discipline can reach. No learning curve, no plateau, no decay.
+- **W2 — Absolute knowledge.** Complete theoretical and practical understanding, deeper than any living practitioner, of: Reiryoku, Reiatsu, Reiraku, Reikaku, Zanjutsu, Hakuda, Hohō, Shunpo, Shunkō, Kidō, Hadō, Bakudō, Kaidō; Soul Distribution, Auswählen, Sankt Altar, Blut Vene, Blut Arterie, Blut Vene Anhaben, Sankt Zwinger, Hirenkyaku, Heilig Bogen, Heilig Pfeil, Ransōtengai, Sklaverei, Quincy: Vollständig; and the full Vasto Lorde-class Arrancar kit. This is what makes her Royal Guard grade at nine.
+- **W3 — A four-natured soul.** Shinigami, Hollow, Quincy and Fullbringer held as one, in conflict with nothing, owed to nobody.
+- **W4 — The Omniverse Gate.** Free travel between worlds.
+
+### Tiers
+
+| Age | Tier |
+|---|---|
+| 0–3 | F — sealed, human-level body |
+| 3–6 | D — seated officer to lieutenant |
+| 6–9 | C — captain |
+| 9–12 | B — senior captain |
+| 12–15 | **A — Royal Guard grade** |
+| 15+ | S — beyond anything in the era |
+
+She reaches Royal Guard grade at twelve. Arc 1 ends with her at seventeen, fully mastered, and nothing in Soul Society able to measure her.
+
+### Personality
+
+Loud where Retsu is soft. Talks over people, laughs from the stomach, no honorifics, no manners, no distance. Instant temper, gone in ninety seconds. Openly greedy for food, drink, fighting and being looked at. Adores her allies embarrassingly, picks favourites in public, kills with relish and says so. A tactician who refuses dignity.
+
+**Tell:** she cannot be quiet when it matters. Any plan that needs her silence fails.
+
+---
+
+## 2. Powers
+
+### Zanpakutō 1 — Gakidō (餓鬼道, Path of Hungry Ghosts)
+
+Her Shinigami and Hollow sides in one spirit. Two mouths on one skull: **Zan** speaks in courtly Japanese; **Kū** only laughs and repeats her words half a second late.
+
+- **Shikai** — *"Starve, Gakidō."* A segmented chain of iron jaws. Every wound it opens drinks reiryoku and pours it back into her as healing. Ambient reishi leans toward her like water downhill.
+- **Bankai — Gakidō: Hyakki Yagyō** (Night Parade of a Hundred Demons). Every soul she has devoured rises as a Hollow-masked soldier bound to her. The ceiling is her actual kill count; she can never conjure a soldier from nothing. Fully mastered: no hidden cost, no voices, no upkeep. She commands legions and is healed by their presence.
+- **Resurrección** — *"Devour me, Hambre Eterna."* Full Arrancar kit: Hierro, High-Speed Regeneration, Sonído, Bala, Cero, Cero Oscuras, Gran Rey Cero, Pesquisa, Garganta, Descorrer, spirit weapon.
+- **Segunda Etapa** — *Hambre Eterna: Segunda Etapa.* A black sun. Everything in range bleeds reiryoku to her.
+
+### Zanpakutō 2 — Shinrabanshō (森羅万象, All Creation)
+
+**Finalised.** Her Quincy and Fullbringer sides at the end of what they can be: a Quincy dominates reishi, a Fullbringer commands the soul inside matter, and Shinrabanshō does both at once, on everything, without asking.
+
+The spirit is a figure composed of every object in the world overlapping — a thousand swords, walls, rivers, bones and stars in one silhouette, constantly reshuffling. It speaks in unison with a thousand voices and has only ever said one thing: *as you say.*
+
+**Realm — the World Under Her Hand.** A horizon always exactly as far away as she wants it.
+
+- **Shikai** — *"Order all creation, Shinrabanshō."* The blade does not change shape; it stops being a sword and becomes a title deed. Every object, surface, particle and soul within her perception is hers to command. Walls peel up and fold into a cage; the air under her feet hardens into a staircase she never looks at; a hundred blades assemble from the ground and hang in a wheel above her head; an enemy's armour walks off their body; a spirit weapon, a Cero, a barrier is reishi, so it is hers and comes apart mid-flight; a mountain's soul is informed that it is lying down; distance becomes a suggestion. She strikes from any point in her field, from any object, at any angle, simultaneously. There is no "behind her" inside it.
+- **Bankai — Shinrabanshō: Tenkyū no Rin** (天穹の輪, Ring of the Heavenly Vault). The sky closes into a dome of polished reishi, and the dome is a mirror. Every reflection is an aperture and she is in all of them at once — one woman standing in a hundred places, not copies. Inside the Ring every surface, particle and soul is an extension of her body; nothing moves, falls, burns, heals or dies without her permission. Anyone she brings inside stays inside.
+
+### Hollow — Vasto Lorde class
+
+Full Arrancar kit as listed under Resurrección, including Segunda Etapa. The Hollow is not a separate spirit: it is Kū, the second mouth of Gakidō.
+
+### Quincy — Schrift α
+
+She holds every one of Yhwach's powers at his own level: Soul Distribution, Auswählen, Sankt Altar, Blut Vene and Blut Arterie, Blut Vene Anhaben, Sankt Zwinger, Hirenkyaku, Heilig Bogen and Heilig Pfeil, Ransōtengai, Sklaverei, Quincy: Vollständig.
+
+**She does not have The Almighty.** Her Schrift is Alpha; her Sternritter, if she raises any, carry Greek letters.
+
+**The Schrift itself is still open — pending selection.**
+
+Sternritter of her own: yes, from Arc 3 — twelve founders, Schriften Beta through Mu, order named the **Alphabetos**.
+
+### Fullbring — Kotodama (言霊, word-spirit)
+
+Bound to her soul, not to any object. She can channel it through a thing or through nothing at all.
+
+- **Naosu** — reject harm done to a thing or a person, with no barrier.
+- **Kizamu** — rewrite a thing's history, with no blade.
+- **Kuchiru** — unmake.
+
+Stronger than Book of the End and Shun Shun Rikka combined: one needs a blade to cut a past, the other needs a shield to reject a phenomenon, and Kotodama needs neither. No cost, no medium, no limit beyond her attention.
+
+---
+
+## 3. Gacha
+
+One pull every year of her life, counted from birth. Every pull god-tier. Graded God I (omniversal) to God III (high).
+
+**Rows 0, 1, 2 and 4 are locked. Rows 3 and 5–17 are proposals awaiting sign-off.**
+
+| Yr | Pull | Tier | Grants | What it changes in her |
+|---|---|---|---|---|
+| 0 | Ultimate Skill: Wisdom Lord — Raphael | God II | Autonomous thought-partner; analysis; can cast through her | Two voices in her head from the first breath |
+| 1 | Ultimate Skill: Gluttonous Lord — Beelzebuth | God II | Devour and store matter, energy, ability | Hunger becomes literal; she eats a goat at eighteen months |
+| 2 | Annihilation Maker (Balance Breaker unlocked) | God II | Unlimited monsters from imagination | Real playmates, then real soldiers, and they adore her |
+| 3 | *proposed:* All Fiction | God I | Turn any fact into fiction; undo events, wounds, death | Consequence stops applying to her |
+| 4 | Biomnitrix (Ultimate forms, Master Control) | God III | Any species' form, ultimate-evolved, instant, no timeout | Her body stops being fixed |
+| 5 | *proposed:* Mystic Eyes of Death Perception | God II | See and cut the lines of death in anything, including concepts | She can kill an idea |
+| 6 | *proposed:* Path to Victory | God II | Perfect path to any achievable goal | She can win anything and it bores her |
+| 7 | *proposed:* Vector Manipulation | God II | Control of all vectors touching her; reflection field | Nothing touches her unless she allows it |
+| 8 | *proposed:* Heaven's Feel | God I | Materialise the soul; exist without a body | Destroying her body stops being a way to kill her |
+| 9 | *proposed:* Instant Death | God II | Anything that targets her with lethal intent dies | She can never be ambushed |
+| 10 | *proposed:* The End | God II | Copy any ability she sees and perfect it | Nothing she fights stays unique to her enemy |
+| 11 | *proposed:* Gold Experience Requiem | God I | Return any action and its consequence to zero | The most absolute "no" in her kit |
+| 12 | *proposed:* The Rinnegan, all Paths | God II | Gravity, soul extraction, revival, absorption, six bodies | She can raise the dead |
+| 13 | *proposed:* Kaleidoscope | God I | Operation of parallel worlds | She can hold a sword she never owned |
+| 14 | *proposed:* Shadow Monarch's Arise | God III | Raise the dead as shadow soldiers | Merges with Hyakki Yagyō into one army |
+| 15 | *proposed:* Limitless + Six Eyes | God II | Infinite space between her and harm; perfect perception | No attack arrives |
+| 16 | *proposed:* The Phoenix Force | God I | Cosmic fire, resurrection, planetary telepathy | A fragment of creation lives in her chest |
+| 17 | *proposed:* The Speed Force | God I | Speed without limit; time travel; infinite mass | Distance and time stop being obstacles |
+| 18–25 | **Banked — deliberately unpulled** | — | Held in reserve | She stops pulling at eighteen; power has stopped being the constraint |
+
+---
+
+## 4. Cast
+
+- **Unohana Yachiru** (canon) — adopted elder sister; the one person she never outgrows loving. Serene, formal, motherly, already a monster underneath.
+- **Furōfushi Saitō** (canon name) — the sixth captain of the original Gotei 13, whose history canon never records. Shura wears it.
+- **Genryūsai Shigekuni Yamamoto** (canon) — schoolmaster of the Genji School, already the strongest man alive, watching her like weather.
+- **Tenjirō Kirinji** (canon) — "Lightning-Fast Tenjirō," not yet Royal Guard, not yet the inventor of Kaidō.
+- **Ichibe'e Hyōsube** (canon) — the Monk Who Calls the Real Name; the one being in the era who could take a blade from her by speaking.
+
+### Love interests — candidates from other fiction, none serious before canon
+
+- **Esdeath** (*Akame ga Kill*). Adds: a conqueror who would never flinch at her appetite, and a rival who understands her bloodlust as a philosophy rather than a flaw. Costs: her doctrine of the strong ruling is seductive, and the story tilts toward empire whenever she is on the page.
+- **Makima** (*Chainsaw Man*). Adds: control as a native language — the only person who plays a longer game than Shura does. Costs: everything she offers is a leash, so the plot turns paranoid and no warmth on the page can be trusted.
+- **Integra Hellsing** (*Hellsing*). Adds: a human who commands monsters by will alone, forcing Shura to respect frailty. Costs: she is mortal, so the relationship is a countdown and every arc with her ends in grief.
+
+Arc 1 contains no romance. She is a child for most of it and it will not be written otherwise.
+
+---
+
+## 5. Arc map
+
+| # | Title | Size | Era / world | Premise | Cliffhanger |
+|---|---|---|---|---|---|
+| 1 | **The Hungry Ghost** | Small (15–25) | SSY −340 → −323, Soul Society | Reincarnation, four wishes, a pull every birthday, birth to seventeen — a god learning what her own hands can do while a quiet sister teaches her to be loved | She chooses to leave, takes the name Furōfushi Saitō, and lets Yachiru believe she died |
+| 2 | A World Without Reishi | Medium (35–45) | Omniverse, original world | Stripped of every advantage that matters, she has to be a person | Word reaches her that her sister has begun to be called Kenpachi |
+| 3 | The Alphabet | Medium (35–45) | SSY −300s, Hueco Mundo and Soul Society | She raises her own Sternritter, Beta through Mu, and takes Hueco Mundo's crown | The five noble houses name her a threat, and Hollow and Shinigami ally for the first time — against her |
+| 4 | **Kenpachi** | Large (60+) | SSY 0, the founding and the first Shinigami–Quincy war | She joins the Gotei as Furōfushi Saitō, sixth captain — silent, formal, unremarkable, wearing her sister's manners as a mask — and fights the Lichtreich beside the one person she cannot let look too closely | Yhwach is defeated and not killed, and she lets it happen because the story needs him alive |
+| 5 | The Two Names | Small (15–25) | SSY −990s | The schism: Yachiru becomes Retsu, and Shura cannot follow her into gentleness | She leaves Soul Society for good |
+| 6 | Omniverse: The Bright War | Medium (35–45) | A superhero world | She fights a war whose rules are written by committee | She brings something home that cannot survive in Soul Society |
+| 7 | **The Return** | Large (60+) | Canon timeline | She comes back after a thousand years and Yachiru finally recognises her — in the Fourth Division, across a courtyard, over a cup of tea | Unohana Retsu says her name out loud for the first time in a millennium |
+
+Every arc ends on a door that opens, not a wall that closes.
+
+---
+
+## 6. Canon-divergence ledger
+
+| ID | Canon | Here | When | By whose action |
+|---|---|---|---|---|
+| D-1 | Unohana has no recorded sibling | An adopted younger sister, Shura | SSY −340 | Shura's existence |
+| D-2 | The original sixth captain is a name with no recorded history | That captain is Shura in disguise | SSY 0 | Shura |
+| D-3 | Kirinji invents Kaidō and teaches it to Unohana | Shura has it from birth and teaches it to others | SSY −330s | Shura |
+| D-4 | Asauchi are named by Ichibe'e; one blade per soul | Two Zanpakutō — a Hollow half and a Quincy half — named by nobody but her | SSY −333 | Shura |
+| D-5 | Unohana believes she has no living family | She believes Shura died at seventeen | SSY −323 | Shura |
+| D-6 | The Lichtreich war ends with Yhwach sealed, not slain | Unchanged — and Shura could have ended him and chose not to | SSY 0 | Shura |
+| D-7 | Unohana's history has no reunion | She recognises Shura in the canon era | Canon timeline | Shura's return |
+
+---
+
+## 7. Continuity log
+
+Entries later chapters must honour. Counters here are live, not decorative.
+
+1. **Devoured count** — the exact ceiling on Hyakki Yagyō. Starts at 0.
+2. **Wishes** — four, spent at birth. Cannot be added to.
+3. **Banked pulls** — 8 by SSY −323.
+4. **Banked wishes** — none; the four are spent.
+5. **The false name** — Furōfushi Saitō, adopted SSY −323; and the death Yachiru believes.
+6. **Names and dates** — Shura born SSY −340; Yachiru's self-naming; the Genji School; Kirinji pre-Royal Guard; Ichibe'e's authority over true names.
+7. **Promises and debts** — added per chapter, with the chapter that created them.
+
+---
+
+## 8. Open items before Arc 1
+
+1. **Schrift α** — selection pending.
+2. **Gacha rows 3 and 5–17** — proposals awaiting sign-off.
+3. **Arc 1 boundary** — confirmed as birth to seventeen, with the Gotei arc at #4.
