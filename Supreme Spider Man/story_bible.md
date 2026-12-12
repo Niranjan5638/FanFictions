@@ -13,7 +13,7 @@ Living continuity. Updated at the end of every chapter. Nothing here is invented
 | **Public identity** | Peter Benjamin Parker, 27, of Forest Hills, Queens |
 | **Body** | Peter Parker's, at 27 years 8 months. Five foot ten. Scar over the left eyebrow; scar across the left thumb knuckle. |
 | **Soul** | A reader from Mumbai — twenty-nine, software, died in the rain on a Tuesday. Original name private; not used in-world. |
-| **State** | One hour and change old, physically at 10× baseline, emotionally unsteady, functionally in control |
+| **State** | Three hours old. 10× baseline, thirty-one Mystic pulls in a box, emotionally unsteady, functionally in control |
 | **Voice** | First person. Wry, fast, arithmetic-minded. Makes lists. Swears in Hindi when startled. |
 | **Goals (stated)** | Keep the name. Stop apologising for existing. Build something that cannot be taken away. |
 | **Unstated** | Find out who he is when nobody is asking him to be Peter Parker |
@@ -42,7 +42,7 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 
 **Not yet taken:** the Kryptonian template. Offered, not applied.
 
-**Not yet revealed:** five Vault entries classified as *concepts & mysteries*.
+**In the Vault, unopened:** **31 Mystic**, 7 Legendary, 9 Diamond, 5 Platinum, 5 Gold, 6 Silver, 5 Bronze — 68 entries in total, after the full cascade of 3 May 2014. Five Mystic entries are classified as *concepts & mysteries* and have not been named. Standing policy: everything is upgraded to the highest tier it will reach.
 
 ## C. Assets and finances
 

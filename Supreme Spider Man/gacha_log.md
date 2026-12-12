@@ -108,35 +108,65 @@ Anchor date: **10 August 1986**. Elapsed: **10,128 days**.
 
 ---
 
-## Standing totals after 3 May 2014
+## State after the test merge and the first 18 pulls
 
-| Rarity | Remaining |
-|---|---|
-| Bronze | 8,128 |
-| Silver | 1,646 |
-| Gold | 723 |
-| Platinum | 332 |
-| Diamond | 110 |
-| Legendary | 55 |
-| Mystic | 27 |
-| **Unopened** | **12,803** |
+| Rarity | Before the 18 | Opened | Remaining |
+|---|---|---|---|
+| Bronze | 8,128 | 3 | 8,125 |
+| Silver | 1,646 | 2 | 1,644 |
+| Gold | 723 | 3 | 720 |
+| Platinum | 332 | 3 | 329 |
+| Diamond | 110 | 3 | 107 |
+| Legendary | 55 | 2 | 53 |
+| Mystic | 27 | 2 | 25 |
+| **Total** | **11,021** | **18** | **11,003** |
 
-Unopened **concepts & mysteries: 5.** Deliberately not revealed.
+*(The test merge of 2,000 Bronze into 200 Silver destroyed 1,800 pulls outright — 10 becomes 1 — which is why the total fell from 12,821 to 11,021.)*
 
 ---
 
-## Reference: total merge to the top
+## Full upgrade — 3 May 2014, ~07:05
 
-If every pull were merged upward at 10:1, the cascade would be:
+Standing instruction given by the host: **all eligible pulls upgraded to the highest tier they will reach.**
+
+Raphael's objection, recorded at the host's explicit request: *"You will be a god with no van."*
 
 | Step | Consumes | Yields | Remainder |
 |---|---|---|---|
-| Bronze → Silver | 10,128 | 1,012 Silver | 8 Bronze |
-| Silver → Gold | 2,458 | 245 Gold | 8 Silver |
-| Gold → Platinum | 968 | 96 Platinum | 8 Gold |
-| Platinum → Diamond | 428 | 42 Diamond | 8 Platinum |
-| Diamond → Legendary | 152 | 15 Legendary | 2 Diamond |
-| Legendary → Mystic | 70 | 7 Mystic | 0 Legendary |
-| **Final** | | **34 Mystic** | plus the leftovers above |
+| Bronze → Silver | 8,125 | 812 Silver | 5 Bronze |
+| Silver → Gold | 2,456 | 245 Gold | 6 Silver |
+| Gold → Platinum | 965 | 96 Platinum | 5 Gold |
+| Platinum → Diamond | 425 | 42 Diamond | 5 Platinum |
+| Diamond → Legendary | 149 | 14 Legendary | 9 Diamond |
+| Legendary → Mystic | 67 | 6 Mystic | 7 Legendary |
 
-Not taken. Recorded so the arithmetic stays checkable.
+**Result: 31 Mystic.** Total Vault entries: 68.
+
+---
+
+## Standing totals after the cascade
+
+| Rarity | Unopened |
+|---|---|
+| Mystic | **31** |
+| Legendary | 7 |
+| Diamond | 9 |
+| Platinum | 5 |
+| Gold | 5 |
+| Silver | 6 |
+| Bronze | 5 |
+| **Total** | **68** |
+
+Unopened **concepts & mysteries: 5** — inside the Mystic tier, deliberately not revealed.
+
+**Achievements: 0.** Still nothing earned in this incarnation.
+
+---
+
+## Standing policy
+
+Every eligible pull is upgraded as soon as a tier reaches ten. New pulls accrue on the original schedule and cascade upward at the next opportunity. Nothing below Mystic is expected to survive a day in the Vault again.
+
+Recorded so that the arithmetic stays checkable, and so that the objection stays on the record:
+
+> *"You now own thirty-one things that could each end a civilisation, and no van."* — Raphael, 3 May 2014

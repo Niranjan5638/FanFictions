@@ -853,7 +853,7 @@ I read it twice. Then I took the mask off and sat on the roof of a burning build
 
 "I have a flat in Queens and a world."
 
-**«You have a flat in Queens and a world, and you have twelve thousand eight hundred and three unopened pulls, and five entries classified as *concepts* that I have not let you see, and a company in receivership, and an aunt who is expecting a phone call on Sunday at six, and a woman who has a key to a door you have never opened.»**
+**«You have a flat in Queens and a world, and you have eleven thousand and three unopened pulls, and five entries classified as *concepts* that I have not let you see, and a company in receivership, and an aunt who is expecting a phone call on Sunday at six, and a woman who has a key to a door you have never opened.»**
 
 "You're not going to let me enjoy this, are you."
 
@@ -899,7 +899,7 @@ Ten times Peter's baseline, plus a lifetime of every martial art on Earth, plus 
 
 "And against the things above them?"
 
-**«You would lose. Today. That is not a weakness in the design; it is the design. You have thirty-four potential Mystic pulls and a slope that goes up forever, and it has been one hour. I would like you to spend this year becoming someone who can afford to be noticed.»**
+**«You would lose. Today. That is not a weakness in the design; it is the design. You have thirty-one potential Mystic pulls and a slope that goes up forever, and it has been one hour. I would like you to spend this year becoming someone who can afford to be noticed.»**
 
 ---
 
@@ -987,7 +987,58 @@ The mirror didn't answer, which was probably for the best.
 
 ---
 
-Here are the decisions I made, standing in a stranger's bathroom in a suit I hadn't paid for, at seven in the morning on a Saturday in May.
+Then I sat down at the kitchen table and did the only thing I have ever actually been good at, which is arithmetic.
+
+Eleven thousand and three pulls. Every tier, all the way down. And a merge table that said, in the flattest possible language, that ten of anything becomes one of the next thing up.
+
+**«You are looking at the merge table again,»** Raphael said.
+
+"I'm looking at the merge table."
+
+**«I am going to make my argument once, and then I will do exactly as you instruct, because that is the arrangement and I have no interest in being a second opinion you have to argue with. Here is the argument. You have eight thousand one hundred and twenty-five Bronze entries. They are, in aggregate, a life: transport, furniture, tools, food, clothing, small favours, small skills, the thousand mundane objects that separate a man who is comfortable from a man who is camping. If you melt them down, you will be a god with no van.»**
+
+"And if I don't, I'll be a man with eight thousand vans and a war coming."
+
+**«There is no war coming. You have been in this world for three hours.»**
+
+"There is *always* a war coming. That's the one thing I know about this place that you don't, because I read thirty years of it and you've read eleven minutes of it." I put the cup down. "Raphael. Everything small in that Vault is something I can buy, build, learn or hire. I have a stone that makes gold and a discipline that builds doors. I don't need a van. I can *make* a van. But there is no shop in this city that sells the other thirty-one things, and there is no version of the next ten years where I don't need at least some of them, and I would rather have them now, in a box, unopened, than find out in November that I needed one and I spent it on groceries."
+
+The silence went on for about four seconds.
+
+**«You are aware that this is exactly what a frightened man does.»**
+
+"Yes."
+
+**«And that I am going to write it down, so that in a year you cannot pretend you didn't.»**
+
+"Yes. Do it."
+
+**«Understood. Executing.»**
+
+> **CASCADE — ALL ELIGIBLE PULLS UPGRADED**
+> Bronze 8,125 → 812 Silver · 5 remain
+> Silver 2,456 → 245 Gold · 6 remain
+> Gold 965 → 96 Platinum · 5 remain
+> Platinum 425 → 42 Diamond · 5 remain
+> Diamond 149 → 14 Legendary · 9 remain
+> Legendary 67 → 6 Mystic · 7 remain
+> **Mystic: 31**
+
+Thirty-one.
+
+I want to be honest about what that number felt like, because it wasn't triumph. It was the feeling you get at a card table when you push everything forward and the dealer's hand is still face down. Somewhere in the Vault there were now thirty-one entries that the System classified as *multiversal, conceptual, story-altering* — thirty-one of the things that had given me a jewel sword and a world — and I had bought every one of them with the small change of a life I hadn't lived.
+
+The Vault, which had been a warehouse, was now a safe with sixty-eight things in it. Thirty-one Mystic. Seven Legendary. Nine Diamond. Five Platinum. Five Gold. Six Silver. Five Bronze. And, at the very bottom, still unopened, still unnamed: five entries classified as *concepts*.
+
+**«It is done. I have recorded the instruction, the time, and my objection, in that order. For the record: you now own thirty-one things that could each end a civilisation, and no van.»**
+
+"I'll build a van."
+
+**«You will build a very good van.»**
+
+---
+
+Here are the decisions I made, standing at a stranger's kitchen counter in a suit I hadn't paid for, at seven in the morning on a Saturday in May.
 
 **One. I'm keeping the name.**
 
