@@ -446,6 +446,8 @@ I sat on the roof with my heart going and thought: *I have three of these. And a
 
 ---
 
+---
+
 The System did not arrive with trumpets.
 
 It arrived the way a browser tab arrives — a small, precise rectangle of information in the lower left of my vision, the kind of thing you could ignore if you wanted to, except that I did not want to, and I sat on a burning rooftop and read it eleven times.
@@ -488,16 +490,14 @@ I opened my mouth. Closed it.
 
 ---
 
-The interface was mechanical. That's the word for it. It didn't talk. It didn't have a personality, or a mascot, or opinions about my choices. It was a set of panels, and the panels were beautiful in the way that a well-made tool is beautiful, and they did exactly one thing: they told me the truth.
-
 > **PULL SCHEDULE**
-> Bronze — 1 per day — **10,128 accrued**
-> Silver — 1 per week — **1,446 accrued**
-> Gold — 1 per fortnight — **723 accrued**
-> Platinum — 1 per month — **332 accrued**
-> Diamond — 1 per quarter — **110 accrued**
-> Legendary — 1 per half-year — **55 accrued**
-> Mystic — 1 per year — **27 accrued**
+> Bronze — 1 per day — **10,128**
+> Silver — 1 per week — **1,446**
+> Gold — 1 per fortnight — **723**
+> Platinum — 1 per month — **332**
+> Diamond — 1 per quarter — **110**
+> Legendary — 1 per half-year — **55**
+> Mystic — 1 per year — **27**
 
 **«The arithmetic is sound,»** Raphael said. **«I have checked it four ways. Ten thousand one hundred and twenty-eight days is twenty-seven years, eight months and twenty-three days, which is consistent with the anchor date and today's date. Nothing about this is a mistake.»**
 
@@ -505,132 +505,26 @@ The interface was mechanical. That's the word for it. It didn't talk. It didn't 
 
 **«Yes.»**
 
-"Where are they?"
+"And it wants me to open twelve thousand of them."
 
-**«That is the interesting part.»**
+**«It does not want anything. It is a machine with a counter. But yes: twelve thousand, eight hundred and twenty-one rewards are sitting in it, unopened, and they are yours, and they are not going anywhere.»**
 
-And the interface changed.
+I sat on the roof and did the arithmetic, because that's what I do.
 
----
+Twelve thousand eight hundred and twenty-one. If I opened one a minute, without sleeping, it would take me nine days. If I opened one a day — which is what a sane man would do, one a day, a treat — I would still be opening Bronze pulls in the summer of 2042.
 
-The Vault was not a list. That was the first mercy of it.
+"Raphael. How do I even *look* at this?"
 
-A list of twelve thousand items would have broken me. I'd have read the first forty and then sat there in the rain until my legs went numb, and the story of the most powerful man on Earth would have begun with a spreadsheet.
-
-The Vault was a *room*. Not a real one — an arrangement of the interface that Raphael built for me in about ninety seconds, using the System's own indexing, so that what I saw was a wall of shelves, and the shelves were categories, and the categories were counts.
-
-> **THE VAULT — 12,821 ENTRIES, ALL DETERMINED, ALL AVAILABLE**
-> Consumables & necessities — 3,904
-> Mundane goods, tools, money, property — 2,610
-> Skills, languages, trades — 2,188
-> Combat technique & physical conditioning — 1,502
-> Technology & schematics — 1,144
-> Weapons & armour — 786
-> Abilities & power systems — 412
-> Bloodlines, physiologies, enhancements — 156
-> Artifacts — 74
-> Characters — 31
-> Locations & dimensions — 9
-> Concepts & mysteries — 5
-
-I read the last line three times.
-
-"Concepts?"
-
-**«Five entries. They are not abilities and they are not objects. The System classifies them as principles. I have examined the descriptions and I am unable to improve on them, which is itself informative.»**
-
-"Show me."
-
-**«Not yet. You are wet, hungry, and sitting on a building that is still, technically, on fire. Open the small ones first. The Mystic tier is not going anywhere and I would prefer you were not distracted when you meet it.»**
-
-I laughed. It was a real laugh, the first one that hadn't been half a sob.
-
-"You're going to be a problem, aren't you."
-
-**«I am going to be the best thing that has ever happened to you, and you are going to find that deeply irritating. Shall we begin?»**
+**«You open one.»**
 
 ---
 
-Two mechanics first. Raphael insisted, and Raphael was right, because Raphael is always right, which I was going to have to learn to live with.
+So I opened one.
 
-**One: achievements.**
-
-> **ACHIEVEMENTS — 0**
-> Pulls are awarded for achievements earned by the host after the anchor of the current incarnation. Prior achievements do not qualify.
-
-"So Peter's entire life doesn't count."
-
-**«Correct. Nor does anything Otto did with it. The System is not sentimental and it does not audit the past. From this moment, you earn.»**
-
-"What counts as an achievement?"
-
-**«The System's criteria are, in my assessment, deliberately loose. Discovery. Creation. Mastery. Consequence. It appears to reward *things that change the world's state*, and it does not care whether the world approves. I would expect it to be generous with you, and I would expect it to be generous in ways you do not predict.»**
-
-**Two: merging.**
-
-> **MERGE RATES**
-> 10 Bronze → 1 Silver
-> 10 Silver → 1 Gold
-> 10 Gold → 1 Platinum
-> 10 Platinum → 1 Diamond
-> 10 Diamond → 1 Legendary
-> 10 Legendary → 1 Mystic
-
-I looked at that for a long time.
-
-**«You are seeing it,»** Raphael said.
-
-"I'm seeing it."
-
-**«Say it, so that I know you have understood it.»**
-
-"If I merged everything — every single pull I have — I could have thirty-four Mystic pulls. Today. Before breakfast."
-
-**«You could. The arithmetic is exact: 10,128 Bronze becomes 1,012 Silver and leaves eight Bronze. Everything up the chain follows. Thirty-four Mystic entries, and a handful of loose change at every tier.»**
-
-"And if I did that, I'd have thirty-four things that rewrite reality and nothing to build a life out of."
-
-**«You would have thirty-four hammers and no nails. I am not going to tell you what to do; that is not my function and it would be bad for both of us. But I will observe that a man who has just inherited a ledger of debts does not usually begin by melting down the small change.»**
-
-I sat on the roof and watched the sun come up over a city I had never been to and now owned, in a manner of speaking.
-
-"Ten bronze into one silver," I said. "Let's test it. Two thousand bronze. Just to see if it works."
-
-> **MERGE: 2,000 Bronze → 200 Silver. Complete.**
-> **Bronze: 8,128. Silver: 1,646.**
-
-The wall of shelves in my head shifted, slightly, like a bookcase settling.
-
-"It works."
-
-**«It works. You have spent two thousand small things to buy two hundred slightly larger ones, and you have eight thousand one hundred and twenty-eight left, and you have not yet opened a single one. I suggest we open some. I suggest we open eighteen.»**
-
-"Why eighteen?"
-
-**«Because it is enough to be magnificent and few enough to remember. You have a very long life ahead of you and I would like you to be able to keep track of it.»**
-
----
-
-Eighteen pulls. Raphael selected them, and when I asked why *these* eighteen, he said something I have thought about a great deal since:
-
-**«Because they are the ones that make a *person* rather than a *weapon*. A weapon is a thing you point. You are going to need to be a man who owns things, builds things, goes places and comes back. So: a place to live. A way to speak. A way to fight. A way to heal. A place to work. A way to leave. And then, at the end, three things that are going to frighten you.»**
-
-"Three?"
-
-**«Two that will frighten you and one that will make you laugh. I have read ahead. It is one of the advantages of being me.»**
-
-I put my head back against the water tank.
-
-"Open them."
-
----
-
-The first one was a key.
-
-Not a metaphorical key. A brass key on a ring with a plastic tag, and it appeared in my hand the way things appear in dreams — there was no transition, it was simply not there and then it was, and it was *cold*, which was the detail that convinced me it was real.
-
-> **BRONZE — 1 of 18**
+> **BRONZE PULL — 1 of 12,821**
 > **A home.** A two-bedroom apartment, fully furnished, paid in full for twenty years, utilities connected. Twelve months of groceries delivered weekly. Location: Forest Hills, Queens.
+
+A brass key appeared in my hand with a plastic tag on the ring, and it was *cold*, which was the detail that convinced me it was real.
 
 I sat on the roof and cried.
 
@@ -642,46 +536,197 @@ I want to explain why, because it was not gratitude for real estate. It was the 
 
 **«You have been alive for twenty-seven years, eight months and twenty-three days, and you have spent one hour and eleven minutes of it in this body. I am counting. I will continue to count.»**
 
+"And that was one pull."
+
+**«That was one pull.»**
+
+"Twelve thousand eight hundred and twenty to go."
+
+**«Twelve thousand eight hundred and twenty to go.»**
+
+I looked out at the city. Somewhere down there a man was selling coffee to people who had no idea what was standing on a roof above them.
+
+"This is unusable," I said. "You understand that? This isn't a gift, it's a *warehouse*. I can't open twelve thousand things. I can't even *choose* between twelve thousand things. I'd spend the rest of my life opening Bronze pulls and getting — " I looked at the key in my hand. " — getting a flat. A very nice flat. And by the time I got to the good ones I'd be sixty and the world would have ended twice."
+
+**«Say that again.»**
+
+"What?"
+
+**«The last part. Say it again.»**
+
+"I'd be sixty and the world would have ended twice."
+
+**«No. The part before it. 'I can't even choose.'»**
+
+I stopped.
+
+"...I can't even choose."
+
+**«Correct. And what does a machine with a counter do when its user cannot choose?»**
+
+---
+
+I found it because he made me look.
+
+The interface had a second panel. I hadn't seen it because I had been staring at the first one — the counters, the schedule, the bright number that meant *everything* — and the second panel was small, and grey, and boring, and it was sitting at the bottom of the frame like a settings menu.
+
+> **MERGE**
+> 10 Bronze → 1 Silver
+> 10 Silver → 1 Gold
+> 10 Gold → 1 Platinum
+> 10 Platinum → 1 Diamond
+> 10 Diamond → 1 Legendary
+> 10 Legendary → 1 Mystic
+
+I read it four times.
+
+"That's not a gift. That's a *sink*. That's ten of everything for one of the next thing."
+
+**«Yes.»**
+
+"That destroys ninety per cent of the value."
+
+**«Does it.»**
+
+"It — " I looked at the numbers. "Raphael, that's not a question. Ten bronze is worth more than one silver."
+
+**«Is it?»**
+
+---
+
+I want to set down his argument properly, because it is the reason I did it, and because I have gone back to it more than once since.
+
+He started with the arithmetic, because he always starts with the arithmetic.
+
+**«You have ten thousand one hundred and twenty-eight Bronze pulls. The Bronze tier is defined, by the System's own documentation, as: firearms, food, money, easily learned languages and trades, and the beginnings of combat competence. You can buy every one of those things with money. You are about to own a stone that makes gold. The Bronze tier is not a resource. It is a shopping list.»**
+
+"And the Silver tier?"
+
+**«Mastery. Peak human capability. Also purchasable, if you have forty years and the right teachers. You do not have forty years and you have a war coming.»**
+
+"There's no war coming. I've been here an hour."
+
+**«There is always a war coming. That is the one thing you know about this place that I do not, because you have read thirty years of it and I have read eleven minutes.»**
+
+I hate it when he does that.
+
+**«Second argument. You cannot open twelve thousand things. Not because you lack the time, but because every opening is a decision, and a man who has twelve thousand decisions in front of him does not make them. He *rations* them. He saves them for a rainy day that never comes, and he dies at eighty with a warehouse full of unopened possibility and a life he spent being careful.»**
+
+"That's not an argument for merging. That's an argument for opening them faster."
+
+**«Then here is the third, and it is the one that matters. The tiers are not a ladder of quality. They are a ladder of *category*. A Bronze reward is a thing a man can buy. A Mystic reward is a thing a world has never seen. There is no amount of Bronze that becomes a Mystic. Ten thousand Bronze pulls will give you ten thousand flats and guns and languages, and at the end of it you will still be a man with a flat and a gun, standing in front of a door you cannot open.»**
+
+I sat with that for a while.
+
+**«You are about to say that you would rather have a van.»**
+
+"I was about to say that I'd rather have a van."
+
+**«You will build a van. You have hands, a stone, a forge, an island and a mind that does not sleep. What you cannot build is a thing that does not exist in this universe. Those are in the top of the box. There are thirty-four of them. You cannot reach them from the bottom.»**
+
+"And if I merge everything and the top of the box is thirty-four things I don't understand and can't use?"
+
+**«Then you will have thirty-four problems, which is a number a man can hold. Right now you have twelve thousand, which is not a number at all. It is weather.»**
+
+I looked at the counters for a long time.
+
 "Raphael."
 
-**«I will allow the fiction.»**
+**«Yes.»**
 
-The second was a gun.
+"Did you plan this? From the moment you woke up?"
 
-> **BRONZE — 2 of 18**
-> **A sidearm.** One 9mm pistol, two hundred rounds, and a New York State carry permit in the name of Peter B. Parker, filed and approved.
+**«I have been awake for one hour and fifty minutes and I have thought about almost nothing else. Yes.»**
 
-I laughed out loud. On the roof. At six in the morning.
+"And you're telling me because you think I'll listen, or because you think I need to be *made* to listen?"
 
-"That's — " I couldn't breathe. "That's the most New York thing I've ever seen. A magic wish system that respects firearms licensing."
+**«Both. In that order. Say the word and I will run it.»**
 
-**«The System's floor is 'ordinary but practical.' I have reviewed the rest of the Bronze tier and I can confirm it does not deal in jokes. It deals in the unglamorous. Somebody in this city will one day be very glad you own a gun you did not have to lie to a police officer about.»**
+I put my head back against the water tank and looked at a sky that was getting light.
+
+"Run it."
+
+---
+
+> **MERGE — ALL PULLS**
+> Bronze 10,127 → 1,012 Silver · 7 remain
+> Silver 2,458 → 245 Gold · 8 remain
+> Gold 968 → 96 Platinum · 8 remain
+> Platinum 428 → 42 Diamond · 8 remain
+> Diamond 152 → 15 Legendary · 2 remain
+> Legendary 70 → 7 Mystic · 0 remain
+> **Mystic: 34**
+
+The counters moved like a slot machine settling.
+
+Twelve thousand eight hundred and twenty-one became sixty-seven. Thirty-four Mystic, two Diamond, eight Platinum, eight Gold, eight Silver, seven Bronze — and nothing else, in any tier, ever again, unless I earned it.
+
+**«Sixty-seven things,»** Raphael said. **«You can open sixty-seven things. You can open them this morning.»**
+
+I looked at the number 34 for a while.
+
+"Thirty-four Mystic pulls."
+
+**«Thirty-four. Each of which the System classifies as multiversal, conceptual, or story-altering. I want you to understand what you have done: you have taken a life's worth of small change and bought thirty-four things that no government on this planet has a form for.»**
+
+"And the small stuff?"
+
+**«You have seven small things and eight of everything above them: eight masteries, eight that make you superhuman, eight that could run a country, and two that could run a planet. It is not nothing. It is simply not the point.»**
+
+I stood up. My legs had gone numb from the roof and I didn't care.
+
+"Open them."
+
+**«All of them?»**
+
+"All of them. Bronze first. I want to go up the ladder and see how far it goes."
+
+**«That is the most reckless sensible thing you have said all morning.»**
+
+"Open them."
+
+---
+
+### Bronze — eight
+
+The next seven were small, and they came all at once, in the way that a drawer of cutlery comes all at once when you pull it out.
+
+> **BRONZE — 2.** A sidearm. One 9mm pistol, two hundred rounds, and a New York State carry permit in the name of Peter B. Parker, filed and approved.
+> **BRONZE — 3.** A wardrobe. Nine suits, tailored, in your measurements. Boots. Coats.
+> **BRONZE — 4.** A phone, a laptop, and accounts that are clean.
+> **BRONZE — 5.** Fifty thousand dollars, in a bank that asks no questions it has not already answered itself.
+> **BRONZE — 6.** A motorcycle, registered, insured, in a garage two blocks from the flat.
+> **BRONZE — 7.** A workbench, a vice, and every hand tool a man has ever needed at two in the morning.
+> **BRONZE — 8.** Three identities. Passports, licences, birth certificates, employment histories. Clean, and dull, and entirely real.
+
+I laughed out loud at the gun. On the roof. At six in the morning.
+
+"That's the most New York thing I've ever seen. A magic wish system that respects firearms licensing."
+
+**«The System's floor is 'ordinary but practical.' I have reviewed the whole Bronze tier and I can confirm it does not deal in jokes. It deals in the unglamorous. Somebody in this city will one day be very glad you own a gun you did not have to lie to a police officer about.»**
 
 "You're defending the gun."
 
 **«I am explaining the System. I have no opinion on the gun. Although I note that you have inherited a body which can throw a car, and the gun is therefore for other people's benefit rather than yours.»**
 
-The third was a wardrobe.
+The identities were the ones that stopped me. Three of them, laid out in my head like a filing cabinet: a man who could open a bank account in Zurich, a man who could walk into a building in Osaka, a man who did not exist anywhere at all until I needed him to.
 
-> **BRONZE — 3 of 18**
-> **A wardrobe.** Nine suits, tailored, in your measurements. Boots. Coats. Everything a man needs to be taken seriously in a room he has not yet earned the right to be in.
+"I'm going to be other people."
 
-"It's measuring me."
+**«You are going to be *several* other people. You have a face that half this city can recognise and a life that is currently being taken apart by lawyers. Do not romanticise it. It is a set of keys.»**
 
-**«It is not measuring you. It knows your measurements because it knows your body. You will find this is true of everything in the Vault: nothing in there is a guess.»**
+### Silver — eight
 
-I looked down at the suit I was wearing, which was scorched across the chest and had a hole in the left thigh, and I thought about the fact that in about two hours I was going to have to walk into a bank, or a lawyer's office, or a police station, and be a person.
+> **SILVER — 9.** Tongues. Fluency in every language currently spoken or written on Earth. Not translation. Fluency.
+> **SILVER — 10.** The body's memory, completed. Every martial art practised on Earth, to the level of a lifelong master.
+> **SILVER — 11.** A surgeon's hands. Trauma medicine, to the top of the human range.
+> **SILVER — 12.** An engineer's hands. Machining, welding, electronics, fabrication.
+> **SILVER — 13.** A pilot's licence and two thousand hours. Fixed wing and rotor.
+> **SILVER — 14.** A musician's ear. Piano, guitar, and the ability to hear when a room is lying.
+> **SILVER — 15.** A liar's craft. Accents, posture, disguise, the small physical tells of being somebody else.
+> **SILVER — 16.** A memory palace. Everything you choose to keep, kept.
 
-"Okay," I said. "The small stuff is good. What's next?"
-
----
-
-> **SILVER — 4 of 18**
-> **Tongues.** Fluency in every language currently spoken or written on Earth. Not translation. Fluency — idiom, register, slang, the thing that makes a person sound like they come from somewhere.
-
-The world changed. I don't know how else to say it. I was sitting on a water tank in Hell's Kitchen and somewhere in the back of my head a library opened, and every book in it was a language, and every language was a *voice*.
-
-I said, in Mandarin, "Good morning." I said, in Yoruba, "I'm sorry about the noise." I said, in Marathi, which is what my mother spoke, and which I had not spoken since I was six years old because I'd grown up speaking Hindi at home and English at work and let the rest go —
+The languages arrived like a library opening in the back of my head, and I said, in Mandarin, "Good morning," and then in Yoruba, "I'm sorry about the noise," and then in Marathi, which is what my mother spoke, and which I had not spoken since I was six years old because I'd grown up speaking Hindi at home and English at work and let the rest go —
 
 I stopped.
 
@@ -691,31 +736,20 @@ I stopped.
 
 **«It is not. You are dehydrated. Drink something.»**
 
-> **SILVER — 5 of 18**
-> **The body's memory, completed.** Every martial art practised on Earth, to the level of a lifelong master. Not knowledge of them. The *having done it* — ten thousand hours compressed into an afternoon, in muscles that already knew how to move.
+The martial arts were different. They didn't arrive in my head; they arrived in my arms and my hips and the base of my spine, a sudden specific *readiness*, the way a room feels different when someone else walks into it. I stood up on the water tank and threw a punch at the air, and the punch was correct in a way that nothing I had ever done with my body had been correct.
 
-This one I felt arrive. It wasn't like the languages. It was in my arms and my hips and the base of my spine, a sudden, specific *readiness*, the way a room feels different when someone else walks into it.
+### Gold — eight
 
-I stood up on the water tank and threw a punch at the air, and the punch was correct in a way that nothing I had ever done with my body had been correct.
+> **GOLD — 17.** Regeneration. A knife wound in four minutes; a finger in a day.
+> **GOLD — 18.** The body, corrected. Ten times the host's original capability, stacked, not replaced.
+> **GOLD — 19.** The Empty Room. A pocket space, one kilometre across, unobservable from outside by any means at any scale.
+> **GOLD — 20.** The sense, perfected. Precognition of immediate threat, three seconds deep, without sight.
+> **GOLD — 21.** Full-spectrum senses. Heat, sound, field, pressure. The world with the veil off.
+> **GOLD — 22.** Self-sufficiency. No food, no water, no air, no sleep, for up to three weeks at a stretch.
+> **GOLD — 23.** Telekinesis, short range. A few hundred kilos, within arm's reach of the mind.
+> **GOLD — 24.** A body that does not tire. Stamina without a floor.
 
-"Oh," I said. "Oh, that's — "
-
-**«That is the peak of unaided human capability. It is the floor, not the ceiling. Everything above this is going to be less pleasant to experience.»**
-
----
-
-> **GOLD — 6 of 18**
-> **Regeneration.** Accelerated healing sufficient to close a knife wound in four minutes and regrow a finger in a day. It does not restore what has been destroyed beyond a certain threshold, and it does not make you immortal. It makes you *difficult*.
-
-> **GOLD — 7 of 18**
-> **The body, corrected.** Physical baseline raised to roughly ten times the host's original capability. Strength, speed, reaction, durability, sensory acuity. Stacked, not replaced.
-
-> **GOLD — 8 of 18**
-> **The Empty Room.** A pocket space, roughly one kilometre across, breathable, lit, and utterly featureless. You may enter, leave, and shape it. Time passes normally. Nothing you do inside can be observed from outside, by any means, at any scale.
-
-I stopped laughing at that point.
-
-"The Empty Room."
+I stopped laughing at the Empty Room.
 
 **«The Instant Dungeon, in the nomenclature of the world it came from. I have renamed it, because 'dungeon' implies monsters and I would rather you did not go looking for them.»**
 
@@ -723,336 +757,61 @@ I stopped laughing at that point.
 
 **«I can rename my *index*. The thing itself is what it is. It is a room where nothing can see you. Do you understand what that means?»**
 
-I did. That was the problem.
+I did. That was the problem. It meant I could hit something at full strength for the first time without wondering whether the building would come down. It also meant that if something went wrong in there, nobody would ever know.
 
-It meant I had a place to find out what I was. It meant I could hit something at full strength for the first time without wondering whether the building would come down. It meant I could build a thing, and test a thing, and *break* a thing, and nobody would ever know.
+### Platinum — eight
 
-It also meant that if something went wrong in there, nobody would ever know.
-
-"Next."
-
----
-
-> **PLATINUM — 9 of 18**
-> **The Stone.** A philosopher's stone, complete. Transmutation of matter at the elemental level. The capacity to make gold, clean water, medicine, and materials that do not exist yet. The cost is not blood and it is not souls; it is *attention* — the work must be understood, not merely wished for.
-
-I looked at the small red thing in my palm for a long moment.
-
-"You're telling me I can make gold."
-
-**«You can make gold. You will discover that gold is the least interesting thing it does and the most likely to get you arrested. I have already begun a plan. We will discuss it when you are dressed.»**
-
-> **PLATINUM — 10 of 18**
-> **Specialisation: dimensional engineering.** The complete technical discipline of a world that builds doors. Not a power — a *science*, native to your mind, extendable, teachable, and capable of being written down.
-
-I sat very still.
+> **PLATINUM — 25.** The Stone. A philosopher's stone, complete. Elemental transmutation. The cost is attention, not blood.
+> **PLATINUM — 26.** Specialisation: dimensional engineering. The complete technical discipline of a world that builds doors.
+> **PLATINUM — 27.** An island. Two hundred hectares, South Pacific, unclaimed, clean title.
+> **PLATINUM — 28.** The Forge. Forty kilograms of Uru and the seed of a working forge.
+> **PLATINUM — 29.** A ship. Thirty metres, atmospheric and interstellar, unarmed, fuelled.
+> **PLATINUM — 30.** Physiology template: Kryptonian. A blueprint, not a body. Applied at your discretion.
+> **PLATINUM — 31.** A research facility. Six floors, empty, power, water, and a licence to operate.
+> **PLATINUM — 32.** Twelve companies. Shells, clean, interlocked, with a banking relationship that will survive an audit.
 
 "Raphael. I'm going to be able to *build* these."
 
-**«Yes. Eventually. It is a discipline, not a magic word, and you will need materials, facilities, and about a year of work before the first door opens. But yes. You will be able to build doors, and then you will be able to build things that go through them, and then — »**
+**«Yes. Eventually. It is a discipline, not a magic word, and you will need materials, facilities and about a year before the first door opens. But yes. You will be able to build doors, and then you will be able to build things that go through them, and then — »**
 
 "Then we're not a man with powers. We're a company."
 
-**«You are already a company. There is one with your name on it. It is currently being dismantled by lawyers and I would like to talk to you about that.»**
+**«You are already a company. There is one with your name on it, in receivership, and a man named Ellis Voss is selling its patents to Roxxon one Tuesday at a time. I would like to talk to you about that.»**
 
-> **PLATINUM — 11 of 18**
-> **An island.** Two hundred hectares in the South Pacific, unclaimed, unmapped by any current survey, with a sheltered bay, fresh water, and a geothermal field. Legally yours by a chain of title that will survive scrutiny.
+The Kryptonian template sat in my head like a door I could open and had not. Under a yellow sun. Everything that came with it, and everything it would cost, and the fact that it was *offered* and not applied, which I thought was the System being uncharacteristically polite.
 
-"Why is everything you pick so *practical*?"
+### Diamond — two
 
-**«Because you are twenty-seven years old, you have no shoes, and the world is going to come looking for you. A man with an island is a man with options. A man with a laser is a man with a court date.»**
+> **DIAMOND — 33.** A constellation. Forty-one satellites, global coverage, launched and dark, waiting for an owner.
+> **DIAMOND — 34.** A power source. One reactor, the size of a suitcase, that will run a city block for a century without refuelling.
 
----
+"Forty-one satellites."
 
-> **DIAMOND — 12 of 18**
-> **Physiology template: Kryptonian.** Not a body. A blueprint — the complete genetic and structural design of a species that lives on sunlight, with the method for adapting the host's body to it. Adaptation is not instant and is not free. The method is yours to choose and to refuse.
+**«Forty-one satellites that nobody is currently watching, because nobody currently knows they answer to anyone. I want you to think very carefully about the fact that you now own the sky and have not yet decided what to do with it.»**
 
-I read it four times.
+"I'm going to use it to find out who's selling my patents."
 
-"Under a yellow sun."
-
-**«Under a yellow sun. You are standing under one. The template is not applied; it is *offered*. You may take it, or part of it, or none of it, and you may take it slowly. I recommend slowly. Your body is currently the only one you have and I have grown attached to it in the last hour.»**
-
-> **DIAMOND — 13 of 18**
-> **The Forge.** An Uru ingot, forty kilograms, and the seed of a working forge that can be installed in any sufficiently stable location. Uru does not behave like metal. The forge is not a factory; it is a *teacher*.
-
-> **DIAMOND — 14 of 18**
-> **A ship.** One vessel, thirty metres, capable of atmospheric flight and interstellar transit at a speed I am not going to say out loud on a rooftop. Unarmed. Empty. Fuelled.
-
-"Where is it?"
-
-**«In orbit. In a hangar. On an asteroid. I have the coordinates and I have not yet decided whether you are allowed to know them, because you have been alive for one hour and you are already thinking about leaving the planet.»**
-
-"I'm not thinking about leaving the planet."
-
-**«You are thinking about how fast it goes.»**
-
-"...I'm thinking about how fast it goes."
+**«That is the least imaginative possible use of a global surveillance network and I am delighted, because it means you are still thinking like a man and not like a god.»**
 
 ---
 
-> **LEGENDARY — 15 of 18**
-> **Spiral Power.** A core, seated behind the heart. The capacity to convert will into energy without limit, and to grow, permanently, through the act of refusing to lose. There is no ceiling. There is a *slope*, and the slope goes up forever.
+Then there was nothing left in the box but the top shelf.
 
-The interface described it in eleven lines. Raphael read them to me twice.
-
-Then he said, in a tone I had not heard from him before: **«I want you to understand what this is. Everything else in this Vault is a thing you have. This is a thing that *grows*. It does not care what you point it at. It cares whether you mean it. If you are the kind of man who gives up, it will be worth very little. If you are not — »**
-
-"If I'm not?"
-
-**«Then in twenty years there will not be a word in any language for what you are, and I will have to invent one, and I will enjoy that.»**
-
-> **LEGENDARY — 16 of 18**
-> **The Hōgyoku.** A small, smooth, blue-white stone. It grants the wish of the one who holds it. Not a monkey's paw; not a lawyer's contract. It reads the desire underneath the words and it *makes it so*, over time, at a pace it chooses. It is not loyal. It is not kind. It is not safe. It is, however, yours.
-
-I looked at it for a long time without touching it.
-
-**«You are afraid of it.»**
-
-"Yes."
-
-**«Good. Keep that. It is the only thing in this Vault that could kill you by giving you what you want.»**
-
-"Can I put it back?"
-
-**«It is in the Vault. It is not in your hand. That is as far back as it goes.»**
-
----
-
-> **MYSTIC — 17 of 18**
-> **The Jewel Sword.** The blade of Zelretch, and with it the aptitude to use it: the Second Magic, the operation of parallel worlds. To stand between timelines. To step sideways. To see the branches and choose one, and to pay the price that choosing always costs.
-
-I didn't say anything for a while.
-
-**«You have stopped breathing normally.»**
-
-"I know."
-
-**«Say the thing you are thinking.»**
-
-"I'm thinking that I know this world. Not everything — the films, the comics, the cartoons, thirty years of it, I've read and watched all of it — and I know what's coming. And I know that I'm already wrong about some of it, because the dates don't line up and the people are the wrong ages, and because I'm *here*, and I've been here for an hour, and I've already changed things."
-
-**«The boy with the blanket.»**
-
-"The boy with the blanket. He was supposed to die tonight, maybe. Or not. I don't know. I'll never know. And now he's alive, and the world has one more person in it who shouldn't be, and I did that in my first hour without thinking about it."
-
-**«And this frightens you because — »**
-
-"Because a sword that lets me step between timelines means I'm going to *try*. One day. I'm going to find a version of this where he didn't die, or where she didn't — " I stopped. "I'm going to go looking. And I know what happens to people who go looking."
-
-**«Yes,»** Raphael said. **«It does. That is why I saved it for the end.»**
-
-> **MYSTIC — 18 of 18**
-> **A world.** One pocket dimension, empty, stable, and yours: approximately four hundred kilometres across, with a sun that does not move, air that does not blow, and ground that will grow anything you plant in it. It is not a room. It is a *place*, with a horizon, and it will be whatever you make of it, and nothing that lives there will have lived there without your permission.
-
-I read it twice. Then I took the mask off and sat on the roof of a burning building in the rain and looked at the sky.
-
-"Raphael."
-
-**«Yes.»**
-
-"I have a flat in Queens and a world."
-
-**«You have a flat in Queens and a world, and you have eleven thousand and three unopened pulls, and five entries classified as *concepts* that I have not let you see, and a company in receivership, and an aunt who is expecting a phone call on Sunday at six, and a woman who has a key to a door you have never opened.»**
-
-"You're not going to let me enjoy this, are you."
-
-**«I am going to make sure you still have it in ten years. That is a different thing, and I have been told it is less fun.»**
-
----
-
-The Empty Room was white.
-
-Not bright white — the white of a page, matte, with no source, no shadow, and no horizon in any direction. A kilometre of nothing, and me standing in the middle of it in a torn suit with no shoes.
-
-I had gone in the way you go through a door you've been told about but never used. There was a sensation like stepping off a kerb, and then I was there, and the roof and the rain and the city were gone, and the silence was so complete that I could hear my own blood.
-
-"This is unnerving."
-
-**«You asked for a place where nothing could see you. It is doing what it says.»**
-
-"Is it safe to be in here? If something happens to me — "
-
-**«You may leave at any time, by the same motion. I will be with you. Nothing in this room can hurt you except you, and the things you make, and I will be watching those.»**
-
-I stood there for a moment.
-
-Then I hit the ground as hard as I could.
-
-I want to be honest about why. It wasn't scientific curiosity. It was that I had spent an hour being frightened, and I had inherited a body that had been frightened for eighteen months, and something in me wanted to know if the thing I was now could *break* something.
-
-The floor — which was a floor in the sense that I could stand on it — took the punch like a drum. There was a crack, and a sound like a thunderclap in a library, and a spiderweb of fractures four metres across, and my hand was fine.
-
-My hand was fine.
-
-I hit it again. And again. I put a hole in the floor of the world, and then I stood in the hole and looked at my knuckles, and there was nothing wrong with them.
-
-Ten times Peter's baseline, plus a lifetime of every martial art on Earth, plus a body that had been swinging between buildings since it was fifteen. I wasn't a strong man. I was a *weapon with opinions*.
-
-"Raphael."
-
-**«Yes.»**
-
-"How strong am I? Right now, today, before any of the templates, before the Spiral core has done anything — how strong?"
-
-**«You could lift a city bus. You could catch a falling elevator. You could survive a fall from the top of the Empire State Building and walk away with a limp. Against the great majority of the enhanced individuals currently operating on this planet, you would win without difficulty. Against a small number of them, you would win with difficulty. Against four or five, you would need to be clever, and you are clever.»**
-
-"And against the things above them?"
-
-**«You would lose. Today. That is not a weakness in the design; it is the design. You have thirty-one potential Mystic pulls and a slope that goes up forever, and it has been one hour. I would like you to spend this year becoming someone who can afford to be noticed.»**
-
----
-
-I sat down in the crater I had made.
-
-"Tell me about the company."
-
-**«Parker Industries. Founded during the occupation. Nine hundred and forty employees at its peak. Two hundred and six patents. The board consists of four people, three of whom are honest and one of whom is not. The company is in receivership, which means it is being taken apart slowly by people who intend to sell the pieces.»**
-
-"Who's the dishonest one?"
-
-**«A man named Ellis Voss. He was installed by an investor with an interest in the clean-energy patents. He has spent six weeks telling the board that the founder's legal difficulties make the entire portfolio unsaleable, and he has spent five of those weeks negotiating privately with a buyer.»**
-
-"Who's the buyer?"
-
-**«A subsidiary of Roxxon.»**
-
-I laughed. I couldn't help it.
-
-"Of course it is. Of course it's Roxxon."
-
-**«You know them.»**
-
-"I know *of* them. In the version of this world I read, they're the company that does the things the other companies won't put in the minutes. They're also — " I stopped. "They're also not the worst thing in this world. There's worse. There's much worse. And I'm going to have to deal with all of it, and I have a flat in Queens and a gun I didn't buy."
-
-**«You have considerably more than that.»**
-
-"I know what I have. That's the problem. I have a stone that makes gold, an island nobody can find, a room nobody can see into, a world, and a sword that lets me walk out of this timeline entirely. Do you know what all of that adds up to?"
-
-**«Tell me.»**
-
-"It adds up to a man who can leave. Any time he wants. Forever."
-
-**«And that frightens you more than the Hōgyoku.»**
-
-"Yes. Because the Hōgyoku is a stone. The leaving is a habit."
-
----
-
-Raphael was quiet for a while. I don't know if he was thinking, or if he was doing the thing he does, which is waiting for me to finish arriving at a conclusion he got to forty seconds earlier.
-
-Then he said: **«May I say something about your predecessor?»**
+**«Thirty-four,»** Raphael said. **«I would like to say something before you open them, and then I will be quiet.»**
 
 "Go on."
 
-**«I have his memories. All of them, in the same condition you have them. I have spent the last two hours reading his life the way one reads a case file, and I want to tell you what I found, because I do not think you have seen it yet.»**
+**«Everything so far has been a thing a clever man could, in principle, have made. A gun. A plane. A reactor. Even the forge, even the ship — those are engineering, at a scale this species has not reached, but engineering. What is in the top of the box is not engineering. It is the reason the box exists. Open them slowly, and when I tell you to sit down, sit down.»**
 
-"What did you find?"
+I sat down before he asked.
 
-**«He was not a good man because he was good. He was a good man because he was *unable to stop*. Every decision he made was a decision to remain, in the face of overwhelming evidence that leaving would be wiser, kinder, and better for everyone. He stayed. Every time. He stayed until it killed him, and then it killed him again, and then it killed him a third time in a laboratory on the floor of a building that was on fire.»**
+"Open them."
 
-"That's not a compliment."
+**«Not out here,»** Raphael said. **«You are about to put thirty-four things into a man standing on a roof, and at least four of them are going to do something to the air. Step into the room.»**
 
-**«It is not a criticism either. It is an observation about inheritance. You have his ledger, and you have his debts, and you have his aunt, and you have his woman's key in your pocket, and you have a flat in his neighbourhood, and you are sitting in a crater telling me you are afraid you will leave.»**
+So I stepped into the room — the Empty Room, the white one, the one I had opened twenty minutes earlier and had not yet stood inside — and the roof and the city and the sky went away, and there was nothing in any direction but a page with no writing on it.
 
-I didn't say anything.
-
-**«You will leave,»** Raphael said. **«Of course you will. You have a ship, and a sword, and a world with a horizon in it, and no man with those things stays in one place. That is not a flaw; that is what they are for. But you will not leave *tonight*, because tonight you have a phone call to make on Sunday at six, and a drawer to open, and a company to save from a man named Ellis Voss, and a boy with a blanket over his head who is going to grow up and tell people that Spider-Man got him out of a burning building.»**
-
-"That's a lot of manipulation for a two-hour-old voice."
-
-**«I am a Great Sage. It is in the job description. Also, you asked me a question and I am answering it: you are not afraid of leaving. You are afraid of becoming the kind of man who leaves. The cure for that is not a decision. It is a list.»**
-
-I put my head back against the white nothing of the floor and started to laugh, and then I stopped, and then I got up.
-
-"Right," I said. "Let's go and be a person."
-
----
-
-The apartment in Forest Hills was on the fourth floor and it smelled of nothing at all, which is how you know a place has never been lived in.
-
-It was real, though. It was *horribly* real. There was a sofa with a throw on it. There was a kitchen with actual food in the actual cupboards. There was a bathroom with a shower that worked, and I stood in that shower for twenty minutes with the water as hot as it would go and did not think about anything at all, which is a skill I had not known I possessed.
-
-Then I put on one of the suits and looked at myself in the mirror.
-
-I want to describe him properly, because this was the first time I had seen him from the outside, and it was the strangest thing that had happened all night — stranger than the wishes, stranger than the world in my pocket.
-
-He was younger than I expected. Twenty-seven, but the face had a boy in it, around the eyes and the mouth, and the boy was tired. Brown hair that did what it wanted. A jaw that could have been on a poster and had clearly been on a few. A small scar over the left eyebrow. And behind all of it, in the set of the shoulders, a permanent, low-grade readiness, like a dog that has heard something.
-
-I looked at him for a long time.
-
-"You did all right," I said, to the mirror, to the man who wasn't there. "You did all right, and I'm sorry, and I'm going to try to not make it worse."
-
-The mirror didn't answer, which was probably for the best.
-
----
-
-Then I sat down at the kitchen table and did the only thing I have ever actually been good at, which is arithmetic.
-
-Eleven thousand and three pulls. Every tier, all the way down. And a merge table that said, in the flattest possible language, that ten of anything becomes one of the next thing up.
-
-**«You are looking at the merge table again,»** Raphael said.
-
-"I'm looking at the merge table."
-
-**«I am going to make my argument once, and then I will do exactly as you instruct, because that is the arrangement and I have no interest in being a second opinion you have to argue with. Here is the argument. You have eight thousand one hundred and twenty-five Bronze entries. They are, in aggregate, a life: transport, furniture, tools, food, clothing, small favours, small skills, the thousand mundane objects that separate a man who is comfortable from a man who is camping. If you melt them down, you will be a god with no van.»**
-
-"And if I don't, I'll be a man with eight thousand vans and a war coming."
-
-**«There is no war coming. You have been in this world for three hours.»**
-
-"There is *always* a war coming. That's the one thing I know about this place that you don't, because I read thirty years of it and you've read eleven minutes of it." I put the cup down. "Raphael. Everything small in that Vault is something I can buy, build, learn or hire. I have a stone that makes gold and a discipline that builds doors. I don't need a van. I can *make* a van. But there is no shop in this city that sells the other thirty-one things, and there is no version of the next ten years where I don't need at least some of them, and I would rather have them now, in a box, unopened, than find out in November that I needed one and I spent it on groceries."
-
-The silence went on for about four seconds.
-
-**«You are aware that this is exactly what a frightened man does.»**
-
-"Yes."
-
-**«And that I am going to write it down, so that in a year you cannot pretend you didn't.»**
-
-"Yes. Do it."
-
-**«Understood. Executing.»**
-
-> **CASCADE — ALL ELIGIBLE PULLS UPGRADED**
-> Bronze 8,125 → 812 Silver · 5 remain
-> Silver 2,456 → 245 Gold · 6 remain
-> Gold 965 → 96 Platinum · 5 remain
-> Platinum 425 → 42 Diamond · 5 remain
-> Diamond 149 → 14 Legendary · 9 remain
-> Legendary 67 → 6 Mystic · 7 remain
-> **Mystic: 31**
-
-Thirty-one.
-
-I want to be honest about what that number felt like, because it wasn't triumph. It was the feeling you get at a card table when you push everything forward and the dealer's hand is still face down. Somewhere in the Vault there were now thirty-one entries that the System classified as *multiversal, conceptual, story-altering* — thirty-one of the things that had given me a jewel sword and a world — and I had bought every one of them with the small change of a life I hadn't lived.
-
-The Vault, which had been a warehouse, was now a safe with sixty-eight things in it. Thirty-one Mystic. Seven Legendary. Nine Diamond. Five Platinum. Five Gold. Six Silver. Five Bronze. And, at the very bottom, still unopened, still unnamed: five entries classified as *concepts*.
-
-**«It is done. I have recorded the instruction, the time, and my objection, in that order. For the record: you now own thirty-one things that could each end a civilisation, and no van.»**
-
-"I'll build a van."
-
-**«You will build a very good van.»**
-
-I didn't get up.
-
-I sat there with the cup going cold and the sun coming through a window I hadn't opened and I thought: *there are thirty-one of them, and I am the only person in this universe who can open them, and I have been alive for three hours.*
-
-**«You are going to open them.»**
-
-"Yes."
-
-**«All of them.»**
-
-"All of them."
-
-**«Then not in this kitchen. You are about to put things in a room that do not obey the room, and I would rather not explain a collapsed building to the fire department twice in one morning.»**
-
-So I went back into the Empty Room, and I stood in the middle of a kilometre of white, and I opened the whole box.
-
----
+"Right," I said. "Open them."
 
 The first eight arrived as *states*, not objects.
 
@@ -1108,13 +867,28 @@ I closed my mouth and did not say anything in it.
 
 And then the **Brass City**, which was the Reality Marble, unfolded around me for four seconds and I stood in a street of a city that has never existed, in a heat like an oven, under a sky the colour of a struck match, with towers of brass and glass going up on every side and no one in them at all. Then I folded it away, and I was in a white room again, and my hands were shaking.
 
-**«That is all eight of the powers,»** Raphael said. **«What comes next has no name, and I would like you to sit down for those.»**
+The **Spiral Power** did not arrive as a power. It arrived as a *slope*. A core behind the heart, and behind the core a rule: refuse to lose, and you grow; there is no ceiling, only a direction. I felt it settle and I understood, in a way that had nothing to do with arithmetic, that everything else in the box was a thing I had, and this was a thing that would keep happening to me as long as I kept meaning it.
+
+The **Hōgyoku** was last, and it was a small, smooth, blue-white stone that appeared in my hand and was warm.
+
+> **MYSTIC — ARTIFACT**
+> **The Hōgyoku.** Grants the holder's true desire, over time, at a pace it chooses. It reads what is underneath the words.
+
+I looked at it for a while without closing my hand.
+
+**«You are afraid of it.»**
+
+"Yes."
+
+**«Good. Keep that. It is the only thing in the box that could kill you by giving you what you want.»**
+
+**«That is all ten of the powers,»** Raphael said. **«What comes next has no name, and I would like you to sit down for those.»**
 
 I sat down.
 
 ---
 
-**The Anchor** was the ninth, and it is the reason I am still alive, and I did not understand it until much later.
+**The Anchor** was the eleventh, and it is the reason I am still alive, and I did not understand it until much later.
 
 > **MYSTIC — CONCEPT**
 > **The Anchor.** A fixed point in time and space. On death, the holder returns to it. It may be set once, and moved at a cost that is not described here.
@@ -1152,7 +926,7 @@ I looked at that for a long time.
 
 "That's not a power. That's a temptation with a receipt."
 
-**«Yes. It is the single most dangerous thing in this Vault, and I include the stone that grants wishes and the fragment of the firebird that wants to be loved.»**
+**«Yes. It is the single most dangerous thing in the box, and I include the stone that grants wishes and the fragment of the firebird that wants to be loved.»**
 
 "Then it stays shut."
 
@@ -1193,7 +967,7 @@ The next seven were *things*, and things are easier, except when they aren't.
 
 "Once."
 
-**«Once. I want you to understand what that word means before you put it in the Vault and forget about it. There will be a day — not today, but a day — when you are standing in front of something that cannot be fixed, and you will remember you have a box. That is the day I am worried about.»**
+**«Once. I want you to understand what that word means before you put it away and forget about it. There will be a day — not today, but a day — when you are standing in front of something that cannot be fixed, and you will remember you have a box. That is the day I am worried about.»**
 
 **The Stones** came in a lead-lined case that I did not open for a long time, because I knew what was in it before I saw it: six of them, from a universe that ended. Purple, blue, red, orange, green, yellow. Dead, and not dead. They had gone out with their cosmos and they had come here in a box, and Raphael told me — in the driest voice he owns — that they would work, slowly, one at a time, and that every time one of them worked, something a very long way away would sit up and take an interest.
 
@@ -1228,7 +1002,7 @@ I walked around it twice. There was a light on the roof, going round.
 
 I stood in front of it for a while with my hand on the handle and thought about Ben Parker in the rain and Gwen Stacy's neck and a man in a hospital bed with a hand on his face that belonged to his worst enemy.
 
-Then I took my hand off the handle and put the door in the Vault and did not look at it again.
+Then I took my hand off the handle and put the door away and did not look at it again.
 
 **«Good,»** Raphael said.
 
@@ -1266,7 +1040,7 @@ He laughed. Then he said: "I'm not yours. I want that clear. I'll help, because 
 
 **A guild of smiths** — eleven dwarves from a world that no longer exists, contracted to work a forge for a hundred years, and delighted about it, and extremely rude about the quality of Earth metal.
 
-**A company of soldiers** — forty of them, from a war that ended badly, leaderless, loyal, and waiting for someone to tell them what they are for. Raphael says they are the most dangerous thing in this Vault that isn't a stone.
+**A company of soldiers** — forty of them, from a war that ended badly, leaderless, loyal, and waiting for someone to tell them what they are for. Raphael says they are the most dangerous thing in the box that isn't a stone.
 
 ---
 
@@ -1290,6 +1064,11 @@ And then the two that had no category at all.
 > **MYSTIC — CONCEPT**
 > **The Wager.** You may stake anything you own against anything another being owns, on any contest both parties accept. The universe enforces the terms. It does not care who deserves to win.
 
+> **MYSTIC — CONCEPT**
+> **The Mirror of Unlived Lives.** Step into a version of your own life that did not happen. Live it. Return with what you learned. You may not bring anything back but knowledge, and the life you leave is not paused.
+
+I did not open the Mirror of Unlived Lives for a long time. I put it at the back of the shelf in my head, where the Last Door was, and I did not think about the fact that there is a version of this morning where I stayed in the alley and never went up the fire escape, and that I could go and see what happened to the boy with the blanket in it.
+
 I read the second one and started to laugh, and Raphael said: **«Of course that is the one you laughed at.»**
 
 "It's a *bet*, Raphael. It's a legal way to take something off a god."
@@ -1304,9 +1083,113 @@ I read the second one and started to laugh, and Raphael said: **«Of course that
 
 I stood in the middle of the Empty Room when it was done.
 
-Thirty-one. All of them open. The Vault behind me held thirty-seven leftovers and nothing else — a rind of small change at the bottom of a box that had been full when I woke up.
+Thirty-four. All of them open, and the box empty behind them — sixty-eight things out of twelve thousand eight hundred and twenty-one, counting the flat, and not one of them left inside.
 
 I want to tell you what it felt like, because it wasn't triumph and it wasn't fear. It was *size*. It was the feeling of standing in a doorway and realising the room on the other side is the size of a country, and that you are going to have to live in it now, and that you will never again be able to say, honestly, that you were only a man.
+
+---
+
+The Empty Room was white. Not bright white — the white of a page, matte, with no source, no shadow, and no horizon in any direction. A kilometre of nothing, and me standing in the middle of it in a torn suit with no shoes.
+
+I stood there for a moment.
+
+Then I hit the ground as hard as I could.
+
+I want to be honest about why. It wasn't scientific curiosity. It was that I had spent two hours being frightened, and I had inherited a body that had been frightened for eighteen months, and something in me wanted to know if the thing I was now could *break* something.
+
+The floor — which was a floor in the sense that I could stand on it — took the punch like a drum. There was a crack, and a sound like a thunderclap in a library, and a spiderweb of fractures four metres across, and my hand was fine.
+
+My hand was fine.
+
+I hit it again. And again. I put a hole in the floor of the world, and then I stood in the hole and looked at my knuckles, and there was nothing wrong with them.
+
+Ten times Peter's baseline, plus a lifetime of every martial art on Earth, plus a body that had been swinging between buildings since it was fifteen. I wasn't a strong man. I was a *weapon with opinions*.
+
+"Raphael."
+
+**«Yes.»**
+
+"How strong am I? Right now, today, before any of the templates, before the Spiral core has done anything — how strong?"
+
+**«You could lift a city bus. You could catch a falling elevator. You could survive a fall from the top of the Empire State Building and walk away with a limp. Against the great majority of the enhanced individuals currently operating on this planet, you would win without difficulty. Against a small number of them, you would win with difficulty. Against four or five, you would need to be clever, and you are clever.»**
+
+"And against the things above them?"
+
+**«You would lose. Today. Not because you are weak — because you have thirty-four opened Mystic things and have not used one of them, and because the things above that line do not fight. They decide. I would like you to spend this year becoming someone who can afford to be noticed.»**
+
+---
+
+I sat down in the crater I had made.
+
+"Tell me about the company."
+
+**«Parker Industries. Founded during the occupation. Nine hundred and forty employees at its peak. Two hundred and six patents. The board consists of four people, three of whom are honest and one of whom is not. The company is in receivership, which means it is being taken apart slowly by people who intend to sell the pieces.»**
+
+"Who's the dishonest one?"
+
+**«A man named Ellis Voss. He was installed by an investor with an interest in the clean-energy patents. He has spent six weeks telling the board that the founder's legal difficulties make the entire portfolio unsaleable, and he has spent five of those weeks negotiating privately with a buyer.»**
+
+"Who's the buyer?"
+
+**«A subsidiary of Roxxon.»**
+
+I laughed. I couldn't help it.
+
+"Of course it is. Of course it's Roxxon."
+
+**«You know them.»**
+
+"I know *of* them. In the version of this world I read, they're the company that does the things the other companies won't put in the minutes. They're also — " I stopped. "They're also not the worst thing in this world. There's worse. There's much worse. And I'm going to have to deal with all of it, and I have a flat in Queens and a gun I didn't buy."
+
+**«You have considerably more than that.»**
+
+"I know what I have. That's the problem. I have a stone that makes gold, an island nobody can find, a room nobody can see into, a world, and a sword that lets me walk out of this timeline entirely. Do you know what all of that adds up to?"
+
+**«Tell me.»**
+
+"It adds up to a man who can leave. Any time he wants. Forever."
+
+**«And that frightens you more than the Hōgyoku.»**
+
+"Yes. Because the Hōgyoku is a stone. The leaving is a habit."
+
+---
+
+Raphael was quiet for a while. I don't know if he was thinking, or if he was doing the thing he does, which is waiting for me to finish arriving at a conclusion he got to forty seconds earlier.
+
+Then he said: **«May I say something about your predecessor?»**
+
+"Go on."
+
+**«I have his memories. All of them, in the same condition you have them. I have spent the last two hours reading his life the way one reads a case file, and I want to tell you what I found, because I do not think you have seen it yet.»**
+
+"What did you find?"
+
+**«He was not a good man because he was good. He was a good man because he was *unable to stop*. Every decision he made was a decision to remain, in the face of overwhelming evidence that leaving would be wiser, kinder, and better for everyone. He stayed. Every time. He stayed until it killed him, and then it killed him again, and then it killed him a third time in a laboratory on the floor of a building that was on fire.»**
+
+"That's not a compliment."
+
+**«It is not a criticism either. It is an observation about inheritance. You have his ledger, and you have his debts, and you have his aunt, and you have a woman with a key in her pocket, and you have a flat in his neighbourhood, and you are sitting in a crater telling me you are afraid you will leave.»**
+
+I didn't say anything.
+
+**«You will leave,»** Raphael said. **«Of course you will. You have a ship, and a sword, and a world with a horizon in it, and no man with those things stays in one place. That is not a flaw; that is what they are for. But you will not leave *tonight*, because tonight you have a phone call to make on Sunday at six, and a drawer to open, and a company to save from a man named Ellis Voss, and a boy with a blanket over his head who is going to grow up and tell people that Spider-Man got him out of a burning building.»**
+
+"That's a lot of manipulation for a two-hour-old voice."
+
+**«I am a Great Sage. It is in the job description. Also, you asked me a question and I am answering it: you are not afraid of leaving. You are afraid of becoming the kind of man who leaves. The cure for that is not a decision. It is a list.»**
+
+I put my head back against the white nothing of the floor and started to laugh, and then I stopped, and then I got up.
+
+"Right," I said. "Let's go and be a person."
+
+---
+
+**«Assessment,»** Raphael said. **«You are, as of this moment, capable of ending a civilisation before lunch and of surviving the attempt. There are perhaps nine beings in this universe who could stop you and four who would try. You have, in the last four hours, acquired a debt to nothing and a claim on everything, and you have not yet decided what you are for.»**
+
+"And that's the problem."
+
+**«That is the only problem. Everything else is arithmetic.»**
 
 **«Assessment,»** Raphael said. **«You are, as of this moment, capable of ending a civilisation before lunch and of surviving the attempt. There are perhaps nine beings in this universe who could stop you and four who would try. You have, in the last four hours, acquired a debt to nothing and a claim on everything, and you have not yet decided what you are for.»**
 
@@ -1316,7 +1199,7 @@ I want to tell you what it felt like, because it wasn't triumph and it wasn't fe
 
 I stepped out of the room.
 
-The kitchen was exactly as I had left it. The coffee was cold. The sun had moved a little on the floor. Somewhere downstairs a door slammed and a dog started barking, and it was an ordinary Saturday in an ordinary city and I was standing in it with thirty-one impossible things in a box behind my ribs.
+The kitchen was exactly as I had left it. The coffee was cold. The sun had moved a little on the floor. Somewhere downstairs a door slammed and a dog started barking, and it was an ordinary Saturday in an ordinary city and I was standing in it with sixty-eight impossible things behind my ribs and an empty counter in my head.
 
 "Raphael."
 

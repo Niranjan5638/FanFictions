@@ -47,13 +47,15 @@ An amalgamation of comics, film, animation and original material. Internal consi
 
 **Merging.** 10 of any rarity converts upward into 1 of the next. Merging is optional, permanent, and one-way.
 
-**One-time mass opening.** On 3 May 2014 the protagonist opened all 31 Mystic pulls in a single sitting — curiosity, not strategy. From that moment forward the stated policy is to **stack** pulls, not open them. The mass opening is a one-time event and will not recur.
+**Discovery, then persuasion.** The host finds the merge panel himself and rejects it as value-destroying. Raphael argues him into it in three parts — the lower tiers are a shopping list, twelve thousand openings is weather rather than wealth, and no quantity of Bronze becomes a Mystic. Applied in full on 3 May 2014: 12,821 pulls became 67 entries, 34 of them Mystic.
 
-**Standing policy — upgrade everything.** The host's instruction: every eligible pull is upgraded to the highest tier it will reach, as soon as it will reach it. Applied in full on 3 May 2014: 11,003 unopened pulls became **31 Mystic** plus 37 leftovers at lower tiers. Nothing below Mystic is expected to sit in the Vault again. Consequence, stated plainly: the practical, mundane layer of the reward pool is spent, and everything he draws from now is world-altering.
+**One-time mass opening.** He then opened every one of the 67, Bronze to Mystic, in a single sitting — curiosity, not strategy. From that moment the stated policy is to **stack** pulls, not open them. The mass opening is a one-time event and will not recur.
+
+**Standing policy — upgrade everything.** Every eligible pull is upgraded as soon as a tier reaches ten. Consequence, stated plainly: the practical, mundane layer of the reward pool is spent, and everything he draws from now is world-altering.
 
 **Achievements.** Pulls are awarded for achievements earned by the host **after** the reincarnation. Peter's achievements do not count, and neither do Otto's. Criteria are loose: discovery, creation, mastery, consequence. The System rewards changes in the world's state and does not care whether the world approves.
 
-**The Vault.** Nothing is rolled at the moment of awakening. The backlog exists as a Vault of already-determined entries, indexed by rarity and category, searchable, and openable at will. Nothing is discarded; nothing is reset; nothing is silently replaced.
+**No Vault.** Pulls are counters, not an inventory. You open one and a reward arrives; there is no holding space and no pre-rolled list. The backlog is simply a number that has been running since 1986.
 
 **Reward floor.** No garbage. The lowest tier is "ordinary but practical" — a key, a gun with its paperwork, a wardrobe.
 
@@ -104,18 +106,18 @@ Six chapters plus a character-sheet chapter, ~38,000 words.
 | 0 | Character Sheets | Protagonist and major cast, as they stand at the start of the arc |
 | 1 | The Man Who Wasn't There | Anna Maria at the door. The city's love for a hero he didn't play. He decides to be Peter Parker on purpose. |
 | 2 | Horizon | Money made mundane: the Stone, a shell company, buying back the lab, hiring the people Otto fired. First taste of building instead of fighting. |
-| 3 | The Vault Opens | Raphael finishes indexing. The first deliberate pulls. The Empty Room as a place to find out what he is without levelling a block. |
+| 3 | The Empty Room | He takes the first deliberate steps with powers he has not tested: the Stone, the Speed Force off-leash, and a company of forty soldiers who need a reason. |
 | 4 | Anna Maria | The truth, or most of it. The arc's hardest scene. |
 | 5 | The Dead Man's Switch | SUPERIOR fires. Restraint as spectacle: he ends a city-scale event in minutes, and the frightening part is how easy it was. |
 | 6 | What the Sky Noticed | Aftermath, press, a thank-you he doesn't want — and the hook: something very old has registered a soul in this universe that does not belong to it. |
 
 **Cast.** The protagonist; Anna Maria Marconi; J. Jonah Jameson; Mary Jane Watson; May Parker; Ellis Voss (a board member selling patents to Roxxon); Roxxon itself as the mundane antagonist; and **SUPERIOR**, Otto's contingency protocol — a distributed, spiteful failsafe that assumes Peter's return and begins dismantling what Otto built rather than let it serve him. In Chapter 5 it is stolen and re-aimed by a corporate contractor, turning a grudge into a city-scale weapon.
 
-**Planted for later.** The Vault as an object of desire. The Kryptonian template's cost. Hōgyoku's temptation. The first character reward, held for the end of the arc. Anna Maria's choice. The identity he hasn't invented yet. The five unopened *concept* entries.
+**Planted for later.** The Kryptonian template's cost. Hōgyoku's temptation. The Path, refused once. The Debt, already collecting. The Infinity Stones, which are loud. Rimuru's terms. Anna Maria's choice. The identity he hasn't invented yet. The Mirror of Unlived Lives.
 
-## Arc 2 (working title: "The Vault and the Watchers")
+## Arc 2 (working title: "What the Sky Noticed")
 
-Opens on the consequence of Chapter 6: the protagonist is noticed, and something wants the Vault. The first character reward lands. The second identity is built. The Jewel Sword is used for the first time and the price is established.
+Opens on the consequence of Chapter 6: the protagonist is noticed, and something very old comes to see what has arrived in its universe. The second identity is built. The Speed Force is let off the leash. The first Infinity Stone is used and the price is established.
 
 ## Process
 
@@ -124,4 +126,4 @@ Opens on the consequence of Chapter 6: the protagonist is noticed, and something
 3. Full arc generation, character sheets first.
 4. Repeat per arc; `story_bible.md` and `gacha_log.md` updated every chapter.
 
-**Note on the prologue's length.** Delivered at ~17,400 words against a preferred 8,000–12,000. The overrun is in the Vault sequence, which needed room to reveal eighteen rewards as scenes rather than a list. It can be trimmed to 12,000 on request.
+**Note on the prologue's length.** Delivered at ~16,100 words against a preferred 8,000–12,000. The overrun is in the reward sequence, which needed room to open sixty-seven pulls as scenes rather than a list. It can be trimmed on request.

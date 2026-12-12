@@ -13,7 +13,7 @@ Living continuity. Updated at the end of every chapter. Nothing here is invented
 | **Public identity** | Peter Benjamin Parker, 27, of Forest Hills, Queens |
 | **Body** | Peter Parker's, at 27 years 8 months. Five foot ten. Scar over the left eyebrow; scar across the left thumb knuckle. |
 | **Soul** | A reader from Mumbai — twenty-nine, software, died in the rain on a Tuesday. Original name private; not used in-world. |
-| **State** | Three and a half hours old. 10× baseline; thirty-one Mystic powers, artifacts, worlds and allies held; emotionally unsteady, functionally in control, and aware that he has just become something that cannot be hidden for long |
+| **State** | Three and a half hours old. Sixty-eight rewards opened; thirty-four of them Mystic. Emotionally unsteady, functionally in control, and aware that he has just become something that cannot be hidden for long |
 | **Voice** | First person. Wry, fast, arithmetic-minded. Makes lists. Swears in Hindi when startled. |
 | **Goals (stated)** | Keep the name. Stop apologising for existing. Build something that cannot be taken away. |
 | **Unstated** | Find out who he is when nobody is asking him to be Peter Parker |
@@ -24,40 +24,52 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 
 ## B. Power inventory
 
+**No Vault.** Pulls are counters; he opens them and something arrives. As of 07:45 on 3 May 2014 he has opened all sixty-eight and the counter reads zero. Full catalogue in `gacha_log.md`.
+
 **Wishes**
 
-- **Raphael, Lord of Wisdom** — analysis, parallel processing, skill management, synthesis, threat assessment, indexing the Vault, experiment support. Speaks audibly to him alone. Dry, precise, faintly amused; refuses to round numbers; has begun developing preferences.
-- **Beelzebuth, Lord of Gluttony** — a mouth-sized aperture, roughly dinner-plate scale at present. Consumption, storage, analysis, assimilation, space manipulation. Used to store the contents of Otto's workshop before the fire reached them (≈$11,000 of machine tools, plus brick).
-- **Annihilation Maker** — creates living things out of the user's own darkness. One sparrow-sized construct made and released. **Balance Breaker unlocked, untested.**
+- **Raphael, Lord of Wisdom** — analysis, parallel processing, skill management, synthesis, threat assessment, experiment support. Speaks audibly to him alone. Dry, precise, refuses to round; has begun developing preferences and a sense of humour about them.
+- **Beelzebuth, Lord of Gluttony** — a mouth-sized aperture. Consumption, storage, analysis, assimilation, space manipulation. Used to store the contents of Otto's workshop before the fire reached them.
+- **Annihilation Maker** — creates living things out of his own darkness. One sparrow-sized construct made and released. **Balance Breaker unlocked, untested.**
 
-**From the Vault (18 pulls, 3 May 2014 — full detail in `gacha_log.md`)**
+**Acquired — physical and practical**
 
-| Layer | Held |
-|---|---|
-| Physical | 10× baseline; regeneration; every Earth martial art at master level |
-| Utility | All Earth languages; the Empty Room; the Stone (transmutation); dimensional engineering (discipline, not yet built) |
-| Materiel | The Forge + 40 kg Uru; a 30 m starship (location undisclosed); an island; a Forest Hills apartment; nine suits; a licensed 9mm |
-| Escalation | Spiral Power core (untouched); Hōgyoku (unheld); Jewel Sword + Second Magic aptitude (untried) |
-| Sovereignty | A pocket world, ~400 km across, empty |
+- 10× Peter's baseline; regeneration; stamina without a floor; three weeks without food, water, air or sleep.
+- Every martial art on Earth at master level; trauma surgery; machining and fabrication; two thousand flight hours; all Earth languages; a liar's craft; a memory palace.
+- Precognition of immediate threat, three seconds deep; full-spectrum senses; short-range telekinesis.
+
+**Acquired — powers**
+
+- The Speed Force (banned on Earth until stopping distance is modelled), Gold Experience Requiem, a Phoenix fragment (sentient, fond of him, speaks), the Power Cosmic, the Starbrand, chronokinesis, the Words of Creation (unused; each word costs a memory), Reality Marble — the Brass City, Spiral Power (growth without ceiling), the Hōgyoku (unheld, unused).
+
+**Acquired — concepts**
+
+- **The Anchor** — set in the Empty Room at 07:15, 3 May 2014. On death he returns there.
+- **Continuity** — sees which parts of a situation are load-bearing.
+- **The Path** — refused on the record; still his.
+- **The Debt** — anything taken from him is collected from the taker, in kind, by the universe. Active and involuntary.
+- **The Name** — true names, mechanism given, definition unknown.
+
+**Acquired — artifacts**
+
+- The Miracle Machine (one use), six Infinity Stones from a dead universe, the Nameless Book (411 single-use rule edits), the TARDIS, the Crossroads and its only door, a Yggdrasil cutting, the Last Door (unused).
+
+**Acquired — territory and people**
+
+- A dead city; a god's corpse (entry forbidden pending Raphael's read); an empty orbital habitat; the Empty Room.
+- Rimuru Tempest (peer, not summon); a contracted healer; eleven contracted dwarven smiths; forty leaderless soldiers.
+
+**Acquired — knowledge and intelligence**
+
+- Read access to the Akashic Record; a Culture Mind installed on the island.
+
+**Acquired — unclassified**
+
+- The Silent Hour (one hour a year of being unnoticed); The Wager (a bet the universe enforces); The Mirror of Unlived Lives (unused).
 
 **Not yet taken:** the Kryptonian template. Offered, not applied.
 
-### Mystic tier — all 31 opened, 3 May 2014, ~07:15
-
-Full detail in `gacha_log.md`. Summary by function:
-
-- **Rule-breaking:** Gold Experience Requiem (actions against him return to zero), The Path (refused, and recorded as refused), The Name, The Debt (active, involuntary, collects in kind), The Nameless Book (411 single-use rule edits).
-- **Cosmic:** The Speed Force, a Phoenix fragment (sentient, fond of him, speaks), The Power Cosmic, The Starbrand, Chronokinesis, the Words of Creation (each word costs a memory he does not choose), Reality Marble — the Brass City.
-- **Continuity insurance:** **The Anchor** — set in the Empty Room at 07:15, 3 May 2014. On death he returns there. **Continuity** — he can see which parts of a situation are load-bearing.
-- **Artifacts:** The Miracle Machine (one use), six Infinity Stones from a dead universe (slow, loud), the TARDIS (persuadable, not commandable), The Crossroads (a station between worlds, and the only door), a Yggdrasil cutting, The Last Door (unused).
-- **Territory:** a dead city, a god's corpse (entry forbidden pending Raphael's read), an empty orbital habitat.
-- **People:** Rimuru Tempest (peer, not summon), a contracted healer, eleven contracted dwarven smiths, forty leaderless soldiers.
-- **Knowledge:** read access to the Akashic Record; a Culture Mind installed on the island.
-- **Unclassified:** The Silent Hour (one hour a year of being unnoticed), The Wager (a bet the universe enforces).
-
-**In the Vault, unopened:** 37 leftovers — 7 Legendary, 9 Diamond, 5 Platinum, 5 Gold, 6 Silver, 5 Bronze. Mystic: **zero**.
-
-**Policy from 3 May 2014 onward:** pulls are **stacked, not opened**. The mass opening was a one-time event and he has said so on the record.
+**Policy from 3 May 2014:** pulls are **stacked**, not opened. The mass opening was a one-time event and he has said so on the record.
 
 ## C. Assets and finances
 
@@ -80,9 +92,9 @@ Full detail in `gacha_log.md`. Summary by function:
 | late Apr 2014 | Goblin Nation. Otto relinquishes control to save Anna Maria. Peter returns for one breath. |
 | **3 May 2014, ~04:00** | Reincarnation. Fire in the substation. Six people and a boy rescued. |
 | 3 May 2014, ~05:40 | Sunrise on the roof. Raphael. Beelzebuth. Annihilation Maker. |
-| 3 May 2014, ~06:00–07:00 | The Vault. Eighteen pulls. The Empty Room. |
-| 3 May 2014, ~07:05 | Full cascade. 11,003 unopened pulls become 31 Mystic. |
-| 3 May 2014, ~07:15 | All 31 Mystic opened in the Empty Room. **The Anchor set here.** |
+| 3 May 2014, ~06:20 | First pull opened — a flat in Forest Hills. |
+| 3 May 2014, ~06:40 | He finds the merge panel; Raphael argues him into it; cascade to 34 Mystic. |
+| 3 May 2014, ~07:00–07:40 | All 68 remaining pulls opened, Bronze to Mystic, in the Empty Room. **The Anchor set at 07:15.** |
 | 3 May 2014, 07:40 | Anna Maria Marconi rings the bell at Forest Hills |
 
 **Today is Saturday.** May Parker's call is **Sunday, 6:00 p.m.**
@@ -106,7 +118,7 @@ Full detail in `gacha_log.md`. Summary by function:
 
 ## G. Unresolved threads
 
-1. **The five concepts** in the Vault, unopened and unnamed.
+1. **The Mirror of Unlived Lives** — opened, never used. There is a version of that morning where he never went up the fire escape, and he knows he can go and look.
 2. **The drawer with the ring in it** — in the substation, or wherever Otto kept it. Unopened.
 3. **Anna Maria's key** — she has not used it. She rang the bell.
 4. **The boy with the blanket** — alive because of a decision made in the first hour. A butterfly already in flight.
