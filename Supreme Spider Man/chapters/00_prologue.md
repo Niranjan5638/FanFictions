@@ -85,6 +85,7 @@ And yet the love was there, in my chest, fully formed and hideously inconvenient
 I didn't earn any of it. It was handed to me by a dying man in a place that smelled of ozone and blood.
 
 That's the first thing I understood about being Peter Parker: you don't get to choose what you love. You only get to choose what you do about it.
+
 ---
 
 The second thing I understood was that Peter Parker had been *robbed*, and it had happened slowly, in front of everybody, and nobody had noticed.
@@ -162,6 +163,7 @@ I was not Peter Parker's replacement. I was what was left of him, plus a man who
 For a while I thought that made me a parasite.
 
 Now I think it makes me the executor of an estate.
+
 ---
 
 The first thing I felt was the floor.
@@ -255,6 +257,7 @@ Peter Parker was not a hero because he was good. He was a hero because he was *o
 That's the estate I inherited. A ledger of debts, in someone else's handwriting, with the interest still running.
 
 "Okay," I said to the wall, out loud, in a voice that was getting steadier every time I used it. "Okay. Let's start with the fire."
+
 ---
 
 The fire was on the second floor and it had been eating the building from the inside out for about four minutes before anyone noticed, which in New York is a normal amount of time for a building to be on fire before anyone notices.
@@ -440,6 +443,7 @@ I sat on the roof with my heart going and thought: *I have three of these. And a
 "What inventory?"
 
 **«The gacha,»** Raphael said. **«It has been running since before you arrived. It has been running, in fact, since 1986.»**
+
 ---
 
 The System did not arrive with trumpets.
@@ -618,6 +622,7 @@ Eighteen pulls. Raphael selected them, and when I asked why *these* eighteen, he
 I put my head back against the water tank.
 
 "Open them."
+
 ---
 
 The first one was a key.
@@ -756,6 +761,7 @@ I sat very still.
 "Why is everything you pick so *practical*?"
 
 **«Because you are twenty-seven years old, you have no shoes, and the world is going to come looking for you. A man with an island is a man with options. A man with a laser is a man with a court date.»**
+
 ---
 
 > **DIAMOND — 12 of 18**
@@ -852,6 +858,7 @@ I read it twice. Then I took the mask off and sat on the roof of a burning build
 "You're not going to let me enjoy this, are you."
 
 **«I am going to make sure you still have it in ten years. That is a different thing, and I have been told it is less fun.»**
+
 ---
 
 The Empty Room was white.
@@ -959,6 +966,7 @@ I didn't say anything.
 I put my head back against the white nothing of the floor and started to laugh, and then I stopped, and then I got up.
 
 "Right," I said. "Let's go and be a person."
+
 ---
 
 The apartment in Forest Hills was on the fourth floor and it smelled of nothing at all, which is how you know a place has never been lived in.
