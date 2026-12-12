@@ -144,29 +144,103 @@ Raphael's objection, recorded at the host's explicit request: *"You will be a go
 
 ---
 
-## Standing totals after the cascade
+## Mystic pulls opened — 3 May 2014, ~07:15 (31 of 31)
+
+All thirty-one opened in a single sitting, in the Empty Room, at the host's instruction. **This is the only time all pulls are opened at once. Standing policy thereafter: stack, do not open.**
+
+### Powers and systems (8)
+
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 1 | **The Speed Force** | DC | A personal conduit. Not speed — access to the place where speed lives. Stopping distance not yet modelled; banned from use on Earth until it is. |
+| 2 | **Gold Experience Requiem** | JoJo's Bizarre Adventure | Any action taken against the holder is returned to zero. The attacker keeps the memory of having tried. Does not kill; it makes people certain. |
+| 3 | **Phoenix Force — a fragment** | Marvel | Fire, rebirth, telepathy. Sentient, hungry for significance, fond of its host. Speaks inside his head. |
+| 4 | **The Power Cosmic** | Marvel | Energy and matter at scale; flight; structural understanding of any material. |
+| 5 | **The Starbrand** | Marvel | Planetary defence. Not a weapon for street fights. |
+| 6 | **Chronokinesis** | generic | Personal timeline control measured in seconds. Time thickens rather than stops. |
+| 7 | **The Words of Creation** | generic | A complete language that edits matter. Every word spoken costs a memory, chosen by the language and not by the speaker. Raphael maintains a list of memories he can afford to lose. Unused. |
+| 8 | **Reality Marble: The Brass City** | Fate | An inner world projected outward, overwriting local physics. Brass towers, oven heat, a sky like a struck match, and nobody in it. |
+
+### Concepts (5)
+
+| # | Reward | Notes |
+|---|---|---|
+| 9 | **The Anchor** | A fixed point in time and space; on death, return to it. Set once — **the Empty Room, 07:15, 3 May 2014**. Moving it costs something the System does not itemise. |
+| 10 | **Continuity** | Sees the load-bearing structure of any situation: which events matter and which are decoration. Not foresight. |
+| 11 | **The Path** | State a goal; receive the exact sequence that achieves it. Literal, amoral, and it does not know what was meant. **Recorded as refused.** |
+| 12 | **The Debt** | Anything taken from him is owed by the universe and collected in kind, by the universe, not by him. Already active and cannot be switched off. |
+| 13 | **The Name** | Speak a true name and a thing becomes what the name says. Mechanism given; definition unknown. |
+
+### Artifacts (7)
+
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 14 | **The Miracle Machine** | DC | Think a thing and it is so. **Once.** Afterwards it is a box. |
+| 15 | **Six Infinity Stones** | Marvel | Complete set from a universe that ended. They work here, slowly, one at a time, and something very far away notices each time. |
+| 16 | **The Nameless Book** | generic | 411 pages. Each page holds one rule of the world it is opened in, and may be changed once. The page burns and does not return. |
+| 17 | **The TARDIS** | Doctor Who | Bigger inside; travels in time as well as space; cannot be commanded, only persuaded. Raphael formally objects. |
+| 18 | **The Crossroads** | generic | A station between worlds, and the only door into it. Others may arrive. Requires a lock, a ledger, and a policy. |
+| 19 | **The Yggdrasil cutting** | Norse / generic | A twig in a pot. Grows anywhere; becomes a tree that holds a world together. Intended for the pocket world. |
+| 20 | **The Last Door** | generic | Opens onto the final minute of any death. Watch, unseen, or step through at an un-itemised cost. **Deliberately not used.** |
+
+### Territory (3)
+
+| # | Reward | Notes |
+|---|---|---|
+| 21 | **A city, empty and intact** | Thirty kilometres of a dead metropolis from an ended universe. Power in some lines. No people. |
+| 22 | **A god's corpse** | A body the size of a small moon, still warm. The heart beats once every forty minutes. Raphael has not finished reading it; entry forbidden for now. |
+| 23 | **An orbital habitat** | A ring, ten thousand berths, intact, pressurised, lit, in orbit around nothing. |
+
+### People and organisations (4)
+
+| # | Reward | Notes |
+|---|---|---|
+| 24 | **Rimuru Tempest** | Tensura. An ally and a peer, not a summon. Will help while it is interesting; will not take orders. |
+| 25 | **A healer** | An old woman from a world where medicine is a discipline of the soul. Contracted, expensive, indifferent to rank. |
+| 26 | **A guild of smiths** | Eleven dwarves from a dead world, contracted for a hundred years, rude about Earth metal. |
+| 27 | **A company of soldiers** | Forty, from a war that ended badly. Leaderless, loyal, and waiting to be told what they are for. |
+
+### Knowledge and intelligence (2)
+
+| # | Reward | Notes |
+|---|---|---|
+| 28 | **The Akashic Record — read access** | Everything that has ever happened in this universe. Searchable, not editable. Already used three times; each use cost him something. |
+| 29 | **A Culture Mind** | An installation, not a companion. Sited on the island. Designs things properly. Raphael has forbidden it from entering his head. |
+
+### Unclassified (2)
+
+| # | Reward | Notes |
+|---|---|---|
+| 30 | **The Silent Hour** | Once a year, one hour in which the universe does not notice him. Nothing sees, remembers or holds him. |
+| 31 | **The Wager** | Stake anything he owns against anything another being owns, on any contest both accept. The universe enforces the terms and does not care who deserves to win. |
+
+---
+
+## Standing totals after the Mystic opening
 
 | Rarity | Unopened |
 |---|---|
-| Mystic | **31** |
+| Mystic | **0** |
 | Legendary | 7 |
 | Diamond | 9 |
 | Platinum | 5 |
 | Gold | 5 |
 | Silver | 6 |
 | Bronze | 5 |
-| **Total** | **68** |
+| **Total** | **37** |
 
-Unopened **concepts & mysteries: 5** — inside the Mystic tier, deliberately not revealed.
-
-**Achievements: 0.** Still nothing earned in this incarnation.
+**Achievements: 0.** Nothing earned in this incarnation yet.
 
 ---
 
 ## Standing policy
 
-Every eligible pull is upgraded as soon as a tier reaches ten. New pulls accrue on the original schedule and cascade upward at the next opportunity. Nothing below Mystic is expected to survive a day in the Vault again.
+**Opened once, never again.** On 3 May 2014 the host opened every Mystic pull in a single sitting. That decision is explicitly not repeatable: from this point forward pulls are **stacked**, not opened, until he has a reason to open one.
 
-Recorded so that the arithmetic stays checkable, and so that the objection stays on the record:
+New pulls accrue on the original schedule and are upgraded as soon as a tier reaches ten. Nothing below Mystic is expected to sit in the Vault for long; Mystic pulls are expected to accumulate and stay shut.
 
-> *"You now own thirty-one things that could each end a civilisation, and no van."* — Raphael, 3 May 2014
+Raphael's objection, on the record, twice:
+
+> *"You now own thirty-one things that could each end a civilisation, and no van."* — 3 May 2014, 07:05
+
+> *"You have not yet decided what you are for. Everything else is arithmetic."* — 3 May 2014, 07:30

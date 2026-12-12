@@ -47,6 +47,8 @@ An amalgamation of comics, film, animation and original material. Internal consi
 
 **Merging.** 10 of any rarity converts upward into 1 of the next. Merging is optional, permanent, and one-way.
 
+**One-time mass opening.** On 3 May 2014 the protagonist opened all 31 Mystic pulls in a single sitting — curiosity, not strategy. From that moment forward the stated policy is to **stack** pulls, not open them. The mass opening is a one-time event and will not recur.
+
 **Standing policy — upgrade everything.** The host's instruction: every eligible pull is upgraded to the highest tier it will reach, as soon as it will reach it. Applied in full on 3 May 2014: 11,003 unopened pulls became **31 Mystic** plus 37 leftovers at lower tiers. Nothing below Mystic is expected to sit in the Vault again. Consequence, stated plainly: the practical, mundane layer of the reward pool is spent, and everything he draws from now is world-altering.
 
 **Achievements.** Pulls are awarded for achievements earned by the host **after** the reincarnation. Peter's achievements do not count, and neither do Otto's. Criteria are loose: discovery, creation, mastery, consequence. The System rewards changes in the world's state and does not care whether the world approves.
@@ -122,4 +124,4 @@ Opens on the consequence of Chapter 6: the protagonist is noticed, and something
 3. Full arc generation, character sheets first.
 4. Repeat per arc; `story_bible.md` and `gacha_log.md` updated every chapter.
 
-**Note on the prologue's length.** Delivered at ~13,700 words against a preferred 8,000–12,000. The overrun is in the Vault sequence, which needed room to reveal eighteen rewards as scenes rather than a list. It can be trimmed to 12,000 on request.
+**Note on the prologue's length.** Delivered at ~17,400 words against a preferred 8,000–12,000. The overrun is in the Vault sequence, which needed room to reveal eighteen rewards as scenes rather than a list. It can be trimmed to 12,000 on request.

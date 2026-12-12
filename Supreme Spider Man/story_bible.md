@@ -13,7 +13,7 @@ Living continuity. Updated at the end of every chapter. Nothing here is invented
 | **Public identity** | Peter Benjamin Parker, 27, of Forest Hills, Queens |
 | **Body** | Peter Parker's, at 27 years 8 months. Five foot ten. Scar over the left eyebrow; scar across the left thumb knuckle. |
 | **Soul** | A reader from Mumbai — twenty-nine, software, died in the rain on a Tuesday. Original name private; not used in-world. |
-| **State** | Three hours old. 10× baseline, thirty-one Mystic pulls in a box, emotionally unsteady, functionally in control |
+| **State** | Three and a half hours old. 10× baseline; thirty-one Mystic powers, artifacts, worlds and allies held; emotionally unsteady, functionally in control, and aware that he has just become something that cannot be hidden for long |
 | **Voice** | First person. Wry, fast, arithmetic-minded. Makes lists. Swears in Hindi when startled. |
 | **Goals (stated)** | Keep the name. Stop apologising for existing. Build something that cannot be taken away. |
 | **Unstated** | Find out who he is when nobody is asking him to be Peter Parker |
@@ -42,12 +42,30 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 
 **Not yet taken:** the Kryptonian template. Offered, not applied.
 
-**In the Vault, unopened:** **31 Mystic**, 7 Legendary, 9 Diamond, 5 Platinum, 5 Gold, 6 Silver, 5 Bronze — 68 entries in total, after the full cascade of 3 May 2014. Five Mystic entries are classified as *concepts & mysteries* and have not been named. Standing policy: everything is upgraded to the highest tier it will reach.
+### Mystic tier — all 31 opened, 3 May 2014, ~07:15
+
+Full detail in `gacha_log.md`. Summary by function:
+
+- **Rule-breaking:** Gold Experience Requiem (actions against him return to zero), The Path (refused, and recorded as refused), The Name, The Debt (active, involuntary, collects in kind), The Nameless Book (411 single-use rule edits).
+- **Cosmic:** The Speed Force, a Phoenix fragment (sentient, fond of him, speaks), The Power Cosmic, The Starbrand, Chronokinesis, the Words of Creation (each word costs a memory he does not choose), Reality Marble — the Brass City.
+- **Continuity insurance:** **The Anchor** — set in the Empty Room at 07:15, 3 May 2014. On death he returns there. **Continuity** — he can see which parts of a situation are load-bearing.
+- **Artifacts:** The Miracle Machine (one use), six Infinity Stones from a dead universe (slow, loud), the TARDIS (persuadable, not commandable), The Crossroads (a station between worlds, and the only door), a Yggdrasil cutting, The Last Door (unused).
+- **Territory:** a dead city, a god's corpse (entry forbidden pending Raphael's read), an empty orbital habitat.
+- **People:** Rimuru Tempest (peer, not summon), a contracted healer, eleven contracted dwarven smiths, forty leaderless soldiers.
+- **Knowledge:** read access to the Akashic Record; a Culture Mind installed on the island.
+- **Unclassified:** The Silent Hour (one hour a year of being unnoticed), The Wager (a bet the universe enforces).
+
+**In the Vault, unopened:** 37 leftovers — 7 Legendary, 9 Diamond, 5 Platinum, 5 Gold, 6 Silver, 5 Bronze. Mystic: **zero**.
+
+**Policy from 3 May 2014 onward:** pulls are **stacked, not opened**. The mass opening was a one-time event and he has said so on the record.
 
 ## C. Assets and finances
 
 - Apartment in Forest Hills, paid to 2034; twelve months of groceries scheduled.
 - Island, South Pacific, 200 ha, clean title.
+- **The Crossroads** — a station between worlds; he holds the only door.
+- **A Culture Mind** — installed on the island; designs, does not advise.
+- **The Empty Room** — his anchor point, and the only place he can test anything at full strength.
 - **Parker Industries** — 940 employees at peak, 206 patents, in receivership. Board of four; three honest, one (Ellis Voss) selling the patent portfolio to a Roxxon subsidiary. Otto founded it; the Superior era's collapse is taking it down.
 - Cash on hand: effectively none. A permit, a suit, and a key.
 
@@ -63,6 +81,8 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 | **3 May 2014, ~04:00** | Reincarnation. Fire in the substation. Six people and a boy rescued. |
 | 3 May 2014, ~05:40 | Sunrise on the roof. Raphael. Beelzebuth. Annihilation Maker. |
 | 3 May 2014, ~06:00–07:00 | The Vault. Eighteen pulls. The Empty Room. |
+| 3 May 2014, ~07:05 | Full cascade. 11,003 unopened pulls become 31 Mystic. |
+| 3 May 2014, ~07:15 | All 31 Mystic opened in the Empty Room. **The Anchor set here.** |
 | 3 May 2014, 07:40 | Anna Maria Marconi rings the bell at Forest Hills |
 
 **Today is Saturday.** May Parker's call is **Sunday, 6:00 p.m.**
@@ -96,6 +116,13 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 8. **The Hōgyoku** — unheld, and already influencing the shape of his ambitions.
 9. **The Kryptonian template** — an offer he has not answered.
 10. **May Parker, Sunday, six o'clock.**
+11. **The Path** — refused once, on the record, at 07:15. It is still his.
+12. **The Stones** — each use draws attention from something very far away. None used yet.
+13. **The Debt** — already active; someone is going to lose everything and he will not have lifted a finger.
+14. **The Last Door** — unused, and he has not looked at it since.
+15. **The Words of Creation** — unused; the first word will cost him a memory he did not choose.
+16. **The Crossroads** — other travellers may arrive. He has not built the lock.
+17. **Rimuru** — an ally with terms, and a test of what happens when he gives an order.
 
 ## H. Canon divergences already established
 
