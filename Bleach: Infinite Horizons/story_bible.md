@@ -141,7 +141,7 @@ A character pull summons that person here fully integrated: they arrive knowing 
 | 15 | The Phoenix Force | Divine, God I | Cosmic fire and resurrection |
 | 16 | Rimuru Tempest (webnovel end) | Character, God I | Predator, Great Sage, and a nation behind him |
 | 17 | The Speed Force | Divine, God I | Unlimited speed, time travel, infinite mass |
-| 18 | Dr. Manhattan's power | Ability, God I | Matter at the quantum level, and time as a place she can stand in |
+| 18 | The Power Cosmic | Ability, God I | Matter, energy, space and time shaped at will |
 | 19 | All Fiction | Ability, God I | Undo any fact, including a death |
 | 20 | Muzan's serum — the first demon's origin | Demonic, God II | Regeneration, body reshaping, immunity to what should kill her |
 | 21 | Mystic Eyes of Death Perception | Bloodline, God II | Cut the lines of death in anything, ideas included |
@@ -181,6 +181,12 @@ A character pull summons that person here fully integrated: they arrive knowing 
 | 55 | The Gura Gura no Mi | Demonic, God II | The quake fruit; she can break the world |
 | 56 | Spiral Power | Ability, God I | Evolution without limit, driven by will |
 | 57 | The Six Infinity Stones | Tech, God I | Reality, time, mind, space, soul, power |
+| 58 | The Force | Ability, God II | Precognition, telekinesis, mind control, reach measured in star systems |
+| 59 | The Akashic Records | Ability, God I | Every fact that has ever been true, readable at will |
+| 60 | Gae Bolg | Divine, God II | A thrust that pierces the heart before the strike; cause and effect reversed |
+| 61 | Sun Wukong's immortality | Divine, God II | Seventy-two transformations and seven separate kinds of deathlessness |
+| 62 | Enkidu, Chains of Heaven | Divine, God II | Binds anything divine, harder the more godlike the target |
+| 63 | Wish | Magic, God II | Rewrite reality outright; the only limit is how carefully she words it |
 
 Wishes are spent at birth and cannot be added to. From Year 19 the table continues one pull a year, in the order the list was given, with no gaps and nothing banked.
 
