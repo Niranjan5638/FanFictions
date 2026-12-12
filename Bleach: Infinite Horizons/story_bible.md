@@ -83,15 +83,25 @@ The spirit is a figure composed of every object in the world overlapping — a t
 
 Full Arrancar kit as listed under Resurrección, including Segunda Etapa. The Hollow is not a separate spirit: it is Kū, the second mouth of Gakidō.
 
-### Quincy — Schrift α
+### Quincy — Schrift α, "The Absolute"
 
 She holds every one of Yhwach's powers at his own level: Soul Distribution, Auswählen, Sankt Altar, Blut Vene and Blut Arterie, Blut Vene Anhaben, Sankt Zwinger, Hirenkyaku, Heilig Bogen and Heilig Pfeil, Ransōtengai, Sklaverei, Quincy: Vollständig.
 
-**She does not have The Almighty.** Her Schrift is Alpha; her Sternritter, if she raises any, carry Greek letters.
+**She does not have The Almighty.** She is Alpha — the letter that begins the alphabet, and therefore the principle underneath every other principle. Her Schrift is not one effect among seven; it is the capacity to make any one thing total, and the seven faces below are what that capacity looks like when she uses it. No cost, no incantation, no cooldown.
 
-**The Schrift itself is still open — pending selection.**
+| Face | What it makes total |
+|---|---|
+| **The Absolute** | A quality. Absolute sharpness, stillness, silence, weight, cold, obedience. "This wall is immovable" is a fact until she says otherwise. |
+| **The Apex** | The comparison. In any contest she enters she is the maximum of whatever is being measured — always faster than whoever she faces, always the strongest thing present, scaling to the opponent so it never stops working. |
+| **The Anamnesis** | Memory and aptitude. She takes, holds, gives, buries and returns what a thing has been and what it can do: a captain's instinct for the sword, a technique mid-swing, a wound, a name out of the world. |
+| **The Anima** | The soul. Pulled out of a body and set in stone, split in three, stapled across species, given to a sword or taken from a city. |
+| **The Anomaly** | Her exemption. No law, seal, curse, oath, technique or condition applies to her unless she permits it, and she can extend the exemption to anyone she touches. |
+| **The Arithmetic** | The number. Any quantity, assigned: his reiryoku is now one, the distance between you and her is now zero, her army is now ten thousand. |
+| **The Aperture** | The boundary. A way through anything — a wall, a barrier, a dimension, a memory, a person's ribs, the space between two ideas. |
 
-Sternritter of her own: yes, from Arc 3 — twelve founders, Schriften Beta through Mu, order named the **Alphabetos**.
+### The Himmelsstürmer (Heaven-Stormers)
+
+Her own knight order, founded in Arc 3: twelve members, Schriften Beta through Mu, each carrying one face of her Schrift. Beta holds the Apex, Gamma the Arithmetic, Delta the Aperture, Epsilon the Anomaly, and so on — each knight a single absolute sworn to the woman who is all seven. That is what makes her the source of the order rather than one of its members.
 
 ### Fullbring — Kotodama (言霊, word-spirit)
 
@@ -159,7 +169,7 @@ Arc 1 contains no romance. She is a child for most of it and it will not be writ
 |---|---|---|---|---|---|
 | 1 | **The Hungry Ghost** | Small (15–25) | SSY −340 → −323, Soul Society | Reincarnation, four wishes, a pull every birthday, birth to seventeen — a god learning what her own hands can do while a quiet sister teaches her to be loved | She chooses to leave, takes the name Furōfushi Saitō, and lets Yachiru believe she died |
 | 2 | A World Without Reishi | Medium (35–45) | Omniverse, original world | Stripped of every advantage that matters, she has to be a person | Word reaches her that her sister has begun to be called Kenpachi |
-| 3 | The Alphabet | Medium (35–45) | SSY −300s, Hueco Mundo and Soul Society | She raises her own Sternritter, Beta through Mu, and takes Hueco Mundo's crown | The five noble houses name her a threat, and Hollow and Shinigami ally for the first time — against her |
+| 3 | The Himmelsstürmer | Medium (35–45) | SSY −300s, Hueco Mundo and Soul Society | She raises twelve knights, Beta through Mu, each carrying one face of her Schrift, and takes Hueco Mundo's crown | The five noble houses name her a threat, and Hollow and Shinigami ally for the first time — against her |
 | 4 | **Kenpachi** | Large (60+) | SSY 0, the founding and the first Shinigami–Quincy war | She joins the Gotei as Furōfushi Saitō, sixth captain — silent, formal, unremarkable, wearing her sister's manners as a mask — and fights the Lichtreich beside the one person she cannot let look too closely | Yhwach is defeated and not killed, and she lets it happen because the story needs him alive |
 | 5 | The Two Names | Small (15–25) | SSY −990s | The schism: Yachiru becomes Retsu, and Shura cannot follow her into gentleness | She leaves Soul Society for good |
 | 6 | Omniverse: The Bright War | Medium (35–45) | A superhero world | She fights a war whose rules are written by committee | She brings something home that cannot survive in Soul Society |
@@ -199,6 +209,5 @@ Entries later chapters must honour. Counters here are live, not decorative.
 
 ## 8. Open items before Arc 1
 
-1. **Schrift α** — selection pending.
-2. **Gacha rows 3 and 5–17** — proposals awaiting sign-off.
-3. **Arc 1 boundary** — confirmed as birth to seventeen, with the Gotei arc at #4.
+1. **Gacha rows 3 and 5–17** — proposals awaiting sign-off.
+2. **Arc 1 boundary** — confirmed as birth to seventeen, with the Gotei arc at #4.

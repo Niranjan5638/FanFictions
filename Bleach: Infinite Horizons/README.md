@@ -12,7 +12,7 @@ A *Bleach* fanfiction. Overpowered female self-insert reincarnated into Soul Soc
 
 ## Status
 
-- **Series bible** — draft v3, awaiting approval. Two items still open: Schrift α, and the gacha rows not yet locked.
+- **Series bible** — draft v4, awaiting approval. One item still open: the gacha rows not yet locked. Schrift α ("The Absolute", seven faces) and the Himmelsstürmer are finalised.
 - **Arc 1, "The Hungry Ghost"** — small arc, 15–25 chapters, birth to seventeen. Not yet written. No fiction is written before the bible is approved.
 
 ## Conventions
