@@ -65,7 +65,7 @@ An amalgamation of comics, film, animation and original material. Internal consi
 |---|---|
 | **Bronze** | Firearms, food, money, easy languages and trades, beginning combat competence |
 | **Silver** | Better quality or greater quantity of Bronze; mastery of skills and languages; the peak of unaided humanity |
-| **Gold** | Superhuman |
+| **Gold** | Superhuman — and, from Gold upward, always drawn from another fiction |
 | **Platinum** | Regional and national scale |
 | **Diamond** | Planetary; cosmic-adjacent |
 | **Legendary** | Cosmic; reality-shaping |
@@ -113,7 +113,7 @@ Six chapters plus a character-sheet chapter, ~38,000 words.
 
 **Cast.** The protagonist; Anna Maria Marconi; J. Jonah Jameson; Mary Jane Watson; May Parker; Ellis Voss (a board member selling patents to Roxxon); Roxxon itself as the mundane antagonist; and **SUPERIOR**, Otto's contingency protocol — a distributed, spiteful failsafe that assumes Peter's return and begins dismantling what Otto built rather than let it serve him. In Chapter 5 it is stolen and re-aimed by a corporate contractor, turning a grudge into a city-scale weapon.
 
-**Planted for later.** The Kryptonian template's cost. Hōgyoku's temptation. The Path, refused once. The Debt, already collecting. The Infinity Stones, which are loud. Rimuru's terms. Anna Maria's choice. The identity he hasn't invented yet. The Mirror of Unlived Lives.
+**Planted for later.** The two physiology templates and the month he has to choose. Hōgyoku's temptation. Path to Victory, refused once. The Death Note on the floor. The One Ring, four seconds worn. The Stand Arrow. Rimuru's terms. Anna Maria's choice. The identity he hasn't invented yet.
 
 ## Arc 2 (working title: "What the Sky Noticed")
 
@@ -126,4 +126,4 @@ Opens on the consequence of Chapter 6: the protagonist is noticed, and something
 3. Full arc generation, character sheets first.
 4. Repeat per arc; `story_bible.md` and `gacha_log.md` updated every chapter.
 
-**Note on the prologue's length.** Delivered at ~16,100 words against a preferred 8,000–12,000. The overrun is in the reward sequence, which needed room to open sixty-seven pulls as scenes rather than a list. It can be trimmed on request.
+**Note on the prologue's length.** Delivered at ~16,800 words against a preferred 8,000–12,000. The overrun is in the reward sequence, which needed room to open sixty-seven pulls as scenes rather than a list. It can be trimmed on request.

@@ -687,7 +687,7 @@ I stood up. My legs had gone numb from the roof and I didn't care.
 
 ---
 
-### Bronze — eight
+### Bronze — seven
 
 The next seven were small, and they came all at once, in the way that a drawer of cutlery comes all at once when you pull it out.
 
@@ -740,58 +740,116 @@ The martial arts were different. They didn't arrive in my head; they arrived in 
 
 ### Gold — eight
 
-> **GOLD — 17.** Regeneration. A knife wound in four minutes; a finger in a day.
-> **GOLD — 18.** The body, corrected. Ten times the host's original capability, stacked, not replaced.
-> **GOLD — 19.** The Empty Room. A pocket space, one kilometre across, unobservable from outside by any means at any scale.
-> **GOLD — 20.** The sense, perfected. Precognition of immediate threat, three seconds deep, without sight.
-> **GOLD — 21.** Full-spectrum senses. Heat, sound, field, pressure. The world with the veil off.
-> **GOLD — 22.** Self-sufficiency. No food, no water, no air, no sleep, for up to three weeks at a stretch.
-> **GOLD — 23.** Telekinesis, short range. A few hundred kilos, within arm's reach of the mind.
-> **GOLD — 24.** A body that does not tire. Stamina without a floor.
+The Gold tier was where the System stopped dealing in things a person could buy.
 
-I stopped laughing at the Empty Room.
+> **GOLD — 17.** Nen — the full discipline. Aura, Ten, Zetsu, Ren, and a Hatsu shaped by the person who holds it.
+> **GOLD — 18.** Bending — all four elements. Air, water, earth, fire, and the forms that make them a language.
+> **GOLD — 19.** The Goro Goro no Mi — the Rumble-Rumble Fruit. Lightning, and a body that has stopped being entirely solid.
+> **GOLD — 20.** Half-Cold, Half-Hot. Ice on one side, fire on the other, and a body built to survive both.
+> **GOLD — 21.** Magic circuits and magecraft — reinforcement, projection, bounded fields. Average One.
+> **GOLD — 22.** Aura and Semblance. A soul worn on the outside, and one power that is only yours.
+> **GOLD — 23.** A chakra network and genin-level ninjutsu. Substitution, clones, water-walking, the tree.
+> **GOLD — 24.** The Room of Requirement. A room that becomes whatever the person inside it needs. Unplottable. Unobservable. Yours alone.
 
-**«The Instant Dungeon, in the nomenclature of the world it came from. I have renamed it, because 'dungeon' implies monsters and I would rather you did not go looking for them.»**
+Nen arrived first and it arrived as *breathing*.
 
-"You can rename my rewards?"
+That's the only way I can describe it. One moment I was a man with a heartbeat and the next I was a man with a heartbeat and a second skin made of something that wasn't quite light, and Raphael said — with the particular satisfaction of a scholar who has been handed a new field — **«Stop. Do not move. You are leaking.»**
 
-**«I can rename my *index*. The thing itself is what it is. It is a room where nothing can see you. Do you understand what that means?»**
+"I'm what?"
 
-I did. That was the problem. It meant I could hit something at full strength for the first time without wondering whether the building would come down. It also meant that if something went wrong in there, nobody would ever know.
+**«Your aura is open at every seam. In the world this came from, that is fatal within the hour. Close it. Imagine a lid.»**
+
+I closed it. It took me four tries and on the fourth the white room went quiet in a way it hadn't been before, and I could feel the shape of myself sitting inside my own skin like a hand inside a glove.
+
+"Better?"
+
+**«Better. Now open it, and hold it, and do not let it touch anything you would like to keep.»**
+
+The bending came next and it came *wrong* — the way a language you have never spoken comes out of your mouth wrong — and I spent ten minutes in a white room making a small flame and then losing it, and then a gust of air that knocked me over, and then water out of nothing, which is the strangest sensation a human being can have.
+
+The lightning fruit was worse. My arm turned to something that wasn't flesh and then the room was full of a sound like a struck anvil, and I stood there with my hair on end and my heart going and a hole in the floor where the bolt had gone.
+
+**«You are a conductor now,»** Raphael said. **«And you are also, I am obliged to point out, wearing a suit. I would like it on the record that the suit survived.»**
+
+The ice and the fire came together, which is the only way they can come, and I learned in about ninety seconds why the boy in the story had spent his whole life afraid of his own left side.
+
+The circuits were the ones that hurt. Magic, in the world they came from, is not a gift; it is a *surgery*, and mine were installed without anaesthetic, and for about four seconds I was on my knees in a white room with my nerves on fire and Raphael counting seconds out loud until it stopped.
+
+The aura and the Semblance were gentle by comparison, and my Semblance turned out to be something I did not expect and did not tell anyone about for a long time.
+
+The chakra network was the last of the ordinary ones, and it came with a set of techniques so basic that they were almost insulting — a substitution, a clone, the ability to walk up a wall — and I have used the substitution more than any other power I own, which nobody would believe.
+
+And then the Room.
+
+I stood in a white space and watched a door appear in a wall that had not had a wall a moment before, and I opened it, and inside was a workshop: a bench, a vice, a lathe, a wall of tools, and a light that came from nowhere and was exactly the light I wanted.
+
+**«It is not a room,»** Raphael said. **«It is a *question* that the world answers. Ask it for a place to hit something and it will build you a place to hit something. Ask it for a place to hide and nothing that is looking for you will find the door, by any means, at any scale.»**
+
+"Can I take it with me?"
+
+**«You can carry the door. The room is wherever you are.»**
+
+I sat down on a bench that had not existed thirty seconds earlier and put my head in my hands for a moment.
+
+"Raphael. How much of this can I even use before somebody notices?"
+
+**«On this planet? Very little. You are now, physically, one of the most dangerous things in New York, and that is the *smallest* thing that has happened to you today.»**
 
 ### Platinum — eight
 
-> **PLATINUM — 25.** The Stone. A philosopher's stone, complete. Elemental transmutation. The cost is attention, not blood.
-> **PLATINUM — 26.** Specialisation: dimensional engineering. The complete technical discipline of a world that builds doors.
-> **PLATINUM — 27.** An island. Two hundred hectares, South Pacific, unclaimed, clean title.
-> **PLATINUM — 28.** The Forge. Forty kilograms of Uru and the seed of a working forge.
-> **PLATINUM — 29.** A ship. Thirty metres, atmospheric and interstellar, unarmed, fuelled.
-> **PLATINUM — 30.** Physiology template: Kryptonian. A blueprint, not a body. Applied at your discretion.
-> **PLATINUM — 31.** A research facility. Six floors, empty, power, water, and a licence to operate.
-> **PLATINUM — 32.** Twelve companies. Shells, clean, interlocked, with a banking relationship that will survive an audit.
+> **PLATINUM — 25.** The Force — trained to the level of a Jedi Knight. Telekinesis, precognition, the persuasion of minds, and the discipline not to use any of it badly.
+> **PLATINUM — 26.** Ki — the baseline of a world that runs on it. Flight, blasts, and a body that can take a hit from both.
+> **PLATINUM — 27.** The Omnitrix. Ten forms, alien, catalogued, and a master control that removes the timer.
+> **PLATINUM — 28.** A Green Lantern ring and its battery. Constructs of will, hard as steel, and a lantern that will not run out for a very long time.
+> **PLATINUM — 29.** The Sharingan, three tomoe, with the Mangekyō unlocked. Memory, prediction, and two techniques that cost the eyes.
+> **PLATINUM — 30.** The Philosopher's Stone. Transmutation without circles — and something inside it that is screaming, and has been for a very long time.
+> **PLATINUM — 31.** A Zanpakutō. A sword with a name and a spirit, and a second release that neither of you has earned yet.
+> **PLATINUM — 32.** The Keyblade. A key that opens any lock, including the ones that hold worlds together.
 
-"Raphael. I'm going to be able to *build* these."
+The Force is the one I want to talk about, because it is the only thing in the box that *asked me a question*.
 
-**«Yes. Eventually. It is a discipline, not a magic word, and you will need materials, facilities and about a year before the first door opens. But yes. You will be able to build doors, and then you will be able to build things that go through them, and then — »**
+It didn't arrive as a power. It arrived as a *quiet*. A vast, patient, slightly disapproving quiet that was everywhere at once, and when I reached into it, it reached back, and for about two seconds I was standing in a room that contained everything and I understood, with total clarity, that I could pick up the whole city if I wanted to and that it would be the single stupidest thing I had ever done.
 
-"Then we're not a man with powers. We're a company."
+**«That is the entire training,»** Raphael said. **«The rest is form.»**
 
-**«You are already a company. There is one with your name on it, in receivership, and a man named Ellis Voss is selling its patents to Roxxon one Tuesday at a time. I would like to talk to you about that.»**
+The ki was simpler and much louder. I put a hole in the floor of the room, then a second hole, then stopped because the room had started to look like a war zone and I was the war.
 
-The Kryptonian template sat in my head like a door I could open and had not. Under a yellow sun. Everything that came with it, and everything it would cost, and the fact that it was *offered* and not applied, which I thought was the System being uncharacteristically polite.
+The Omnitrix clamped onto my wrist and immediately started arguing with me in a language of beeps.
+
+**«It has opinions,»** Raphael said. **«I have already read it. It has ten forms and a lock that I have removed. Do not become anything large indoors.»**
+
+The ring chose me before I chose it, which I found embarrassing, and then a green wall the size of a truck stopped a falling beam I had knocked loose two minutes earlier, which I found less embarrassing.
+
+The Sharingan is not a gift. I want that on the record. It is a *lens* that makes the world slow down and your memory perfect, and it comes with a price that the System described in one flat sentence and that I have not paid yet and am not looking forward to.
+
+The Stone is worse. I picked it up and it was warm and it *knew* me, and underneath the warmth there was a noise like a room full of people at the far end of a corridor, all of them talking at once, and none of them saying anything I wanted to hear.
+
+"Raphael. What's in it?"
+
+**«People. Or what is left of them. In the world it came from, a stone like that is not made. It is *assembled*.»**
+
+"From what?"
+
+**«You know from what. You read the book.»**
+
+I put it down.
+
+The Zanpakutō arrived in its sheath with a name I could not pronounce and a spirit I could not yet hear, and Raphael told me that it would take years, and that the years would be worth it.
+
+And the Keyblade — a slab of something that was not metal, with a key for a hilt — opened the door of the room, and then opened the door *of the door*, which is not a sentence I can explain.
 
 ### Diamond — two
 
-> **DIAMOND — 33.** A constellation. Forty-one satellites, global coverage, launched and dark, waiting for an owner.
-> **DIAMOND — 34.** A power source. One reactor, the size of a suitcase, that will run a city block for a century without refuelling.
+> **DIAMOND — 33.** Physiology template: Kryptonian. A blueprint, not a body. Applied at your discretion, at your pace, or refused.
+> **DIAMOND — 34.** Physiology template: Saiyan. The same offer, with a different cost. Includes the potential, not the training.
 
-"Forty-one satellites."
+"Two templates."
 
-**«Forty-one satellites that nobody is currently watching, because nobody currently knows they answer to anyone. I want you to think very carefully about the fact that you now own the sky and have not yet decided what to do with it.»**
+**«Two species that live under a sun and become something else. One is a fortress. The other is a furnace. Neither is applied. You may take one, both, half of one, or neither, and I would like you to take a month to decide, because you are the only body you have.»**
 
-"I'm going to use it to find out who's selling my patents."
+"Why offer me both?"
 
-**«That is the least imaginative possible use of a global surveillance network and I am delighted, because it means you are still thinking like a man and not like a god.»**
+**«Because the System does not deal in restraint. Restraint is my department, and I am very good at it.»**
 
 ---
 
@@ -801,7 +859,7 @@ Then there was nothing left in the box but the top shelf.
 
 "Go on."
 
-**«Everything so far has been a thing a clever man could, in principle, have made. A gun. A plane. A reactor. Even the forge, even the ship — those are engineering, at a scale this species has not reached, but engineering. What is in the top of the box is not engineering. It is the reason the box exists. Open them slowly, and when I tell you to sit down, sit down.»**
+**«Everything so far has been a thing a clever man could, in principle, have made, or a thing a world already knows how to do. What is in the top of the box is not engineering and it is not skill. It is the reason the box exists. Open them slowly, and when I tell you to sit down, sit down.»**
 
 I sat down before he asked.
 
@@ -809,13 +867,13 @@ I sat down before he asked.
 
 **«Not out here,»** Raphael said. **«You are about to put thirty-four things into a man standing on a roof, and at least four of them are going to do something to the air. Step into the room.»**
 
-So I stepped into the room — the Empty Room, the white one, the one I had opened twenty minutes earlier and had not yet stood inside — and the roof and the city and the sky went away, and there was nothing in any direction but a page with no writing on it.
+So I stepped into the room — the Room, the one the System had built out of a question ten minutes earlier, the one with a door I could carry — and the roof and the city and the sky went away, and there was nothing in any direction but a page with no writing on it.
 
 "Right," I said. "Open them."
 
-The first eight arrived as *states*, not objects.
+The first ten arrived as *states*, not objects.
 
-**The Speed Force** came in through the floor. There was no ceremony. One moment I was standing in a white room with my heart going a hundred and ten, and the next there was a door in me that had always been there and had never been opened, and behind it was something that was not electricity and not light and was extremely pleased to meet me.
+**The Speed Force** came in through the floor. There was no ceremony. One moment I was standing in a room with my heart going a hundred and ten, and the next there was a door in me that had always been there and had never been opened, and behind it was something that was not electricity and not light and was extremely pleased to meet me.
 
 I took one step. I crossed the room. The room was a kilometre across.
 
@@ -855,24 +913,11 @@ The **Phoenix** arrived like a hot coin dropped down my spine, and it did not fe
 
 *I can hear you both,* the voice said, delighted. *This is going to be fun.*
 
-The **Power Cosmic** settled in behind the ribs like a second circulation — energy, matter, flight, the ability to look at a wall and understand it as a suggestion. The **Starbrand** came after it, older and heavier, and Raphael made a noise I had not heard him make before.
+**Spiral Power** did not arrive as a power. It arrived as a *slope*. A core behind the heart, and behind the core a rule: refuse to lose, and you grow; there is no ceiling, only a direction. I felt it settle and I understood, in a way that had nothing to do with arithmetic, that everything else in the box was a thing I had, and this was a thing that would keep happening to me as long as I kept meaning it.
 
-**«That one is a *defence*,»** he said. **«It is not for fighting. It is for the day something comes for this planet and there is nobody else. Do not spend it on a man in a rhino suit.»**
+**The Hōgyoku** was a small, smooth, blue-white stone that appeared in my hand and was warm.
 
-**Chronokinesis** was a small, cold, precise thing — a hand on a dial that let me slow the world around me by a fraction, for a handful of seconds. Not time travel. Time *thickening*.
-
-The **Words of Creation** were the strangest: a language that arrived in my mouth, complete, with grammar and idiom and jokes, and Raphael told me — flatly, without decoration — that every word of it cost a memory, and that the memories were chosen by the language and not by me, and that he had already begun a list of the ones I could afford to lose.
-
-I closed my mouth and did not say anything in it.
-
-And then the **Brass City**, which was the Reality Marble, unfolded around me for four seconds and I stood in a street of a city that has never existed, in a heat like an oven, under a sky the colour of a struck match, with towers of brass and glass going up on every side and no one in them at all. Then I folded it away, and I was in a white room again, and my hands were shaking.
-
-The **Spiral Power** did not arrive as a power. It arrived as a *slope*. A core behind the heart, and behind the core a rule: refuse to lose, and you grow; there is no ceiling, only a direction. I felt it settle and I understood, in a way that had nothing to do with arithmetic, that everything else in the box was a thing I had, and this was a thing that would keep happening to me as long as I kept meaning it.
-
-The **Hōgyoku** was last, and it was a small, smooth, blue-white stone that appeared in my hand and was warm.
-
-> **MYSTIC — ARTIFACT**
-> **The Hōgyoku.** Grants the holder's true desire, over time, at a pace it chooses. It reads what is underneath the words.
+> **MYSTIC.** The Hōgyoku. Grants the holder's true desire, over time, at a pace it chooses. It reads what is underneath the words.
 
 I looked at it for a while without closing my hand.
 
@@ -882,41 +927,55 @@ I looked at it for a while without closing my hand.
 
 **«Good. Keep that. It is the only thing in the box that could kill you by giving you what you want.»**
 
-**«That is all ten of the powers,»** Raphael said. **«What comes next has no name, and I would like you to sit down for those.»**
+**The Chaos Emeralds** came as seven stones in a line, floating, each one the size of a fist and none of them any colour that has a name. Raphael said they were a battery for something that did not exist in this universe, and then he said that this was, on reflection, the single most alarming sentence he had produced all morning.
+
+**The Triforce** did not appear. It *settled*, into the back of my left hand, three triangles in gold, and Raphael went quiet for eleven seconds, which for him is a very long time.
+
+**«That is not a power,»** he said eventually. **«That is a *right of judgment*. In the world it comes from, it is the thing a god leaves behind when he stops being able to choose. You now hold a piece of a decision that used to belong to someone else, and I would like to know what you intend to do with it.»**
+
+"I don't know yet."
+
+**«That is the correct answer and it will not remain correct forever.»**
+
+**The Kaleidoscope** — the Second Magic, and the Jewel Sword that goes with it — arrived as a blade with a jewel in the hilt and a headache behind my eyes.
+
+> **MYSTIC.** The Jewel Sword. The operation of parallel worlds. To stand between timelines, see the branches, and choose one — and pay the price that choosing always costs.
+
+I didn't say anything for a while.
+
+**«You have stopped breathing normally.»**
+
+"I know."
+
+**«Say the thing you are thinking.»**
+
+"I'm thinking that I know this world. Not everything — the films, the comics, the cartoons, thirty years of it, I've read and watched all of it — and I know what's coming. And I know that I'm already wrong about some of it, because the dates don't line up and the people are the wrong ages, and because I'm *here*, and I've been here for three hours, and I've already changed things."
+
+**«The boy with the blanket.»**
+
+"The boy with the blanket. He was supposed to die tonight, maybe. Or not. I don't know. I'll never know. And now he's alive, and the world has one more person in it who shouldn't be, and I did that in my first hour without thinking about it."
+
+**«And a sword that lets you step between timelines means you will go looking.»**
+
+"One day. Yes."
+
+**«Then I will remind you, on that day, that the first thing you did with power was save a child you will never meet, and that the second thing you do with it should be at least as good.»**
+
+**The Thu'um** arrived in my throat like a stone. A language of three words at a time, each one a command the world is obliged to obey, and Raphael told me — flatly — that the first shout I used in a city would break every window in a mile, and that he would prefer I learn to whisper first.
+
+**Unlimited Blade Works** was the last of the ten, and it unfolded for four seconds and I stood in a place that was not a room and not a sky: a hill, a sunset, and swords. Thousands of them. As far as anything could see, planted in the ground like a harvest nobody had come back for.
+
+Then it folded away and I was standing in a white room with my hands shaking.
+
+**«Ten,»** Raphael said. **«That is all ten of the powers. What comes next has no name, and I would like you to sit down for those.»**
 
 I sat down.
 
 ---
 
-**The Anchor** was the eleventh, and it is the reason I am still alive, and I did not understand it until much later.
+**Path to Victory** was first, and it came with a warning attached, in the System's flattest typeface:
 
-> **MYSTIC — CONCEPT**
-> **The Anchor.** A fixed point in time and space. On death, the holder returns to it. It may be set once, and moved at a cost that is not described here.
-
-I read it four times and then I said, out loud, in a very small voice: "Raphael, I could die."
-
-**«You could. You would come back. Once, and then again, and then again, and every time you came back you would be standing in the same second of the same day, and the world would have moved on without you, and you would have to catch up. I have run the model. It is not immortality. It is a very long staircase with a landing at the top.»**
-
-"Set it."
-
-**«Where?»**
-
-I thought about a rooftop in Hell's Kitchen at five-forty in the morning, and a boy with a blanket over his head, and the sun coming up on a city I hadn't earned yet.
-
-"Here. Now. This room, this second."
-
-**«Done.»**
-
-**Continuity** was next, and it took a while to explain and about a second to understand.
-
-It isn't foresight. It's *structure*. When I look at a situation now, I see the load-bearing parts of it — the events that other events rest on, and the ones that are decoration. It doesn't tell me what will happen. It tells me what *matters*, the way a good engineer can look at a bridge and tell you which bolt is holding the bridge up.
-
-It is the most useful thing I own and I have not stopped using it since.
-
-**The Path** came with a warning attached, in the System's flattest typeface:
-
-> **MYSTIC — CONCEPT**
-> **The Path.** State a goal aloud. Receive the exact sequence of actions that achieves it. The sequence is literal. It does not know what you meant. It does not care what it costs.
+> **MYSTIC.** State a goal aloud. Receive the exact sequence of actions that achieves it. The sequence is literal. It does not know what you meant. It does not care what it costs.
 
 I looked at that for a long time.
 
@@ -932,52 +991,73 @@ I looked at that for a long time.
 
 **«It cannot stay shut. You opened it. It is yours now. But I have written down that you said that, at seven-fifteen in the morning on the third of May, and I will read it back to you the first time you are tempted.»**
 
-**The Debt** was gentler and worse.
+**Return by Death** was second, and it is the reason I am still alive, and I did not understand it until much later.
 
-> **MYSTIC — CONCEPT**
-> **The Debt.** Anything taken from the holder is owed by the universe. It is collected. Not by him. In kind.
+> **MYSTIC.** On death, return to a fixed point. It may be set once. Moving it costs something the System does not itemise.
 
-I asked what "in kind" meant. Raphael said he had run four models and all four ended with somebody's life in ruins and none of them ended with me lifting a finger, and that it was already active, and that I could not turn it off.
+"Raphael, I could die."
 
-"Then I'm going to have to be very careful about what gets taken from me."
+**«You could. You would come back. Once, and then again, and then again, and every time you came back you would be standing in the same second of the same day, and the world would have moved on without you, and you would have to catch up. I have run the model. It is not immortality. It is a very long staircase with a landing at the top.»**
 
-**«You are going to have to be very careful about what you *let people think* they can take from you. It is not the same problem and it is going to be much harder.»**
+"Set it."
 
-**The Name** was the last of the five, and it is the one I still do not fully understand.
+**«Where?»**
 
-> **MYSTIC — CONCEPT**
-> **The Name.** Speak a true name, and the thing becomes what the name says.
+I thought about a rooftop in Hell's Kitchen at five-forty in the morning, and a boy with a blanket over his head, and the sun coming up on a city I hadn't earned yet.
 
-I asked Raphael what a true name was.
+"Here. Now. This room, this second."
 
-**«I do not know. Neither does the System; it has given you the mechanism and not the manual. My working theory is that a true name is not a label but a *claim* — the name a thing would give itself if it were honest and unafraid. There is a version of this power that makes you a god of small things. There is a version that makes you the most frightening creature in the multiverse. I would like us to find out slowly.»**
+**«Done.»**
 
-"Agreed."
+**The Death Note** was third, and I did not touch it.
 
-**«You have said 'agreed' four times this morning. I have started a column.»**
+> **MYSTIC.** A notebook. Write a name, and see a face, and the person dies. The manner may be specified. The manner will be obeyed.
+
+It sat on the floor of the white room, black, ordinary, and it was the only thing in the whole sixty-seven that made Raphael raise his voice.
+
+**«Do not pick it up. I am aware of what it is worth. I am aware that there are men on this planet whose deaths would save a hundred thousand lives, and I am aware that you have just thought of two of them, and I am asking you — not advising, asking — to leave it on the floor until we have talked about it for a week.»**
+
+I left it on the floor.
+
+**The One Ring** was fourth, and it was worse than the notebook, because it was *polite*.
+
+> **MYSTIC.** A ring. Wear it and be unseen by any eye, any instrument, any searching. It has other properties. It will tell you about them.
+
+I picked it up. It was warm, and it fit, and for about four seconds I was invisible and enormous and completely certain that the world would be better if I simply took charge of it.
+
+I took it off.
+
+**«Say what you felt.»**
+
+"I felt like the most important person in the world."
+
+**«And?»**
+
+"And I liked it."
+
+**«Good. Now you know what it costs, and you know it before you have used it for anything, which is more than most people get.»**
+
+**The Weave** was the last of the five, and it was the gentlest and the largest.
+
+> **MYSTIC.** Access to the Weave — the underlying fabric from which magic in a certain world is drawn. Not a spell. The thing spells are made of.
+
+"Raphael, what does that actually mean?"
+
+**«It means that every magic in that world is now available to you by *study*, rather than by gift. It means you can learn, and that learning will work here. It is the least dramatic thing in the box and it may be the most valuable, because it is the only one that gets better when you are bored.»**
 
 ---
 
-The next seven were *things*, and things are easier, except when they aren't.
+The artifacts came next, and they came with a noise.
 
-**The Miracle Machine** arrived as a device the size of a shoebox, made of something that was not quite metal, and the System's description of it was four lines long and I read the last line twice.
+**The Miracle Machine** arrived as a device the size of a shoebox, made of something that was not quite metal.
 
-> **MYSTIC — ARTIFACT**
-> **The Miracle Machine.** Think a thing, and it is so. Once. After that it is a box.
+> **MYSTIC.** Think a thing, and it is so. Once. After that it is a box.
 
 "Once."
 
 **«Once. I want you to understand what that word means before you put it away and forget about it. There will be a day — not today, but a day — when you are standing in front of something that cannot be fixed, and you will remember you have a box. That is the day I am worried about.»**
 
-**The Stones** came in a lead-lined case that I did not open for a long time, because I knew what was in it before I saw it: six of them, from a universe that ended. Purple, blue, red, orange, green, yellow. Dead, and not dead. They had gone out with their cosmos and they had come here in a box, and Raphael told me — in the driest voice he owns — that they would work, slowly, one at a time, and that every time one of them worked, something a very long way away would sit up and take an interest.
-
-"So they're a gun with a tracer round."
-
-**«They are six guns with six tracer rounds, and the people they attract are not the police.»**
-
-**The Nameless Book** was a ledger bound in something that had been alive. Each page holds one rule of the world it is opened in, written in a hand that is not mine and not Raphael's, and a page can be *changed* — one rule, once, and then the page burns and does not come back. There were, when I counted, four hundred and eleven pages.
-
-**The TARDIS** did not arrive. It *landed*, in the middle of the Empty Room, with a noise like the world clearing its throat, and it was a blue police box, and it was bigger on the inside, and it had opinions.
+**The TARDIS** did not arrive. It *landed*, in the middle of the room, with a noise like the world clearing its throat, and it was a blue police box, and it was bigger on the inside, and it had opinions.
 
 *Oh,* said the Phoenix, delighted. *I like this one.*
 
@@ -989,32 +1069,37 @@ I walked around it twice. There was a light on the roof, going round.
 
 **«It can sulk.»**
 
-**The Crossroads** was the first thing I opened that frightened me for a reason that had nothing to do with power. It is a station — a platform, a hall, a set of doors — that sits in a place that is not anywhere, and it is *mine*, and the doors open onto other worlds. And I understood, standing in the middle of it with my hand on a brass rail, that if other people can arrive here, then other people can arrive here.
+**The Dagger of Time** was a small curved blade with a pommel that turned, and it held, in its sand, about ten seconds.
 
-**«You are the landlord of the only bar at the end of the multiverse,»** Raphael said. **«I recommend a very good lock, a very large book, and a policy about who is allowed to be drunk.»**
+**«Ten seconds,»** Raphael said. **«Rewind ten seconds, and the sand runs out, and the sand refills slowly. It is the smallest thing in this section and it will save your life more often than any of the others, because ten seconds is exactly long enough to not be dead.»**
 
-**The Yggdrasil cutting** was a twig in a clay pot, about as long as my hand, and it will grow anywhere, and what it grows into is a tree that holds a world together. Raphael says the world in my pocket is going to need one.
+**The Subtle Knife** was a knife that cut the air and left a window, and the window showed a different sky.
 
-**The Last Door** was the last of the seven, and I nearly didn't open it.
+**«It cuts between worlds. It also cuts anything else you point it at, including things that should not be cut. Do not test the second property indoors.»**
 
-> **MYSTIC — ARTIFACT**
-> **The Last Door.** Opens onto the final minute of any death. You may watch. You may not be seen. Stepping through costs something the door does not itemise.
+**The Wood Between the Worlds** was not an object. It was a *place*, and I got to it through a door that only I could see: a wood of still pools under a soft green light, each pool a world, and the whole thing quiet as a held breath.
 
-I stood in front of it for a while with my hand on the handle and thought about Ben Parker in the rain and Gwen Stacy's neck and a man in a hospital bed with a hand on his face that belonged to his worst enemy.
+**«You are the only person who can come here,»** Raphael said. **«That is not the same as being safe here. There are other doors. I have not found them all yet.»**
 
-Then I took my hand off the handle and put the door away and did not look at it again.
+**The Library of Babel** was a room with more rooms in it than there are things, and every book in it is nonsense except when it is not, and Raphael — who does not get excited — spent forty seconds describing what he intended to do with it and then apologised for the length of his answer.
 
-**«Good,»** Raphael said.
+**The Stand Arrow** was a stone arrowhead on a shaft, and it does one thing: it gives a person a Stand, or it kills them.
+
+**«It is a loaded gun pointed at everyone you have ever loved and everyone you have ever hated,»** Raphael said. **«Use it deliberately or not at all.»**
+
+**A Culture Mind** arrived as a cube the size of a suitcase that did not look like anything, and it introduced itself, politely, in a font.
+
+**«It is not coming in here,»** Raphael said. **«It stays on the island. It has one job. I have one job. We are not going to have a third voice in your head; two is already one more than the species is designed for.»**
 
 ---
 
-The territory came next, and it came as three windows.
+The territory came as three windows.
 
-**A city, empty and intact.** A dead metropolis from an ended universe, thirty kilometres of towers and streets and parks with nobody in them, power still running in some of the lines. I looked through the window for a long time. It was beautiful the way a photograph of a house after a fire is beautiful, which is to say: not.
+**Columbia, empty.** A city in the sky, intact, its brass and its banners and its fairgrounds with nobody in them, the clouds moving under the streets.
 
-**A god's corpse.** A body the size of a small moon, drifting in the dark, still warm in the chest. Raphael said the materials in it were worth more than the GDP of the planet I was standing on, and that the heart was still beating, once every forty minutes, and that he would prefer I not go inside until he had finished reading it.
+**A dead Celestial.** A body the size of a small moon, drifting in the dark, still warm in the chest. Raphael said the materials in it were worth more than the GDP of the planet I was standing on, and that the heart was still beating, once every forty minutes, and that he would prefer I not go inside until he had finished reading it.
 
-**An orbital habitat.** A ring, ten thousand berths, intact, no people, in orbit around nothing at all. Pressurised. Lit. Waiting.
+**The Citadel, empty.** A ring, ten thousand berths, pressurised, lit, in orbit around nothing at all.
 
 "Why is everything you give me *empty*?"
 
@@ -1024,7 +1109,7 @@ The territory came next, and it came as three windows.
 
 The people came as *contracts*, which is the only way Raphael would allow them to come.
 
-**Rimuru Tempest** arrived in the Empty Room through a door I did not open, which is exactly the kind of thing he does, and stood there in human form with his hands in his pockets and looked at me with the flat, friendly, absolutely unreadable expression of something that has been a slime, a demon lord and a god, in that order.
+**Rimuru Tempest** arrived through a door I did not open, which is exactly the kind of thing he does, and stood there in human form with his hands in his pockets and looked at me with the flat, friendly, absolutely unreadable expression of something that has been a slime, a demon lord and a god, in that order.
 
 "You're not what I expected," he said.
 
@@ -1036,52 +1121,33 @@ He laughed. Then he said: "I'm not yours. I want that clear. I'll help, because 
 
 "Deal." He looked around the white room. "Nice place. Terrible decorating."
 
-**A healer** — an old woman from a world where medicine is a discipline of the soul as well as the body, bound by a contract that Raphael wrote in four languages and made her read aloud. She can cure what this Earth cannot. She charges, and she is not cheap, and she does not care who I am.
+**Tsunade** came with a contract that Raphael wrote in four languages and made her read aloud, and she read it with the expression of a woman who has signed better ones. She can heal what this Earth cannot. She charges. She does not care who I am.
 
-**A guild of smiths** — eleven dwarves from a world that no longer exists, contracted to work a forge for a hundred years, and delighted about it, and extremely rude about the quality of Earth metal.
+**The smiths of Erebor** — eleven of them, from a mountain that no longer exists in this world, contracted for a hundred years, delighted about it, and extremely rude about the quality of Earth metal.
 
-**A company of soldiers** — forty of them, from a war that ended badly, leaderless, loyal, and waiting for someone to tell them what they are for. Raphael says they are the most dangerous thing in the box that isn't a stone.
-
----
-
-The knowledge came last, and it hurt.
-
-**The Akashic Record** is not a book. It is an *index*, and I can read it, and the first thing I looked up was the exact number of people who died in this city last year, and the second thing was the name of the man who killed Ben Parker, and the third thing was what Otto Octavius was thinking in the last four seconds of his life.
-
-I read all three. Then I sat on the floor of a white room with my head in my hands and Raphael said, quietly, **«I did warn you that it was read-only and that you would wish it were not.»**
-
-**A Culture Mind** — an installation, not a companion; a mind the size of a mountain that I can put on the island and visit when I need something designed properly. Raphael was extremely clear about the arrangement.
-
-**«It is not coming in here,»** he said. **«It stays on the island. It has one job. I have one job. We are not going to have a *third* voice in your head; two is already one more than the species is designed for.»**
+**The Unsullied** — eight hundred of them, from a war that ended badly, leaderless, loyal, and waiting for someone to tell them what they are for. Raphael says they are the most dangerous thing in this section that isn't a stone.
 
 ---
 
-And then the two that had no category at all.
+The last four had no category at all.
 
-> **MYSTIC — CONCEPT**
-> **The Silent Hour.** Once per year, for one hour, the universe does not notice you. Nothing sees you. Nothing remembers you. Nothing that is looking for you can find you, and nothing that finds you can hold you.
+**Reading Steiner.** I can feel the world line move. When something changes the past, or the shape of what is coming, I feel it in my teeth — and I remember what it was before, which nothing else in this universe does.
 
-> **MYSTIC — CONCEPT**
-> **The Wager.** You may stake anything you own against anything another being owns, on any contest both parties accept. The universe enforces the terms. It does not care who deserves to win.
+**The Geass of Absolute Obedience.** One command, once, per person, and they cannot refuse it. It cannot be taken back. Raphael asked me to write down, now, before I have ever used it, the list of people I would be willing to use it on.
 
-> **MYSTIC — CONCEPT**
-> **The Mirror of Unlived Lives.** Step into a version of your own life that did not happen. Live it. Return with what you learned. You may not bring anything back but knowledge, and the life you leave is not paused.
+I wrote down a list of one, and then crossed it out, and then wrote nothing.
 
-I did not open the Mirror of Unlived Lives for a long time. I put it at the back of the shelf in my head, where the Last Door was, and I did not think about the fact that there is a version of this morning where I stayed in the alley and never went up the fire escape, and that I could go and see what happened to the boy with the blanket in it.
+**A devil's contract.** I can trade anything I own for anything another being owns — and the terms are enforced by something that does not care who deserves what. Raphael pointed out that this is the same instinct that made me open the whole box at once, and that I should probably notice the pattern.
 
-I read the second one and started to laugh, and Raphael said: **«Of course that is the one you laughed at.»**
+**The Door of Truth.** A gate, and behind it everything anyone has ever known, and the price of looking is a piece of you, chosen by the gate and not by you, taken permanently, in front of witnesses.
 
-"It's a *bet*, Raphael. It's a legal way to take something off a god."
+I looked at it for a long time and did not open it.
 
-**«It is a legal way to lose everything you own to a god, and I want you to notice that you have not mentioned that possibility once.»**
-
-"I noticed it. I just didn't think it was the interesting part."
-
-**«That is precisely what worries me.»**
+**«Good,»** Raphael said. **«That is the first time this morning you have declined something without being told to.»**
 
 ---
 
-I stood in the middle of the Empty Room when it was done.
+I stood in the middle of the Room when it was done.
 
 Thirty-four. All of them open, and the box empty behind them — sixty-eight things out of twelve thousand eight hundred and twenty-one, counting the flat, and not one of them left inside.
 
@@ -1089,7 +1155,7 @@ I want to tell you what it felt like, because it wasn't triumph and it wasn't fe
 
 ---
 
-The Empty Room was white. Not bright white — the white of a page, matte, with no source, no shadow, and no horizon in any direction. A kilometre of nothing, and me standing in the middle of it in a torn suit with no shoes.
+The Room was white. Not bright white — the white of a page, matte, with no source, no shadow, and no horizon in any direction. A kilometre of nothing, and me standing in the middle of it in a torn suit with no shoes.
 
 I stood there for a moment.
 
@@ -1143,7 +1209,7 @@ I laughed. I couldn't help it.
 
 **«You have considerably more than that.»**
 
-"I know what I have. That's the problem. I have a stone that makes gold, an island nobody can find, a room nobody can see into, a world, and a sword that lets me walk out of this timeline entirely. Do you know what all of that adds up to?"
+"I know what I have. That's the problem. I have a stone that makes gold, an island nobody can find, a room nobody can see into, a city in the sky, and a sword that lets me walk out of this timeline entirely. Do you know what all of that adds up to?"
 
 **«Tell me.»**
 
@@ -1173,7 +1239,7 @@ Then he said: **«May I say something about your predecessor?»**
 
 I didn't say anything.
 
-**«You will leave,»** Raphael said. **«Of course you will. You have a ship, and a sword, and a world with a horizon in it, and no man with those things stays in one place. That is not a flaw; that is what they are for. But you will not leave *tonight*, because tonight you have a phone call to make on Sunday at six, and a drawer to open, and a company to save from a man named Ellis Voss, and a boy with a blanket over his head who is going to grow up and tell people that Spider-Man got him out of a burning building.»**
+**«You will leave,»** Raphael said. **«Of course you will. You have a ship, and a sword, and a city in the sky with nobody in it, and no man with those things stays in one place. That is not a flaw; that is what they are for. But you will not leave *tonight*, because tonight you have a phone call to make on Sunday at six, and a drawer to open, and a company to save from a man named Ellis Voss, and a boy with a blanket over his head who is going to grow up and tell people that Spider-Man got him out of a burning building.»**
 
 "That's a lot of manipulation for a two-hour-old voice."
 
@@ -1185,13 +1251,7 @@ I put my head back against the white nothing of the floor and started to laugh, 
 
 ---
 
-**«Assessment,»** Raphael said. **«You are, as of this moment, capable of ending a civilisation before lunch and of surviving the attempt. There are perhaps nine beings in this universe who could stop you and four who would try. You have, in the last four hours, acquired a debt to nothing and a claim on everything, and you have not yet decided what you are for.»**
-
-"And that's the problem."
-
-**«That is the only problem. Everything else is arithmetic.»**
-
-**«Assessment,»** Raphael said. **«You are, as of this moment, capable of ending a civilisation before lunch and of surviving the attempt. There are perhaps nine beings in this universe who could stop you and four who would try. You have, in the last four hours, acquired a debt to nothing and a claim on everything, and you have not yet decided what you are for.»**
+**«Assessment,»** Raphael said. **«You are, as of this moment, capable of ending a civilisation before lunch and of surviving the attempt. There are perhaps nine beings in this universe who could stop you and four who would try. You have a claim on everything and no idea what you are for.»**
 
 "And that's the problem."
 
@@ -1208,11 +1268,6 @@ The kitchen was exactly as I had left it. The coffee was cold. The sun had moved
 "From now on I stack them. No more opening everything at once. I don't care what I'm offered and I don't care how good the argument is — I'm never doing that again."
 
 **«Recorded. Time, date, and the fact that you said it before you had eaten breakfast.»**
-
----
-
-Here are the decisions I made, standing at a stranger's kitchen counter in a suit I hadn't paid for, at seven in the morning on a Saturday in May.
-
 
 ---
 

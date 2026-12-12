@@ -98,36 +98,36 @@ Sixty-seven entries, opened in ascending order. With the flat opened at 06:20, t
 
 ### Gold — 8
 
-| # | Reward |
-|---|---|
-| 17 | Regeneration — a knife wound in four minutes, a finger in a day |
-| 18 | The body, corrected — 10× the host's original capability, stacked |
-| 19 | **The Empty Room** — pocket space, 1 km, unobservable from outside by any means at any scale |
-| 20 | The sense, perfected — precognition of immediate threat, three seconds deep |
-| 21 | Full-spectrum senses — heat, sound, field, pressure |
-| 22 | Self-sufficiency — no food, water, air or sleep for up to three weeks |
-| 23 | Telekinesis, short range — a few hundred kilos within reach of the mind |
-| 24 | A body that does not tire |
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 17 | **Nen — the full discipline** | Hunter × Hunter | Aura, Ten, Zetsu, Ren, and a Hatsu shaped by the holder. Open seams are fatal in its home world; he closed them in four attempts. |
+| 18 | **Bending — all four elements** | Avatar: The Last Airbender | Air, water, earth, fire, and the forms that make them a language. |
+| 19 | **The Goro Goro no Mi** | One Piece | The Rumble-Rumble Fruit. Lightning, and a body that is no longer entirely solid. |
+| 20 | **Half-Cold, Half-Hot** | My Hero Academia | Ice on one side, fire on the other, a body built to survive both. |
+| 21 | **Magic circuits and magecraft** | Fate | Reinforcement, projection, bounded fields. Average One. Installed without anaesthetic. |
+| 22 | **Aura and Semblance** | RWBY | A soul worn on the outside, and one power that is only his. Contents undisclosed. |
+| 23 | **Chakra network and genin-level ninjutsu** | Naruto | Substitution, clones, water-walking, tree-climbing. The substitution is already his most-used ability. |
+| 24 | **The Room of Requirement** | Harry Potter | A room that becomes whatever is needed. Unplottable, unobservable at any scale. He carries the door; the room is wherever he is. |
 
 ### Platinum — 8
 
-| # | Reward |
-|---|---|
-| 25 | **The Stone** — a complete philosopher's stone; the cost is attention, not blood |
-| 26 | Dimensional engineering — the technical discipline of a world that builds doors |
-| 27 | An island — 200 ha, South Pacific, unclaimed, clean title |
-| 28 | The Forge — 40 kg of Uru and the seed of a working forge |
-| 29 | A ship — 30 m, atmospheric and interstellar, unarmed, fuelled |
-| 30 | Physiology template: Kryptonian — a blueprint, applied at his discretion |
-| 31 | A research facility — six floors, empty, licensed |
-| 32 | Twelve companies — shells, clean, interlocked, with a bank that will survive an audit |
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 25 | **The Force — Jedi Knight standard** | Star Wars | Telekinesis, precognition, persuasion of minds, and the discipline not to use any of it badly. |
+| 26 | **Ki — baseline of a ki world** | Dragon Ball | Flight, blasts, and a body that can take a hit from both. |
+| 27 | **The Omnitrix** | Ben 10 | Ten alien forms, master control, no timer. Has opinions. |
+| 28 | **A Green Lantern ring and battery** | DC | Constructs of will; a battery that will not run out for a very long time. |
+| 29 | **The Sharingan — three tomoe, Mangekyō unlocked** | Naruto | Memory, prediction, and two techniques that cost the eyes. Unused. |
+| 30 | **The Philosopher's Stone** | Fullmetal Alchemist | Transmutation without circles. Assembled, not made; something inside it is screaming. He put it down. |
+| 31 | **A Zanpakutō** | Bleach | A sword with a name and a spirit. Shikai and bankai neither of them has earned yet. |
+| 32 | **The Keyblade** | Kingdom Hearts | Opens any lock, including the ones that hold worlds together. |
 
 ### Diamond — 2
 
-| # | Reward |
-|---|---|
-| 33 | A constellation — 41 satellites, global coverage, launched and dark |
-| 34 | A power source — a suitcase reactor that runs a city block for a century |
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 33 | **Physiology template: Kryptonian** | DC | A blueprint, not a body. Applied at his discretion, at his pace, or refused. |
+| 34 | **Physiology template: Saiyan** | Dragon Ball | The same offer with a different cost. Includes potential, not training. |
 
 ### Mystic — 34
 
@@ -137,68 +137,63 @@ Sixty-seven entries, opened in ascending order. With the flat opened at 06:20, t
 |---|---|---|---|
 | 35 | **The Speed Force** | DC | A conduit, not a speed boost. Banned from use on Earth until Raphael models the stopping distance. |
 | 36 | **Gold Experience Requiem** | JoJo | Any action against him returns to zero; the attacker remembers trying. |
-| 37 | **Phoenix Force — a fragment** | Marvel | Fire, rebirth, telepathy. Sentient, speaks, fond of him. |
-| 38 | **The Power Cosmic** | Marvel | Energy and matter at scale. |
-| 39 | **The Starbrand** | Marvel | Planetary defence, not a street weapon. |
-| 40 | **Chronokinesis** | generic | Seconds. Time thickens rather than stops. |
-| 41 | **The Words of Creation** | generic | A language that edits matter; each word costs a memory the language chooses. Unused. |
-| 42 | **Reality Marble: The Brass City** | Fate | An inner world projected outward, overwriting local physics. |
-| 43 | **Spiral Power** | Gurren Lagann | Will into energy; growth without ceiling, driven by refusing to lose. |
-| 44 | **The Hōgyoku** | Bleach | Grants the holder's true desire over time. Unheld, unused, feared. |
+| 37 | **The Phoenix Force — a fragment** | Marvel | Fire, rebirth, telepathy. Sentient, speaks, fond of him. |
+| 38 | **Spiral Power** | Gurren Lagann | Will into energy; growth without ceiling, driven by refusing to lose. |
+| 39 | **The Hōgyoku** | Bleach | Grants the holder's true desire over time, at a pace it chooses. Unheld, unused, feared. |
+| 40 | **The Chaos Emeralds — seven** | Sonic | A battery for something that does not exist in this universe. |
+| 41 | **The Triforce** | The Legend of Zelda | A right of judgment, in three triangles, on the back of his left hand. |
+| 42 | **The Kaleidoscope and the Jewel Sword** | Fate | The Second Magic: operation of parallel worlds. Standing between timelines and choosing. |
+| 43 | **The Thu'um** | The Elder Scrolls | Three words at a time, each a command the world obeys. Loud enough to break a city's windows. |
+| 44 | **Unlimited Blade Works** | Fate | A Reality Marble: a hill, a sunset, and thousands of swords. |
 
 **Concepts (5)**
 
-| # | Reward | Notes |
-|---|---|---|
-| 45 | **The Anchor** | On death, return to a fixed point. **Set: the Empty Room, 07:15, 3 May 2014.** |
-| 46 | **Continuity** | Sees the load-bearing structure of any situation. Not foresight. |
-| 47 | **The Path** | A literal, amoral route to any stated goal. **Refused on the record.** |
-| 48 | **The Debt** | Anything taken from him is collected from the taker, in kind, by the universe. Active; cannot be switched off. |
-| 49 | **The Name** | Speak a true name and a thing becomes what the name says. Definition unknown. |
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 45 | **Path to Victory** | Worm | The exact route to any stated goal. Literal, amoral, indifferent to cost. **Refused on the record at 07:15.** |
+| 46 | **Return by Death** | Re:Zero | On death, return to a fixed point. **Set: the Room, 07:15, 3 May 2014.** Moving it costs something un-itemised. |
+| 47 | **The Death Note** | Death Note | Write a name, see a face, and the person dies as specified. He left it on the floor. |
+| 48 | **The One Ring** | The Lord of the Rings | Unseen by any eye or instrument. It has other properties, and it will explain them. Worn for four seconds. |
+| 49 | **Access to the Weave** | Dungeons & Dragons | The fabric spells are made of. Every magic of that world becomes learnable, and learning works here. |
 
-**Artifacts (7)**
+**Artifacts (8)**
 
 | # | Reward | Source | Notes |
 |---|---|---|---|
 | 50 | **The Miracle Machine** | DC | Think a thing and it is so. **Once.** |
-| 51 | **Six Infinity Stones** | Marvel | From a universe that ended. Slow, and loud in a way that travels. |
-| 52 | **The Nameless Book** | generic | 411 pages; one rule of the local world per page, changed once, page burns. |
-| 53 | **The TARDIS** | Doctor Who | Bigger inside; time as well as space; persuaded, never commanded. |
-| 54 | **The Crossroads** | generic | A station between worlds, and the only door into it. Others may arrive. |
-| 55 | **The Yggdrasil cutting** | Norse / generic | Grows anywhere; becomes a tree that holds a world together. |
-| 56 | **The Last Door** | generic | Opens onto the final minute of any death. Watch unseen, or step through at an un-itemised cost. Unused. |
+| 51 | **The TARDIS** | Doctor Who | Bigger inside; time as well as space; persuaded, never commanded. |
+| 52 | **The Dagger of Time** | Prince of Persia | Ten seconds of rewind, and sand that refills slowly. |
+| 53 | **The Subtle Knife** | His Dark Materials | Cuts windows between worlds, and cuts anything else pointed at it. |
+| 54 | **The Wood Between the Worlds** | Narnia | Still pools under green light, each a world. Only he can reach it. Other doors exist. |
+| 55 | **The Library of Babel** | Borges | Every book that can exist. Raphael has plans. |
+| 56 | **The Stand Arrow** | JoJo | Gives a person a Stand, or kills them. |
+| 57 | **A Culture Mind** | Iain M. Banks | An installation, sited on the island. Designs things properly. Barred from his head. |
 
 **Territory (3)**
 
-| # | Reward |
-|---|---|
-| 57 | A city, empty and intact — thirty kilometres, power in some lines, no people |
-| 58 | A god's corpse — moon-sized, still warm, heart beating once every forty minutes. Entry forbidden pending Raphael's read |
-| 59 | An orbital habitat — a ring, ten thousand berths, pressurised, lit, in orbit around nothing |
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 58 | **Columbia, empty** | BioShock Infinite | A city in the sky, intact, brass and banners and fairgrounds, no people. |
+| 59 | **A dead Celestial** | Marvel | Moon-sized, still warm, heart beating once every forty minutes. Entry forbidden pending Raphael's read. |
+| 60 | **The Citadel, empty** | Mass Effect | A ring, ten thousand berths, pressurised, lit, in orbit around nothing. |
 
 **People and organisations (4)**
 
-| # | Reward |
-|---|---|
-| 60 | Rimuru Tempest — a peer and an ally, not a summon; will not take orders |
-| 61 | A healer — old, expensive, contracted, indifferent to rank |
-| 62 | A guild of smiths — eleven dwarves, contracted for a century, rude about Earth metal |
-| 63 | A company of soldiers — forty, leaderless, loyal, waiting to be told what they are for |
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 61 | **Rimuru Tempest** | That Time I Got Reincarnated as a Slime | A peer and an ally, not a summon. Will not take orders. |
+| 62 | **Tsunade** | Naruto | Heals what this Earth cannot. Contracted, expensive, indifferent to rank. |
+| 63 | **The smiths of Erebor** | The Lord of the Rings | Eleven dwarves, contracted for a century, rude about Earth metal. |
+| 64 | **The Unsullied — eight hundred** | A Song of Ice and Fire | Leaderless, loyal, waiting to be told what they are for. |
 
-**Knowledge (2)**
+**Unclassified (4)**
 
-| # | Reward |
-|---|---|
-| 64 | The Akashic Record — read access to everything that has happened in this universe. Not editable |
-| 65 | A Culture Mind — an installation on the island; designs things properly; barred from his head by Raphael |
-
-**Unclassified (3)**
-
-| # | Reward |
-|---|---|
-| 66 | The Silent Hour — once a year, one hour in which the universe does not notice him |
-| 67 | The Wager — stake anything he owns against anything another being owns; the universe enforces the terms |
-| 68 | The Mirror of Unlived Lives — step into a version of his life that did not happen, live it, return with knowledge only |
+| # | Reward | Source | Notes |
+|---|---|---|---|
+| 65 | **Reading Steiner** | Steins;Gate | He feels the world line move, and remembers what it was. |
+| 66 | **The Geass of Absolute Obedience** | Code Geass | One command per person, once. Cannot be refused, cannot be taken back. Unused; he wrote a list and crossed it out. |
+| 67 | **A devil's contract** | Chainsaw Man | Trade anything he owns for anything another being owns; the terms are enforced by something that does not care. |
+| 68 | **The Door of Truth** | Fullmetal Alchemist | Everything anyone has known, at a price chosen by the gate. Not opened. |
 
 ---
 

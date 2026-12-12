@@ -13,7 +13,7 @@ Living continuity. Updated at the end of every chapter. Nothing here is invented
 | **Public identity** | Peter Benjamin Parker, 27, of Forest Hills, Queens |
 | **Body** | Peter Parker's, at 27 years 8 months. Five foot ten. Scar over the left eyebrow; scar across the left thumb knuckle. |
 | **Soul** | A reader from Mumbai — twenty-nine, software, died in the rain on a Tuesday. Original name private; not used in-world. |
-| **State** | Three and a half hours old. Sixty-eight rewards opened; thirty-four of them Mystic. Emotionally unsteady, functionally in control, and aware that he has just become something that cannot be hidden for long |
+| **State** | Three and a half hours old. Sixty-eight rewards opened, all of them; thirty-four Mystic. Emotionally unsteady, functionally in control, and aware that he has just become something that cannot be hidden for long |
 | **Voice** | First person. Wry, fast, arithmetic-minded. Makes lists. Swears in Hindi when startled. |
 | **Goals (stated)** | Keep the name. Stop apologising for existing. Build something that cannot be taken away. |
 | **Unstated** | Find out who he is when nobody is asking him to be Peter Parker |
@@ -38,34 +38,33 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 - Every martial art on Earth at master level; trauma surgery; machining and fabrication; two thousand flight hours; all Earth languages; a liar's craft; a memory palace.
 - Precognition of immediate threat, three seconds deep; full-spectrum senses; short-range telekinesis.
 
-**Acquired — powers**
+**Acquired — Gold: cross-fictional disciplines**
 
-- The Speed Force (banned on Earth until stopping distance is modelled), Gold Experience Requiem, a Phoenix fragment (sentient, fond of him, speaks), the Power Cosmic, the Starbrand, chronokinesis, the Words of Creation (unused; each word costs a memory), Reality Marble — the Brass City, Spiral Power (growth without ceiling), the Hōgyoku (unheld, unused).
+- Nen (Hunter × Hunter) — aura closed and held; Hatsu not yet shaped.
+- Bending, all four elements (Avatar).
+- The Goro Goro no Mi (One Piece) — lightning, and a body that is no longer entirely solid.
+- Half-Cold, Half-Hot (My Hero Academia).
+- Magic circuits and magecraft, Average One (Fate).
+- Aura and Semblance (RWBY) — the Semblance is undisclosed, including to the reader.
+- Chakra and genin-level ninjutsu (Naruto).
+- **The Room of Requirement** (Harry Potter) — he carries the door; the room is wherever he is. His workshop, his testing ground, and the only place nothing can observe him.
 
-**Acquired — concepts**
+**Acquired — Platinum: regional and national scale**
 
-- **The Anchor** — set in the Empty Room at 07:15, 3 May 2014. On death he returns there.
-- **Continuity** — sees which parts of a situation are load-bearing.
-- **The Path** — refused on the record; still his.
-- **The Debt** — anything taken from him is collected from the taker, in kind, by the universe. Active and involuntary.
-- **The Name** — true names, mechanism given, definition unknown.
+- The Force, Jedi-Knight standard (Star Wars); ki, Dragon Ball baseline; the Omnitrix with master control (Ben 10); a Green Lantern ring and battery (DC); the Sharingan with Mangekyō (Naruto); the Philosopher's Stone (Fullmetal Alchemist — assembled, not made, and something in it is screaming); a Zanpakutō (Bleach); the Keyblade (Kingdom Hearts).
 
-**Acquired — artifacts**
+**Acquired — Diamond: two physiology templates, neither applied**
 
-- The Miracle Machine (one use), six Infinity Stones from a dead universe, the Nameless Book (411 single-use rule edits), the TARDIS, the Crossroads and its only door, a Yggdrasil cutting, the Last Door (unused).
+- Kryptonian (DC) and Saiyan (Dragon Ball). Offered, not taken. He has been told to take a month.
 
-**Acquired — territory and people**
+**Acquired — Mystic: thirty-four**
 
-- A dead city; a god's corpse (entry forbidden pending Raphael's read); an empty orbital habitat; the Empty Room.
-- Rimuru Tempest (peer, not summon); a contracted healer; eleven contracted dwarven smiths; forty leaderless soldiers.
-
-**Acquired — knowledge and intelligence**
-
-- Read access to the Akashic Record; a Culture Mind installed on the island.
-
-**Acquired — unclassified**
-
-- The Silent Hour (one hour a year of being unnoticed); The Wager (a bet the universe enforces); The Mirror of Unlived Lives (unused).
+- **Powers:** Speed Force (banned on Earth until stopping distance is modelled), Gold Experience Requiem, a Phoenix fragment (sentient, speaks), Spiral Power, the Hōgyoku (unheld), the seven Chaos Emeralds, the Triforce, the Kaleidoscope and Jewel Sword, the Thu'um, Unlimited Blade Works.
+- **Concepts:** Path to Victory (**refused on the record**), Return by Death (**checkpoint set: the Room, 07:15, 3 May 2014**), the Death Note (left on the floor), the One Ring (worn four seconds), access to the Weave.
+- **Artifacts:** the Miracle Machine (one use), the TARDIS, the Dagger of Time, the Subtle Knife, the Wood Between the Worlds, the Library of Babel, the Stand Arrow, a Culture Mind (on the island).
+- **Territory:** Columbia, empty; a dead Celestial (entry forbidden pending Raphael's read); the Citadel, empty.
+- **People:** Rimuru Tempest (peer, not summon); Tsunade (contracted healer); eleven smiths of Erebor; eight hundred Unsullied, leaderless.
+- **Unclassified:** Reading Steiner, the Geass of Absolute Obedience (unused), a devil's contract, the Door of Truth (not opened).
 
 **Not yet taken:** the Kryptonian template. Offered, not applied.
 
@@ -75,9 +74,9 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 
 - Apartment in Forest Hills, paid to 2034; twelve months of groceries scheduled.
 - Island, South Pacific, 200 ha, clean title.
-- **The Crossroads** — a station between worlds; he holds the only door.
+- **The Wood Between the Worlds** — a place between worlds only he can reach; other doors exist.
 - **A Culture Mind** — installed on the island; designs, does not advise.
-- **The Empty Room** — his anchor point, and the only place he can test anything at full strength.
+- **The Room of Requirement** — his anchor point, and the only place he can test anything at full strength.
 - **Parker Industries** — 940 employees at peak, 206 patents, in receivership. Board of four; three honest, one (Ellis Voss) selling the patent portfolio to a Roxxon subsidiary. Otto founded it; the Superior era's collapse is taking it down.
 - Cash on hand: effectively none. A permit, a suit, and a key.
 
@@ -94,7 +93,7 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 | 3 May 2014, ~05:40 | Sunrise on the roof. Raphael. Beelzebuth. Annihilation Maker. |
 | 3 May 2014, ~06:20 | First pull opened — a flat in Forest Hills. |
 | 3 May 2014, ~06:40 | He finds the merge panel; Raphael argues him into it; cascade to 34 Mystic. |
-| 3 May 2014, ~07:00–07:40 | All 68 remaining pulls opened, Bronze to Mystic, in the Empty Room. **The Anchor set at 07:15.** |
+| 3 May 2014, ~07:00–07:40 | All 67 remaining pulls opened, Bronze to Mystic, in the Room. **Return by Death set at 07:15.** |
 | 3 May 2014, 07:40 | Anna Maria Marconi rings the bell at Forest Hills |
 
 **Today is Saturday.** May Parker's call is **Sunday, 6:00 p.m.**
@@ -128,13 +127,16 @@ No internal dialogue, no second personality. Two inherited instinct-sets that so
 8. **The Hōgyoku** — unheld, and already influencing the shape of his ambitions.
 9. **The Kryptonian template** — an offer he has not answered.
 10. **May Parker, Sunday, six o'clock.**
-11. **The Path** — refused once, on the record, at 07:15. It is still his.
-12. **The Stones** — each use draws attention from something very far away. None used yet.
-13. **The Debt** — already active; someone is going to lose everything and he will not have lifted a finger.
-14. **The Last Door** — unused, and he has not looked at it since.
-15. **The Words of Creation** — unused; the first word will cost him a memory he did not choose.
-16. **The Crossroads** — other travellers may arrive. He has not built the lock.
+11. **Path to Victory** — refused once, on the record, at 07:15. It is still his.
+12. **The Death Note** — on the floor of the Room. He has thought of two names and told nobody.
+13. **The One Ring** — on the floor of the Room, four seconds worn, and it has not been mentioned since.
+14. **The Door of Truth** — not opened.
+15. **The Geass** — unused. He wrote a list, crossed it out, and wrote nothing.
+16. **The Wood Between the Worlds** — other doors exist, and Raphael has not found them all.
 17. **Rimuru** — an ally with terms, and a test of what happens when he gives an order.
+18. **The Triforce** — a right of judgment he has not used and does not understand.
+19. **The Stand Arrow** — a loaded gun pointed at everyone he has ever met.
+20. **The two templates** — a month to decide, and the month has started.
 
 ## H. Canon divergences already established
 
