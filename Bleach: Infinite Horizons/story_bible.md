@@ -27,13 +27,14 @@ Each of these is sourced; everything else about the years before the Gotei's fou
 
 **Unohana Shura** (修羅). Adopted younger sister of Unohana Yachiru. Not blood — found, named and raised by the Unohana household in the outer districts, born SSY −340. That is what makes the hybrid legal: none of her four natures comes from this world's lineages, so none of them has to be explained by them.
 
-### The reincarnation and the three wishes
+### The reincarnation and the four wishes
 
-She died in a world that had manga in it, was offered a reincarnation, and negotiated. Three wishes, granted before her first breath, spent and irrevocable. Omniversal travel is not among them — it arrives as the Year 18 pull instead.
+She died in a world that had manga in it, was offered a reincarnation, and negotiated. Four wishes, granted before her first breath, spent and irrevocable.
 
 - **W1 — Absolute mastery.** Any skill, art, discipline or weapon she takes up, she holds at the peak that discipline can reach. No learning curve, no plateau, no decay.
 - **W2 — Absolute knowledge.** Complete theoretical and practical understanding, deeper than any living practitioner, of: Reiryoku, Reiatsu, Reiraku, Reikaku, Zanjutsu, Hakuda, Hohō, Shunpo, Shunkō, Kidō, Hadō, Bakudō, Kaidō; Soul Distribution, Auswählen, Sankt Altar, Blut Vene, Blut Arterie, Blut Vene Anhaben, Sankt Zwinger, Hirenkyaku, Heilig Bogen, Heilig Pfeil, Ransōtengai, Sklaverei, Quincy: Vollständig; and the full Vasto Lorde-class Arrancar kit. This is what makes her Royal Guard grade at nine.
 - **W3 — A four-natured soul.** Shinigami, Hollow, Quincy and Fullbringer held as one, in conflict with nothing, owed to nobody.
+- **W4 — The Omniverse Gate.** Free travel between worlds, at will, carrying whatever she likes.
 
 ### Tiers
 
@@ -131,7 +132,7 @@ A character pull summons that person here fully integrated: they arrive knowing 
 | 6 | Gojo Satoru | Character, God II | Limitless and Six Eyes as a person |
 | 7 | The Rinnegan | Bloodline, God II | Gravity, soul extraction, revival, absorption |
 | 8 | Gilgamesh | Character, God I | The Gate of Babylon — every prototype ever made |
-| 9 | Vector Manipulation | Ability, God II | Nothing touches her unless she allows it |
+| 9 | Accelerator | Character, God II | Vector control as a person, and a foul temper |
 | 10 | Viltrumite bloodline | Alien, God II | Flight, strength, millennia of life |
 | 11 | Sung Jin-Woo | Character, God II | The Shadow Monarch, and an army that never sleeps |
 | 12 | Artoria Pendragon | Character, God II | Excalibur, and a king's conviction |
@@ -140,7 +141,7 @@ A character pull summons that person here fully integrated: they arrive knowing 
 | 15 | The Phoenix Force | Divine, God I | Cosmic fire and resurrection |
 | 16 | Rimuru Tempest (webnovel end) | Character, God I | Predator, Great Sage, and a nation behind him |
 | 17 | The Speed Force | Divine, God I | Unlimited speed, time travel, infinite mass |
-| 18 | Omniversal Travel | Ability, God I | Free passage between worlds, at will, with whatever she carries |
+| 18 | Dr. Manhattan's power | Ability, God I | Matter at the quantum level, and time as a place she can stand in |
 | 19 | All Fiction | Ability, God I | Undo any fact, including a death |
 | 20 | Muzan's serum — the first demon's origin | Demonic, God II | Regeneration, body reshaping, immunity to what should kill her |
 | 21 | Mystic Eyes of Death Perception | Bloodline, God II | Cut the lines of death in anything, ideas included |
@@ -207,7 +208,7 @@ Arc 1 contains no romance. She is a child for most of it and it will not be writ
 
 | # | Title | Size | Era / world | Premise | Cliffhanger |
 |---|---|---|---|---|---|
-| 1 | **The Hungry Ghost** | Small (15–25) | SSY −340 → −323, Soul Society | Reincarnation, three wishes, a pull every birthday, birth to seventeen — a god learning what her own hands can do while a quiet sister teaches her to be loved | She chooses to leave, takes the name Furōfushi Saitō, and lets Yachiru believe she died |
+| 1 | **The Hungry Ghost** | Small (15–25) | SSY −340 → −323, Soul Society | Reincarnation, four wishes, a pull every birthday, birth to seventeen — a god learning what her own hands can do while a quiet sister teaches her to be loved | She chooses to leave, takes the name Furōfushi Saitō, and lets Yachiru believe she died |
 | 2 | A World Without Reishi | Medium (35–45) | Omniverse, original world | Stripped of every advantage that matters, she has to be a person | Word reaches her that her sister has begun to be called Kenpachi |
 | 3 | The Himmelsstürmer | Medium (35–45) | SSY −300s, Hueco Mundo and Soul Society | She raises twelve knights, Beta through Mu, each carrying one face of her Schrift, and takes Hueco Mundo's crown | The five noble houses name her a threat, and Hollow and Shinigami ally for the first time — against her |
 | 4 | **Kenpachi** | Large (60+) | SSY 0, the founding and the first Shinigami–Quincy war | She joins the Gotei as Furōfushi Saitō, sixth captain — silent, formal, unremarkable, wearing her sister's manners as a mask — and fights the Lichtreich beside the one person she cannot let look too closely | Yhwach is defeated and not killed, and she lets it happen because the story needs him alive |
@@ -238,8 +239,8 @@ Every arc ends on a door that opens, not a wall that closes.
 Entries later chapters must honour. Counters here are live, not decorative.
 
 1. **Devoured count** — the exact ceiling on Hyakki Yagyō. Starts at 0.
-2. **Wishes** — three, spent at birth. Cannot be added to.
-3. **Pulls taken** — eighteen by SSY −322 (Year 18, Omniversal Travel, is the first pull after she leaves Soul Society). Nothing is banked.
+2. **Wishes** — four, spent at birth. Cannot be added to.
+3. **Pulls taken** — eighteen by SSY −322. Nothing is banked.
 5. **The false name** — Furōfushi Saitō, adopted SSY −323; and the death Yachiru believes.
 6. **Names and dates** — Shura born SSY −340; Yachiru's self-naming; the Genji School; Kirinji pre-Royal Guard; Ichibe'e's authority over true names.
 7. **Promises and debts** — added per chapter, with the chapter that created them.
