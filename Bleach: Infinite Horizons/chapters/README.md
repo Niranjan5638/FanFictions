@@ -10,8 +10,17 @@ Every chapter 2,500–3,500 words.
 | 03 | Sky Over the Outer Districts | 2,514 | 6 |
 | 04 | Six Paths and One Death | 2,514 | 7 |
 | 05 | The Treasury of a Golden Man | 2,514 | 8 |
-| 06–15 | in progress | — | 9–17 |
+| 06 | The Boy Who Reflected the World | 2,582 | 9 |
+| 07 | Flight, and What It Changes | 2,573 | 10 |
+| 08 | The Army That Never Sleeps | 2,562 | 11 |
+| 09 | The King Under the Cherry Tree | 2,545 | 12 |
+| 10 | No Ceiling | 2,597 | 13 |
+| 11 | A Thousand Years and No Hurry | 2,501 | 14 |
+| 12 | A Fragment of Creation | 2,506 | 15 |
+| 13 | The Nation in the Valley | 2,516 | 16 |
+| 14 | Faster Than the Year | 2,507 | 17 |
+| 15 | The Name She Took | 2,500 | 17 |
 
-**Total so far: 13,718 words.**
+**Complete. 15 chapters, 39,099 words.** Built document: `../Arc_01_The_Hungry_Ghost.docx`.
 
-**Status: in progress.** Chapters are written in order and never reordered once published.
+**Status: complete.** Arc 2 is not started and will not be until asked for.

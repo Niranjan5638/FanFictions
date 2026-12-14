@@ -244,15 +244,54 @@ Every arc ends on a door that opens, not a wall that closes.
 
 Entries later chapters must honour. Counters here are live, not decorative.
 
-1. **Devoured count** — the exact ceiling on Hyakki Yagyō. Starts at 0.
-2. **Wishes** — four, spent at birth. Cannot be added to.
-3. **Pulls taken** — eighteen by SSY −322. Nothing is banked.
-5. **The false name** — Furōfushi Saitō, adopted SSY −323; and the death Yachiru believes.
-6. **Names and dates** — Shura born SSY −340; Yachiru's self-naming; the Genji School; Kirinji pre-Royal Guard; Ichibe'e's authority over true names.
-7. **Promises and debts** — added per chapter, with the chapter that created them.
+### Running counters
+
+1. **Devoured count — 419** at the close of Arc 1. Ceiling on Hyakki Yagyō. Breakdown: 7 Hollows on the night of the first attack (age 4), 411 in the eleven-day hunt (age 8), 1 Gillian-class Menos (age 13).
+2. **Army raised — 411** (Chapter 8), reduced to **1** at the close of Chapter 15. The survivor is posted on the third ridge facing north.
+3. **Wishes — four, spent at birth.** Cannot be added to.
+4. **Pulls taken — 17** by SSY −323 (Years 0–17). Nothing banked. Year 18 is the first pull after she leaves.
+5. **Promises made — six, one broken.**
+   - P1 (age 5, to Yachiru): *I'll remember there was a girl called Yachiru.* Kept.
+   - P2 (age 8, to Yachiru): *I won't ever let you go cold again.* **Broken** in Chapter 15.
+   - P3 (age 12, to Yachiru): *I'll spend the eighty years doing something worth a story.* Kept.
+   - P4 (age 17, to Yachiru): *I won't go back and undo the grain thief.* Kept.
+   - P5 (age 11, to Sung Jin-Woo): *Count them every year, out loud, in front of witnesses.* Kept for a thousand years.
+   - P6 (age 17, to Yoriichi): *I won't become a monument.* Contested for the rest of her life.
+
+### Names, dates and places
+
+6. Shura born **SSY −340**, in a district east of the third ridge with no name, only a number nobody used.
+7. **The old valley** — the birth district. Abandoned SSY −325; houses carried over the third ridge and rebuilt in the **new valley** (stream, good soil, ridge between it and the Hollows).
+8. **The burned valley** — four miles of black glass at SSY −325, widened to six at the close of the arc. She returns to it every year on the day after her birthday.
+9. **Sae** — neighbour with a goat; the district's founding myth will eventually be about her, and she would hate it. **Ito** — the farmer who gave her a pear at four, killed on the night of the first attack; his name is given to the one soldier she names, every year, out loud.
+10. **The school** — one room, stone, built SSY −324. Eleven children, then nineteen. Yachiru attends every lesson and never admits she is learning to read.
+11. **Furōfushi Saitō** — the false name, adopted at the checkpoint, SSY −323.
+
+### Objects and threads
+
+12. **The book** — a notebook made from the grain ledger and thread. Left open on the table with Frieren's stone on it and one line written: *I am not dead. I am being careful. Do not come looking.* It becomes nine hundred pages long over the next thousand years.
+13. **The cup that leaks** — first cup, from the Gate of Babylon. Gilgamesh's first gift. Location at the close of Arc 1: the treasury.
+14. **Frieren's stone** — six hundred years old, left on the book.
+15. **The blue flower** — Frieren's spell, given to Yachiru at fifteen. Still blue and still warm, pressed in the back of a book, eighty years later.
+16. **The boot** — thrown at Shura's head on the last ordinary night. Kept for a thousand years. Lost in a nameless place in a war with no end.
+17. **Gakidō and Shinpan** — both spirits first heard at twelve (Chapter 9). Neither blade drawn by the close of the arc. **Neither has been named aloud to any living person.**
+18. **The treasury** — the Gate of Babylon, granted at eight. Full access; the cup is the only thing she has ever kept.
+
+### Injuries
+
+19. Hair burned to the shoulders at fifteen; grew back white at the ends and stayed white.
+20. No permanent injury of any kind. The fire regenerates; Heaven's Feel is not yet taken; the gold has never been tested to its limit.
+
+### Debts
+
+21. Owed to Yachiru: a sister who is alive and does not know it.
+22. Owed to the district: a woman who left without a goodbye.
+23. Owed to Yoriichi: a monument that will not be built.
 
 ---
 
-## 8. Open items before Arc 1
+## 8. Status
 
-None. All six sections are complete. Awaiting approval to begin Arc 1.
+Arc 1, *The Hungry Ghost*, is complete: 15 chapters, 39,099 words, delivered as `Arc_01_The_Hungry_Ghost.docx` and as markdown in `chapters/`.
+
+Arc 2 is not started and will not be until asked for. Its cliffhanger is fixed: Shura walks into the Seireitei as Furōfushi Saitō, one hundred and forty years before the Gotei is founded.
