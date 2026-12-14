@@ -21,6 +21,6 @@ Every chapter 2,500–3,500 words.
 | 14 | Faster Than the Year | 2,507 | 17 |
 | 15 | The Name She Took | 2,500 | 17 |
 
-**Complete. 15 chapters, 39,099 words.** Built document: `../Arc_01_The_Hungry_Ghost.docx`.
+**Complete. 15 chapters, 39,107 words.** Built document: `../Arc_01_The_Hungry_Ghost.docx`.
 
 **Status: complete.** Arc 2 is not started and will not be until asked for.

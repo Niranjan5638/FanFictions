@@ -292,6 +292,6 @@ Entries later chapters must honour. Counters here are live, not decorative.
 
 ## 8. Status
 
-Arc 1, *The Hungry Ghost*, is complete: 15 chapters, 39,099 words, delivered as `Arc_01_The_Hungry_Ghost.docx` and as markdown in `chapters/`.
+Arc 1, *The Hungry Ghost*, is complete: 15 chapters, 39,107 words, delivered as `Arc_01_The_Hungry_Ghost.docx` and as markdown in `chapters/`.
 
 Arc 2 is not started and will not be until asked for. Its cliffhanger is fixed: Shura walks into the Seireitei as Furōfushi Saitō, one hundred and forty years before the Gotei is founded.
